@@ -10,6 +10,8 @@ from pathlib import Path
 
 import streamlit as st
 
+from src.data.offered import is_offered
+
 CURRICULUM_PATH = Path("data/processed/curriculum.json")
 
 
@@ -41,6 +43,10 @@ def load_curriculum(path: str = str(CURRICULUM_PATH)):
             s = sem["semester"]
             tree[y][s] = {}
             for subject in sem["subjects"]:
+                # The first-year PDF covers every branch in the college; skip the
+                # courses AI & DS students do not take (see src/data/offered.py).
+                if not is_offered(subject["code"]):
+                    continue
                 name = subject["name"]
                 modules = subject["modules"]
                 tree[y][s][name] = [m["title"] for m in modules]

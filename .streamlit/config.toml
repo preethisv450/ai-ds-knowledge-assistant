@@ -8,3 +8,5 @@ font = "sans serif"
 
 [server]
 headless = true
+# Serves ./static at /app/static so the Notes page can open a PDF in a new tab.
+enableStaticServing = true

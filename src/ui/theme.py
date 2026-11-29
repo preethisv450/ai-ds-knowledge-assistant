@@ -16,6 +16,7 @@ PAGES = [
     "Module Assistant",
     "Regulation Chatbot",
     "Knowledge Network",
+    "Notes",
     "Timetable",
 ]
 
@@ -25,6 +26,7 @@ ICONS = {
     "Module Assistant": '<path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/>',
     "Regulation Chatbot": '<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>',
     "Knowledge Network": '<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/>',
+    "Notes": '<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M9 7h7M9 11h5"/>',
     "Timetable": '<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/>',
     "logo": '<path d="M22 10 12 5 2 10l10 5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/><path d="M22 10v6"/>',
     "user": '<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',
@@ -105,7 +107,9 @@ html, body, [data-testid="stApp"]{background:var(--bg);}
   padding:6px 12px calc(6px + env(safe-area-inset-bottom)) !important; gap:0 !important;}
 .st-key-bottom_nav [data-testid="stWidgetLabel"]{display:none !important;}
 .st-key-bottom_nav [data-testid="stElementContainer"], .st-key-bottom_nav [data-testid="stRadio"]{width:100% !important;}
-.st-key-bottom_nav [role="radiogroup"]{display:grid !important; grid-template-columns:repeat(5,minmax(0,1fr)); gap:4px;
+.st-key-bottom_nav [role="radiogroup"]{display:grid !important;
+  /* One column per page, set from PAGES so adding a page cannot wrap the bar. */
+  grid-template-columns:repeat(var(--nav-items,5),minmax(0,1fr)); gap:4px;
   max-width:none; margin:0 auto; width:100%;}
 .st-key-bottom_nav [role="radiogroup"] > *{display:flex; min-width:0;}
 .st-key-bottom_nav [role="radiogroup"] label{flex:1; display:flex !important; flex-direction:column; align-items:center;
@@ -116,7 +120,7 @@ html, body, [data-testid="stApp"]{background:var(--bg);}
 .st-key-bottom_nav [role="radiogroup"] label:hover{background:var(--blue-50); color:var(--navy);}
 .st-key-bottom_nav [role="radiogroup"] label::before{content:""; width:22px; height:22px; flex:none; background-color:currentColor;
   -webkit-mask:var(--ico) center/contain no-repeat; mask:var(--ico) center/contain no-repeat;}
-.st-key-bottom_nav [role="radiogroup"] label p{font-size:.74rem; font-weight:500; line-height:1.15; margin:0; text-align:center; color:inherit !important;}
+.st-key-bottom_nav [role="radiogroup"] label p{font-size:.72rem; font-weight:500; line-height:1.15; margin:0; text-align:center; color:inherit !important;}
 .st-key-bottom_nav [role="radiogroup"] label:has(input:checked){background:var(--blue-100); color:var(--navy);}
 .st-key-bottom_nav [role="radiogroup"] label:has(input:checked) p{font-weight:700;}
 /*ICON_RULES*/
@@ -339,7 +343,8 @@ hr{border-color:var(--line) !important;}
 
 def _icon_rules():
     rules = [
-        f':root{{--ico-book:url("{_mask_uri("Module Assistant")}"); --ico-send:url("{_mask_uri("send")}"); '
+        f':root{{--nav-items:{len(PAGES)}; --ico-book:url("{_mask_uri("Module Assistant")}"); '
+        f'--ico-send:url("{_mask_uri("send")}"); '
         f'--ico-clip:url("{_mask_uri("clip")}");}}'
     ]
     # bottom navigation, one icon per page
