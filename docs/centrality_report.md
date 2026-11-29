@@ -1,6 +1,6 @@
 # Concept centrality — D12
 
-Graph: 406 concepts, 394 relations, built by `scripts/build_concept_graph.py`.
+Graph: 2033 concepts, 1957 relations, built by `scripts/build_concept_graph.py`.
 Measures are Freeman's degree and betweenness centrality, both normalised, computed with NetworkX on the directed graph.
 
 - **prerequisites** — concepts that must come first (in-degree)
@@ -13,16 +13,16 @@ These carry the most traffic between topics. Skipping one blocks the largest num
 
 | Rank | Concept | Subject | Module | Betweenness | Leads to |
 |---|---|---|---|---|---|
-| 1 | Addition and Subtraction of Signed Numbers | 23DC3ESCOA | 23DC3ESCOA-M4 | 0.0003 | 10 |
-| 2 | Types of correlation | 23DS3PCFDS | 23DS3PCFDS-M3 | 0.0003 | 10 |
-| 3 | Unary Relational Operations | 23DC3PCDBM | 23DC3PCDBM-M3 | 0.0003 | 10 |
-| 4 | Semiconductor RAM Memories | 23DC3ESCOA | 23DC3ESCOA-M3 | 0.0003 | 7 |
-| 5 | single and multiple data imputation | 23DS3PCFDS | 23DS3PCFDS-M4 | 0.0003 | 10 |
-| 6 | Introduction to Transaction Processing | 23DC3PCDBM | 23DC3PCDBM-M4 | 0.0003 | 7 |
-| 7 | CPU Scheduling- Basic concepts | 23DC4PCOPS | 23DC4PCOPS-M3 | 0.0003 | 10 |
-| 8 | Context Free Grammars | 23DC4ESTOC | 23DC4ESTOC-M3 | 0.0003 | 10 |
-| 9 | array representations of stacks | 23DC3PCDSC | 23DC3PCDSC-M3 | 0.0003 | 9 |
-| 10 | tree representation | 23DC3PCDSC | 23DC3PCDSC-M4 | 0.0003 | 9 |
+| 1 | Addition and Subtraction of Signed Numbers | 23DC3ESCOA | 23DC3ESCOA-M4 | 0.0000 | 10 |
+| 2 | Algebraic and transcendental functions | 25MA2BSCEM | 25MA2BSCEM-M4 | 0.0000 | 10 |
+| 3 | Algebraic and transcendental functions | 25MA2BSMCS | 25MA2BSMCS-M4 | 0.0000 | 10 |
+| 4 | Application Paradigms | 23DS6PCCCT | 23DS6PCCCT-M2 | 0.0000 | 10 |
+| 5 | Binary operations | 25MA2BSMCS | 25MA2BSMCS-M2 | 0.0000 | 10 |
+| 6 | CPU Scheduling- Basic concepts | 23DC4PCOPS | 23DC4PCOPS-M3 | 0.0000 | 10 |
+| 7 | Calorific values | 25CY2BSCCV | 25CY2BSCCV-M2 | 0.0000 | 10 |
+| 8 | Context Free Grammars | 23DC4ESTOC | 23DC4ESTOC-M3 | 0.0000 | 10 |
+| 9 | Cryptographic primitives- Hash function | 23DS8PEBCT | 23DS8PEBCT-M2 | 0.0000 | 10 |
+| 10 | Data Store and Characteristic features | 23DS5PCBDA | 23DS5PCBDA-M2 | 0.0000 | 10 |
 
 ## Top 20 by degree centrality
 
@@ -30,26 +30,26 @@ Degree centrality counts direct connections, so this is a measure of how densely
 
 | Concept | Subject | Prerequisites | Leads to | Degree |
 |---|---|---|---|---|
-| Addition and Subtraction of Signed Numbers | 23DC3ESCOA | 1 | 10 | 0.0272 |
-| CPU Scheduling- Basic concepts | 23DC4PCOPS | 1 | 10 | 0.0272 |
-| Context Free Grammars | 23DC4ESTOC | 1 | 10 | 0.0272 |
-| Entity types | 23DC3PCDBM | 1 | 10 | 0.0272 |
-| Obtaining data | 23DS3PCFDS | 1 | 10 | 0.0272 |
-| Process Concept | 23DC4PCOPS | 1 | 10 | 0.0272 |
-| String Matching | 23DC4PCDAA | 1 | 10 | 0.0272 |
-| Types of correlation | 23DS3PCFDS | 1 | 10 | 0.0272 |
-| Unary Relational Operations | 23DC3PCDBM | 1 | 10 | 0.0272 |
-| single and multiple data imputation | 23DS3PCFDS | 1 | 10 | 0.0272 |
-| Foundations of Artificial Intelligence | 23AI3PCIAI | 0 | 10 | 0.0247 |
-| Instruction Execution | 23DC3ESCOA | 1 | 9 | 0.0247 |
-| Network Layer Services | 23DS4PCCON | 1 | 9 | 0.0247 |
-| Overview of Physical Storage Media | 23DC3PCDBM | 1 | 9 | 0.0247 |
-| Problems That Computers Cannot Solve | 23DC4ESTOC | 1 | 9 | 0.0247 |
-| What operating systems do | 23DC4PCOPS | 0 | 10 | 0.0247 |
-| array representations of stacks | 23DC3PCDSC | 1 | 9 | 0.0247 |
-| tree representation | 23DC3PCDSC | 1 | 9 | 0.0247 |
-| Bayes Theorem and Concept Learning | 23DS4PCMLG | 1 | 8 | 0.0222 |
-| Benefits and features | 23DC4PCOPS | 1 | 8 | 0.0222 |
+| Addition and Subtraction of Signed Numbers | 23DC3ESCOA | 1 | 10 | 0.0054 |
+| Algebraic and transcendental functions | 25MA2BSCEM | 1 | 10 | 0.0054 |
+| Algebraic and transcendental functions | 25MA2BSMCS | 1 | 10 | 0.0054 |
+| Application Paradigms | 23DS6PCCCT | 1 | 10 | 0.0054 |
+| Binary operations | 25MA2BSMCS | 1 | 10 | 0.0054 |
+| CPU Scheduling- Basic concepts | 23DC4PCOPS | 1 | 10 | 0.0054 |
+| Calorific values | 25CY2BSCCV | 1 | 10 | 0.0054 |
+| Context Free Grammars | 23DC4ESTOC | 1 | 10 | 0.0054 |
+| Cryptographic primitives- Hash function | 23DS8PEBCT | 1 | 10 | 0.0054 |
+| Data Store and Characteristic features | 23DS5PCBDA | 1 | 10 | 0.0054 |
+| Designing a Document Editor- Design Problems | 23AI8PEDPT | 1 | 10 | 0.0054 |
+| Dictionary as a set of counters | 25CS1ESIPP | 1 | 10 | 0.0054 |
+| Embedded Computing Basics - Microcontrollers | 23DS5PEIOT | 1 | 10 | 0.0054 |
+| English Word Classes | 23DS6PCNLP | 1 | 10 | 0.0054 |
+| Entity types | 23DC3PCDBM | 1 | 10 | 0.0054 |
+| Erosion / Dilation | 23AI6PEVAL | 1 | 10 | 0.0054 |
+| Generation of sinusoidal voltage | 25EE1PSBEE | 1 | 10 | 0.0054 |
+| Generation of three-phase system | 25EE1PSBEE | 1 | 10 | 0.0054 |
+| Green Buildings- Features | 25CV1ESBSM | 1 | 10 | 0.0054 |
+| Hough Transforms | 23AI6PEVAL | 1 | 10 | 0.0054 |
 
 ## Starting points
 
@@ -57,16 +57,16 @@ Concepts with no prerequisites, ranked by how much follows from them. These are 
 
 | Concept | Subject | Module | Leads to |
 |---|---|---|---|
+| Bits and Their Storage | 25CS1ESEIT | 25CS1ESEIT-M1 | 10 |
+| Cloud Infrastructure | 23DS6PCCCT | 23DS6PCCCT-M1 | 10 |
+| Computer Security Concepts | 23DS5PECNS | 23DS5PECNS-M1 | 10 |
+| DC circuits | 25EE1PSBEE | 25EE1PSBEE-M1 | 10 |
+| Definite and indefinite integrals of single-variable functions | 25MA2BSCEM | 25MA2BSCEM-M1 | 10 |
+| Definite and indefinite integrals of single-variable functions | 25MA2BSMCS | 25MA2BSMCS-M1 | 10 |
+| Definition and Characteristics of IoT | 23DS5PEIOT | 23DS5PEIOT-M1 | 10 |
+| Definition of AI | 25CS1ETIAA | 25CS1ETIAA-M1 | 10 |
+| Electrochemistry of corrosion and sensors Smart systems-introduction | 25CY1BSCCS | 25CY1BSCCS-M1 | 10 |
 | Foundations of Artificial Intelligence | 23AI3PCIAI | 23AI3PCIAI-M1 | 10 |
-| What operating systems do | 23DC4PCOPS | 23DC4PCOPS-M1 | 10 |
-| Characteristics of Database approach | 23DC3PCDBM | 23DC3PCDBM-M1 | 9 |
-| Data Communications | 23DS4PCCON | 23DS4PCCON-M1 | 9 |
-| Describing Data science | 23DS3PCFDS | 23DS3PCFDS-M1 | 9 |
-| Types of Machine Learning | 23DS4PCMLG | 23DS4PCMLG-M1 | 9 |
-| During Cycle 1 | 23DS4AEDVZ | 23DS4AEDVZ-M1 | 8 |
-| Data Management concepts | 23DC3PCDSC | 23DC3PCDSC-M1 | 7 |
-| Functional Units | 23DC3ESCOA | 23DC3ESCOA-M1 | 7 |
-| Central Concepts of Automata Theory | 23DC4ESTOC | 23DC4ESTOC-M1 | 6 |
 
 ## Links that cross subjects
 
@@ -74,4 +74,4 @@ Concepts with no prerequisites, ranked by how much follows from them. These are 
 
 _None._
 
-Full table for all 406 concepts: `data/processed/centrality.csv`.
+Full table for all 2033 concepts: `data/processed/centrality.csv`.
