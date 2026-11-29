@@ -2,146 +2,92 @@
 
 Method: Louvain (Blondel et al. 2008), run with `networkx.community.louvain_communities` on the undirected form of the concept graph, weighted by relation strength, seed 42, resolution 1.0.
 
-- Communities found: **21**
-- Modularity: **0.924**
-- Concepts: 151 across 141 relations
+- Communities found: **12**
+- Modularity: **0.905**
+- Concepts: 155 across 143 relations
 
 Modularity above about 0.3 means the clustering found real structure rather than splitting an evenly connected graph at random.
 
 ## Communities
 
-### 1. Artificial Intelligence — core
+### 1. Computer Organization and Architecture — core
 
-15 concepts · 67% from its dominant module or subject · subjects: AI201, CS102
+15 concepts · 100% from its dominant module or subject · subjects: 23DC3ESCOA
 
-State Space Search, A Star Search, Breadth First Search, Graph Traversal, Admissibility, Binary Tree, Depth First Search, Heuristic Function, and 7 more
+Design of Fast Adders, Introduction to Assembly Language Concepts, Memory System, Basic Processing Unit, Functional Units, Additional Instructions, Basic Concepts, Basic Input/Output, and 7 more
 
-### 2. Programming in C — core
+### 2. Data Structures — core
 
-15 concepts · 67% from its dominant module or subject · subjects: CS101, CS102
+15 concepts · 100% from its dominant module or subject · subjects: 23DC3PCDSC
 
-Pointer, Singly Linked List, Array, Static Array, Array Indexing, Pointer Arithmetic, String, Abstract Data Type, and 7 more
+Linear list, array representations of stacks, tree representation, Balanced Trees, Introduction To Data Structure, AVL Trees, Binary tree, Data Management concepts, and 7 more
 
-### 3. Across subjects: Machine Learning, AI Ethics and Governance
+### 3. Database Management Systems — core
 
-12 concepts · 58% from its dominant module or subject · subjects: DS202, DS402
+15 concepts · 100% from its dominant module or subject · subjects: 23DC3PCDBM
 
-Fairness Metric, Overfitting, Supervised Learning, Train Test Split, Training Data Bias, Bias Variance Tradeoff, Cross Validation, Linear Regression, and 4 more
+Entity Relation Model, Relation Algebra, Transaction Processing Concepts, Introduction to Database Systems, Storage Systems, An Example, Characteristics of Database approach, Entity types, and 7 more
 
-### 4. Across subjects: Engineering Mathematics I, Deep Learning
+### 4. Introduction to Artificial Intelligence — core
 
-10 concepts · 50% from its dominant module or subject · subjects: DS301, MA101
+15 concepts · 100% from its dominant module or subject · subjects: 23AI3PCIAI
 
-Derivative, Backpropagation, Activation Function, Feedforward Network, Loss Function, Perceptron, Chain Rule, Definite Integral, and 2 more
+Constraint propagation, Heuristic Search Strategies, Logical Agents - Knowledge–based agents, Basic Probability Notation, Introduction to AI, A* algorithm, Alpha-Beta Search, Back tracking search for CSPs, and 7 more
 
-### 5. Natural Language Processing — core
+### 5. Foundations of Data Science — core
 
-10 concepts · 100% from its dominant module or subject · subjects: DS302
+15 concepts · 100% from its dominant module or subject · subjects: 23DS3PCFDS
 
-Bag of Words, Machine Translation, Named Entity Recognition, Question Answering, Stemming, Stopword Removal, Text Classification, Tokenization, and 2 more
+Correlation Analysis, Dealing with missing data, Statistics & Probability, Data Analytics on Text, Introduction to Data Science, Cleaning and Parsing, Describing Data science, Entropy based techniques, and 7 more
 
-### 6. Across subjects: Natural Language Processing, Deep Learning
+### 6. Theory of Computation — core
 
-10 concepts · 50% from its dominant module or subject · subjects: DS301, DS302
+15 concepts · 100% from its dominant module or subject · subjects: 23DC4ESTOC
 
-Attention Mechanism, Contextual Embedding, LSTM, Pretrained Language Model, Recurrent Network, Transformer, Word Embedding, Word2Vec, and 2 more
+Context Free Grammars, Pushdown Automata, Regular Expressions and Languages, Introduction to Finite Automata, Introduction to Turing Machine, Applications of Context Free Grammars, Central Concepts of Automata Theory, Definition of the Pushdown Automaton, and 7 more
 
-### 7. Across subjects: Big Data Analytics, Database Systems
+### 7. Operating Systems — core
 
-10 concepts · 50% from its dominant module or subject · subjects: CS201, DS401
+15 concepts · 100% from its dominant module or subject · subjects: 23DC4PCOPS
 
-Select Query, Partitioning, Data Replication, HDFS, Relational Model, Aggregate Function, CAP Theorem, Distributed File System, and 2 more
+CPU Scheduling- Basic concepts, Memory Management Strategies, Process Concept, Introduction to Operating Systems, Virtual Machines, Benefits and features, Building Blocks, Contiguous memory allocation, and 7 more
 
-### 8. Knowledge Representation
+### 8. Computer Networks — core
 
-7 concepts · 100% from its dominant module or subject · subjects: AI201
+15 concepts · 100% from its dominant module or subject · subjects: 23DS4PCCON
 
-Forward Chaining, Inference, Backward Chaining, First Order Logic, Horn Clause, Propositional Logic, Resolution
+Data Link Layer, Network Layer, Transport Layer, Application Layer, Data Communications, DNS— The Internet’s Directory Service, Error Detection and Correction, Link Layer Addressing, and 7 more
 
-### 9. Linear Algebra
+### 9. Machine Learning — core
 
-6 concepts · 83% from its dominant module or subject · subjects: DS202, MA101
+15 concepts · 100% from its dominant module or subject · subjects: 23DS4PCMLG
 
-Determinant, Eigenvalue, Matrix Operations, Principal Component Analysis, Matrix Inverse, Vector Space
+Ensemble Learning and Random Forests, Probabilistic Learning Bayesian Learning, Support Vector Machines, Machine Learning Landscape, Other Clustering Algorithms, Bagging and Pasting, Bayes Theorem and Concept Learning, Challenges of Machine Learning, and 7 more
 
-### 10. Differential Equations
+### 10. Design and Analysis of Algorithms — core
 
-5 concepts · 100% from its dominant module or subject · subjects: MA101
+14 concepts · 100% from its dominant module or subject · subjects: 23DC4PCDAA
 
-Linear First Order Equation, Second Order Linear Equation, Separable Equation, Differential Equation, Laplace Transform
+Dynamic Programming, Merge sort, String Matching, Introduction to Algorithm, n-Queens Problem, Analysis of Algorithm Efficiency, Coin Problem, Exhaustive Search, and 6 more
 
-### 11. Basics and Control Flow
+### 11. Course content
 
-5 concepts · 100% from its dominant module or subject · subjects: CS101
+3 concepts · 100% from its dominant module or subject · subjects: 22CS3AEFWD
 
-Conditional Statement, Data Type, Operator, Loop, Variable
+A Introduction, Node JS, Under this project work
 
-### 12. Stacks and Queues
+### 12. About the course
 
-5 concepts · 100% from its dominant module or subject · subjects: CS102
+3 concepts · 100% from its dominant module or subject · subjects: 23DS4AEDVZ
 
-Queue, Stack, Circular Queue, Priority Queue, Stack Application
-
-### 13. ER Modelling
-
-5 concepts · 100% from its dominant module or subject · subjects: CS201
-
-Cardinality, Entity, Relationship, Attribute, ER Diagram
-
-### 14. Normalization
-
-5 concepts · 100% from its dominant module or subject · subjects: CS201
-
-First Normal Form, Second Normal Form, Third Normal Form, Boyce Codd Normal Form, Functional Dependency
-
-### 15. Convolutional Networks
-
-5 concepts · 100% from its dominant module or subject · subjects: DS301
-
-CNN Architecture, Convolution, Filter Kernel, Pooling, Transfer Learning
-
-### 16. MapReduce and Spark
-
-5 concepts · 100% from its dominant module or subject · subjects: DS401
-
-MapReduce, Mapper and Reducer, Spark RDD, Shuffle and Sort, Spark DataFrame
-
-### 17. Streaming Analytics
-
-5 concepts · 100% from its dominant module or subject · subjects: DS401
-
-Event Time, Message Queue, Streaming Data, Stream Processing, Windowing
-
-### 18. Privacy and Data Protection
-
-5 concepts · 100% from its dominant module or subject · subjects: DS402
-
-Anonymisation, Consent, Personal Data, Data Minimisation, Differential Privacy
-
-### 19. Regulation and Accountability
-
-5 concepts · 100% from its dominant module or subject · subjects: DS402
-
-AI Regulation, Auditability, Model Documentation, Accountability, Risk Assessment
-
-### 20. Unsupervised Learning
-
-3 concepts · 100% from its dominant module or subject · subjects: DS202
-
-Centroid, Clustering, K Means
-
-### 21. Model Evaluation
-
-3 concepts · 100% from its dominant module or subject · subjects: DS202
-
-Confusion Matrix, Precision and Recall, ROC Curve
+About the course, During Cycle 1, Seaborn etc
 
 ## Do the clusters make sense?
 
-- **Alignment with the syllabus.** 17 of 21 communities are at least 60% one module or subject, which is what you would expect if the hand-written relations follow the teaching order.
-- **Communities spanning subjects:** 7. These are the interesting ones: they show where the curriculum genuinely connects across subject boundaries.
+- **Alignment with the syllabus.** 12 of 12 communities are at least 60% one module or subject, which is what you would expect if the hand-written relations follow the teaching order.
+- **Communities spanning subjects:** 0. None, so every cluster sits inside one subject.
 - **Single-concept communities:** 0. None, so every concept belongs to a group.
 
 Re-run with `--resolution=0.8` for fewer, larger communities or `--resolution=1.4` for more, smaller ones, and `--seed=` to confirm the grouping is stable.
 
-Full assignment for all 151 concepts: `data/processed/communities.csv`.
+Full assignment for all 155 concepts: `data/processed/communities.csv`.

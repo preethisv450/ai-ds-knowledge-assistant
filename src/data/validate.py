@@ -140,8 +140,14 @@ def validate_manifest(manifest, curriculum=None, pdf_dir=PDF_DIR):
                 out.append(_f("error", file, f"module {mid} ends on page {last} but the file has {page_count} pages"))
             covered.append((first, last, mid))
         covered.sort()
-        for (f1, l1, m1), (f2, _, m2) in zip(covered, covered[1:]):
+        for (f1, l1, m1), (f2, l2, m2) in zip(covered, covered[1:]):
             if f2 <= l1:
+                # Units of one course printed on shared pages give every module the
+                # same range; that is the document's shape, not a mistake. A partial
+                # overlap still is one.
+                same_subject = subject_of_module(m1) and subject_of_module(m1) == subject_of_module(m2)
+                if same_subject and (f1, l1) == (f2, l2):
+                    continue
                 out.append(_f("error", file, f"modules {m1} and {m2} both claim page {f2}"))
         if covered:
             pages_used = {p for f1, l1, _ in covered for p in range(f1, l1 + 1)}
@@ -154,7 +160,15 @@ def validate_manifest(manifest, curriculum=None, pdf_dir=PDF_DIR):
 def validate_coverage(curriculum, manifest):
     """Which subjects in the curriculum have no document behind them."""
     out = []
-    documented = {(e.get("subject_code") or "").upper() for e in (manifest or {}).values()}
+    documented = set()
+    for e in (manifest or {}).values():
+        if e.get("subject_code"):
+            documented.add(e["subject_code"].upper())
+        # A single PDF can cover several subjects; take them from its module ids.
+        for mid in (e.get("modules") or {}):
+            code_from_module = subject_of_module(mid)
+            if code_from_module:
+                documented.add(code_from_module.upper())
     for year, sem, subject in iter_subjects(curriculum or {}):
         code = (subject.get("code") or "").upper()
         if code and code not in documented:

@@ -19,8 +19,11 @@ SUBJECT_OPTIONAL = ("credits", "hours", "prerequisites", "source_file")
 MODULE_OPTIONAL = ("topics", "hours")
 
 # --- value rules -------------------------------------------------------------
-SUBJECT_CODE = re.compile(r"^[A-Z]{2,4}\d{3}[A-Z]?$")   # CS101, AI201, DS402A
-MODULE_ID = re.compile(r"^([A-Z]{2,4}\d{3}[A-Z]?)-M(\d{1,2})$")  # AI201-M1
+# Two shapes: the short form (CS101, AI201, DS402A) and the year-prefixed form
+# used by autonomous colleges (23AI3PCIAI = 23 + dept + semester + category + course).
+_CODE_RE = r"(?:[A-Z]{2,4}\d{3}[A-Z]?|\d{2}[A-Z]{2,4}\d[A-Z]{2}[A-Z]{2,4})"
+SUBJECT_CODE = re.compile(rf"^{_CODE_RE}$")
+MODULE_ID = re.compile(rf"^({_CODE_RE})-M(\d{{1,2}})$")  # AI201-M1, 23AI3PCIAI-M1
 MAX_CREDITS = 10
 DOC_TYPES = ("syllabus", "regulation", "other")
 RELATION_TYPES = ("prerequisite", "related-to")
