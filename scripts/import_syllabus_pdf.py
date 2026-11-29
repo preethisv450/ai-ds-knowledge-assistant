@@ -104,7 +104,7 @@ def unit_title(block, n):
     return head[:70] if ok else f"Unit {n}"
 
 
-def topics_of(block, limit=12):
+def topics_of(block, limit=16):
     """The comma- and semicolon-separated phrases inside a unit block."""
     text = re.sub(r"\s{2,}", " ", " ".join(block))
     parts = re.split(r"[,;.]\s+|:\s+", text)
