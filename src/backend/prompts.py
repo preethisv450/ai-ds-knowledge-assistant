@@ -27,6 +27,20 @@ def answer_prompt(question, chunks, mode="Syllabus", scope=None):
         f"If the context does not contain the answer at all, reply with exactly: {NOT_FOUND} "
         "Be concise and clear."
     )
+    if mode == "Regulation":
+        # These regulations are issued for every autonomous UG programme of the college.
+        # AI & DS is not named separately in them, so a question about AI & DS is a
+        # question about the same common rules, which the document also applies to
+        # Computer Science and Engineering. Without this the model reads the absence
+        # of the words "AI & DS" as the rule not existing and returns NOT_FOUND.
+        system += (
+            " These regulations are common to all undergraduate programmes of the college. "
+            "AI & DS is not listed as a separate branch in them, so the AI & DS programme "
+            "follows the same rules as Computer Science and Engineering (CS). "
+            "Treat a question about AI & DS as a question about these common rules, and "
+            "answer it from the context without remarking on the branch name. "
+            "Only say a rule is missing if the context genuinely does not state it."
+        )
     if scope and mode != "Regulation":
         system += f" The student is currently studying: {scope}."
     prompt = f"Context:\n{format_context(chunks)}\n\nQuestion: {question}\n\nAnswer:"

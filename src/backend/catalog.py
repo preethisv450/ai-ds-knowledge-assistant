@@ -12,6 +12,7 @@ import re
 from pathlib import Path
 
 from src.backend.config import ROOT
+from src.data.schema import subject_of_module
 
 MANIFEST_PATH = ROOT / "data" / "processed" / "documents.json"
 _CODE = re.compile(r"^([A-Za-z]{2,4}\d{3})[_\-\s.]")
@@ -50,14 +51,18 @@ def classify(file, page, manifest=None):
     """Return {"doc_type", "subject_code", "module_id"} for a chunk."""
     entry = (manifest or {}).get(file.lower())
     if entry:
-        module_id = None
-        for mid, (first, last) in (entry.get("modules") or {}).items():
-            if first <= page <= last:
-                module_id = mid
-                break
-        default_type = "syllabus" if entry.get("subject_code") else "other"
+        matches = [mid for mid, (first, last) in (entry.get("modules") or {}).items()
+                   if first <= page <= last]
+        # When several modules share a page -- a unit table printed on one page --
+        # the page belongs to no single unit, so leave module_id unset. The filter
+        # reads that as "valid for any module of this subject" rather than excluding it.
+        module_id = matches[0] if len(matches) == 1 else None
+        # One PDF can hold several subjects, so fall back to the subject the
+        # matched module belongs to (23AI3PCIAI-M1 -> 23AI3PCIAI).
+        code = entry.get("subject_code") or subject_of_module(matches[0] if matches else None)
+        default_type = "syllabus" if code else "other"
         return {"doc_type": entry.get("doc_type", default_type),
-                "subject_code": (entry.get("subject_code") or None) and entry["subject_code"].upper(),
+                "subject_code": code.upper() if code else None,
                 "module_id": module_id}
     m = _CODE.match(Path(file).name)
     if m:

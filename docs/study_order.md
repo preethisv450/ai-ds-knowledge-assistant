@@ -6,128 +6,136 @@ Written from the concept graph, not from opinion. Every claim below comes from `
 
 They need nothing before them, and the most other concepts follow from them. If you are starting a subject cold, start here.
 
-- **Pointer** (Programming in C) — 4 concepts build on it
-- **Supervised Learning** (Machine Learning) — 4 concepts build on it
-- **Array** (Programming in C) — 3 concepts build on it
-- **Inference** (Artificial Intelligence) — 3 concepts build on it
-- **AI Regulation** (AI Ethics and Governance) — 2 concepts build on it
-- **Binary Tree** (Data Structures) — 2 concepts build on it
-- **Clustering** (Machine Learning) — 2 concepts build on it
-- **Confusion Matrix** (Machine Learning) — 2 concepts build on it
+- **Data Communications** (Computer Networks) — 3 concepts build on it
+- **Functional Units** (Computer Organization and Architecture) — 3 concepts build on it
+- **Introduction To Data Structure** (Data Structures) — 3 concepts build on it
+- **Introduction to AI** (Introduction to Artificial Intelligence) — 3 concepts build on it
+- **Introduction to Algorithm** (Design and Analysis of Algorithms) — 3 concepts build on it
+- **Introduction to Data Science** (Foundations of Data Science) — 3 concepts build on it
+- **Introduction to Database Systems** (Database Management Systems) — 3 concepts build on it
+- **Introduction to Finite Automata** (Theory of Computation) — 3 concepts build on it
 
 ## Do not skip these
 
 These sit on the paths between topics. Miss one and the concepts beyond it stop making sense, even if the syllabus treats it as a small item.
 
-- **Backpropagation** (Deep Learning) — bridge score 0.0016, 1 concepts beyond it
-- **Convolution** (Deep Learning) — bridge score 0.0014, 1 concepts beyond it
-- **Filter Kernel** (Deep Learning) — bridge score 0.0012, 1 concepts beyond it
-- **Loss Function** (Deep Learning) — bridge score 0.0011, 1 concepts beyond it
-- **Feedforward Network** (Deep Learning) — bridge score 0.0009, 1 concepts beyond it
-- **Pooling** (Deep Learning) — bridge score 0.0009, 1 concepts beyond it
-- **State Space Search** (Artificial Intelligence) — bridge score 0.0009, 2 concepts beyond it
-- **Activation Function** (Deep Learning) — bridge score 0.0007, 1 concepts beyond it
+- **CPU Scheduling- Basic concepts** (Operating Systems) — bridge score 0.0007, 3 concepts beyond it
+- **Constraint propagation** (Introduction to Artificial Intelligence) — bridge score 0.0007, 3 concepts beyond it
+- **Context Free Grammars** (Theory of Computation) — bridge score 0.0007, 3 concepts beyond it
+- **Correlation Analysis** (Foundations of Data Science) — bridge score 0.0007, 3 concepts beyond it
+- **Memory System** (Computer Organization and Architecture) — bridge score 0.0007, 3 concepts beyond it
+- **Network Layer** (Computer Networks) — bridge score 0.0007, 3 concepts beyond it
+- **Probabilistic Learning Bayesian Learning** (Machine Learning) — bridge score 0.0007, 3 concepts beyond it
+- **Relation Algebra** (Database Management Systems) — bridge score 0.0007, 3 concepts beyond it
 
 ## Where one subject depends on another
 
 These are easy to miss because they cross a timetable boundary: the concept you need was taught in a different subject.
 
-- Learn **Supervised Learning** (Machine Learning) before **Perceptron** (Deep Learning)
-- Learn **Overfitting** (Machine Learning) alongside **Training Data Bias** (AI Ethics and Governance)
-- Learn **Train Test Split** (Machine Learning) alongside **Fairness Metric** (AI Ethics and Governance)
-- Learn **Derivative** (Engineering Mathematics I) before **Backpropagation** (Deep Learning)
-- Learn **Eigenvalue** (Engineering Mathematics I) before **Principal Component Analysis** (Machine Learning)
-- Learn **Array** (Programming in C) before **Static Array** (Data Structures)
-- Learn **Pointer** (Programming in C) before **Singly Linked List** (Data Structures)
-- Learn **Graph Traversal** (Data Structures) before **State Space Search** (Artificial Intelligence)
-- Learn **Relational Model** (Database Systems) alongside **Partitioning** (Big Data Analytics)
-- Learn **Transformer** (Deep Learning) before **Pretrained Language Model** (Natural Language Processing)
 
 ## Order within each subject
 
 Each step only needs the steps above it. Concepts on the same line can be learnt in any order.
 
-### Artificial Intelligence (AI201)
+### Full Stack Web development (22CS3AEFWD)
 
-1. Heuristic Function, Inference, PEAS Description, Propositional Logic, Rational Agent
-2. Admissibility, Backward Chaining, First Order Logic, Horn Clause, State Space Search, Task Environment
-3. Breadth First Search, Depth First Search, Forward Chaining, Optimality, Resolution
-4. A Star Search
+1. A Introduction
+2. Node JS, Under this project work
 
-### Programming in C (CS101)
+### Introduction to Artificial Intelligence (23AI3PCIAI)
 
-1. Array, Pointer, Variable
-2. Array Indexing, Data Type, Dynamic Memory, Function Pointer, Pointer Arithmetic, String
-3. Multidimensional Array, Operator, Pointer to Array, String Function
-4. Conditional Statement
-5. Loop
+1. Introduction to AI
+2. Foundations of Artificial Intelligence, Heuristic Search Strategies, History of Artificial Intelligence
+3. A* algorithm, Best-first Search, Constraint propagation
+4. Alpha-Beta Search, Back tracking search for CSPs, Logical Agents - Knowledge–based agents
+5. Basic Probability Notation, Propositional logic, The Wumpus world
+6. Baye’s Rule and its use, Inference using Full Joint Distributions
 
-### Data Structures (CS102)
+### Computer Organization and Architecture (23DC3ESCOA)
 
-1. Abstract Data Type, Binary Tree, Graph Representation, Stack
-2. Binary Search Tree, Queue, Stack Application, Static Array, Tree Traversal
-3. Circular Queue, Graph Traversal, Priority Queue, Singly Linked List
-4. Circular Linked List, Doubly Linked List
+1. Functional Units
+2. Basic Operational Concepts, Introduction to Assembly Language Concepts, Number Representation and Arithmetic Operations
+3. Additional Instructions, Basic Input/Output, Memory System
+4. Basic Concepts, Design of Fast Adders, Semiconductor RAM Memories
+5. Basic Processing Unit, Bit-Pair Recoding of Multipliers, Multiplication of Unsigned Numbers
+6. Instruction Execution, Some Fundamental Concepts
 
-### Database Systems (CS201)
+### Database Management Systems (23DC3PCDBM)
 
-1. Entity, Functional Dependency, Relational Model
-2. Attribute, First Normal Form, Relationship, Select Query
-3. Aggregate Function, Cardinality, Join, Second Normal Form, Subquery
-4. ER Diagram, Third Normal Form
-5. Boyce Codd Normal Form
+1. Introduction to Database Systems
+2. An Example, Characteristics of Database approach, Entity Relation Model
+3. Entity types, Relation Algebra, a sample Database Application
+4. SELECT and PROJECT, Transaction Processing Concepts, Unary Relational Operations
+5. Introduction to Transaction Processing, Storage Systems, Transaction and System Concepts
+6. Overview of Physical Storage Media, Storage Interfaces
 
-### Machine Learning (DS202)
+### Data Structures (23DC3PCDSC)
 
-1. Clustering, Confusion Matrix, Overfitting, Principal Component Analysis, Supervised Learning
-2. Bias Variance Tradeoff, Centroid, Linear Regression, Precision and Recall, ROC Curve, Regularisation, Train Test Split
-3. Cross Validation, K Means
+1. Introduction To Data Structure
+2. Data Management concepts, Linear list, allocating a block of memory
+3. Singly linked list implementation, array representations of stacks, circularly linked lists- insertion
+4. and function call tracing, postfix expression evaluation, tree representation
+5. Balanced Trees, Binary tree, properties of trees
+6. AVL Trees, Splay trees
 
-### Deep Learning (DS301)
+### Theory of Computation (23DC4ESTOC)
 
-1. Perceptron, Sequence Data
-2. Activation Function, Recurrent Network
-3. Feedforward Network, LSTM
-4. Attention Mechanism, Loss Function
-5. Backpropagation, Transformer
-6. Convolution
-7. Filter Kernel
-8. Pooling
-9. CNN Architecture
-10. Transfer Learning
+1. Introduction to Finite Automata
+2. Central Concepts of Automata Theory, Deterministic Finite Automata (DFA), Regular Expressions and Languages
+3. Context Free Grammars, Finite Automata and Regular Expressions, Regular Expressions
+4. Applications of Context Free Grammars, Parse trees, Pushdown Automata
+5. Definition of the Pushdown Automaton, Introduction to Turing Machine, The Languages of a PDA
+6. Problems That Computers Cannot Solve, The Turing Machine
 
-### Natural Language Processing (DS302)
+### Design and Analysis of Algorithms (23DC4PCDAA)
 
-1. N Gram Model, Tokenization
-2. Bag of Words, Stopword Removal, Word Embedding
-3. Stemming, Text Classification, Word2Vec
-4. Contextual Embedding, Lemmatization, Named Entity Recognition
-5. Machine Translation, Pretrained Language Model
-6. Question Answering
-7. Text Summarisation
+1. Introduction to Algorithm
+2. Analysis of Algorithm Efficiency, Fundamentals of Algorithmic Problem Solving, String Matching
+3. Exhaustive Search, Knapsack Problem, Merge sort
+4. Dynamic Programming, Heaps and Heap sort, Horner’s Rule
+5. Coin Problem, The Knapsack Problem, n-Queens Problem
+6. Subset-Sum Problem
 
-### Big Data Analytics (DS401)
+### Operating Systems (23DC4PCOPS)
 
-1. Distributed File System, MapReduce, Streaming Data
-2. Event Time, HDFS, Mapper and Reducer, Message Queue, Spark RDD
-3. Data Replication, Shuffle and Sort, Spark DataFrame, Stream Processing, Windowing
-4. Partitioning
-5. CAP Theorem
+1. Introduction to Operating Systems
+2. Operating System operations, Process Concept, What operating systems do
+3. CPU Scheduling- Basic concepts, Operations on Processes, Process Scheduling
+4. Memory Management Strategies, Scheduling algorithms, Scheduling criteria
+5. Contiguous memory allocation, Structure of page table, Virtual Machines
+6. Benefits and features, Building Blocks
 
-### AI Ethics and Governance (DS402)
+### Foundations of Data Science (23DS3PCFDS)
 
-1. AI Regulation, Algorithmic Bias, Personal Data
-2. Anonymisation, Consent, Model Documentation, Risk Assessment, Training Data Bias
-3. Auditability, Data Minimisation, Differential Privacy, Fairness Metric
-4. Accountability, Bias Mitigation, Disparate Impact
+1. Introduction to Data Science
+2. Describing Data science, Statistics & Probability, The data science Venn diagram
+3. Correlation Analysis, Obtaining data, Sampling Data
+4. Dealing with missing data, Types of correlation, correlation coefficient
+5. Data Analytics on Text, Entropy based techniques, single and multiple data imputation
+6. Cleaning and Parsing, Text Mining
 
-### Engineering Mathematics I (MA101)
+### Data Visualization using Tools (23DS4AEDVZ)
 
-1. Differential Equation, Limit, Vector Space
-2. Derivative, Matrix Operations, Separable Equation
-3. Chain Rule, Definite Integral, Determinant, Linear First Order Equation, Taylor Series
-4. Eigenvalue, Matrix Inverse, Second Order Linear Equation
-5. Laplace Transform
+1. About the course
+2. During Cycle 1, Seaborn etc
+
+### Computer Networks (23DS4PCCON)
+
+1. Data Communications
+2. Data Link Layer, Network Models, Network Types
+3. Error Detection and Correction, Link Layer Addressing, Network Layer
+4. Network Layer Services, Packet Switching, Transport Layer
+5. Application Layer, Transport Layer Protocols, User Datagram Protocol
+6. DNS— The Internet’s Directory Service, Standard Client Server Protocols
+
+### Machine Learning (23DS4PCMLG)
+
+1. Machine Learning Landscape
+2. Challenges of Machine Learning, Support Vector Machines, Types of Machine Learning
+3. Linear SVM, Non Linear SVM, Probabilistic Learning Bayesian Learning
+4. Bayes Theorem and Concept Learning, Ensemble Learning and Random Forests, Maximum Likelihood
+5. Bagging and Pasting, Other Clustering Algorithms, Voting Classifiers
+6. Gaussian Mixtures – Anomaly Detection, Selecting Clustering
 
 ## How to read this
 

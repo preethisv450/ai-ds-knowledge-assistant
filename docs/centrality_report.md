@@ -1,6 +1,6 @@
 # Concept centrality — D12
 
-Graph: 151 concepts, 141 relations, built by `scripts/build_concept_graph.py`.
+Graph: 155 concepts, 143 relations, built by `scripts/build_concept_graph.py`.
 Measures are Freeman's degree and betweenness centrality, both normalised, computed with NetworkX on the directed graph.
 
 - **prerequisites** — concepts that must come first (in-degree)
@@ -13,16 +13,16 @@ These carry the most traffic between topics. Skipping one blocks the largest num
 
 | Rank | Concept | Subject | Module | Betweenness | Leads to |
 |---|---|---|---|---|---|
-| 1 | Backpropagation | DS301 | DS301-M1 | 0.0016 | 1 |
-| 2 | Convolution | DS301 | DS301-M2 | 0.0014 | 1 |
-| 3 | Filter Kernel | DS301 | DS301-M2 | 0.0012 | 1 |
-| 4 | Loss Function | DS301 | DS301-M1 | 0.0011 | 1 |
-| 5 | Feedforward Network | DS301 | DS301-M1 | 0.0009 | 1 |
-| 6 | State Space Search | AI201 | AI201-M2 | 0.0009 | 2 |
-| 7 | Pooling | DS301 | DS301-M2 | 0.0009 | 1 |
-| 8 | Activation Function | DS301 | DS301-M1 | 0.0007 | 1 |
-| 9 | Graph Traversal | CS102 | CS102-M3 | 0.0007 | 1 |
-| 10 | Breadth First Search | AI201 | AI201-M2 | 0.0005 | 2 |
+| 1 | CPU Scheduling- Basic concepts | 23DC4PCOPS | 23DC4PCOPS-M3 | 0.0007 | 3 |
+| 2 | Constraint propagation | 23AI3PCIAI | 23AI3PCIAI-M3 | 0.0007 | 3 |
+| 3 | Context Free Grammars | 23DC4ESTOC | 23DC4ESTOC-M3 | 0.0007 | 3 |
+| 4 | Correlation Analysis | 23DS3PCFDS | 23DS3PCFDS-M3 | 0.0007 | 3 |
+| 5 | Memory System | 23DC3ESCOA | 23DC3ESCOA-M3 | 0.0007 | 3 |
+| 6 | Network Layer | 23DS4PCCON | 23DS4PCCON-M3 | 0.0007 | 3 |
+| 7 | Probabilistic Learning Bayesian Learning | 23DS4PCMLG | 23DS4PCMLG-M3 | 0.0007 | 3 |
+| 8 | Relation Algebra | 23DC3PCDBM | 23DC3PCDBM-M3 | 0.0007 | 3 |
+| 9 | array representations of stacks | 23DC3PCDSC | 23DC3PCDSC-M3 | 0.0007 | 3 |
+| 10 | Dealing with missing data | 23DS3PCFDS | 23DS3PCFDS-M4 | 0.0006 | 3 |
 
 ## Top 20 by degree centrality
 
@@ -30,26 +30,26 @@ Degree centrality counts direct connections, so this is a measure of how densely
 
 | Concept | Subject | Prerequisites | Leads to | Degree |
 |---|---|---|---|---|
-| Derivative | MA101 | 1 | 4 | 0.0333 |
-| Fairness Metric | DS402 | 2 | 2 | 0.0267 |
-| Overfitting | DS202 | 1 | 3 | 0.0267 |
-| Pointer | CS101 | 0 | 4 | 0.0267 |
-| Select Query | CS201 | 1 | 3 | 0.0267 |
-| Singly Linked List | CS102 | 2 | 2 | 0.0267 |
-| State Space Search | AI201 | 2 | 2 | 0.0267 |
-| Supervised Learning | DS202 | 0 | 4 | 0.0267 |
-| A Star Search | AI201 | 2 | 1 | 0.0200 |
-| Array | CS101 | 0 | 3 | 0.0200 |
-| Backpropagation | DS301 | 2 | 1 | 0.0200 |
-| Breadth First Search | AI201 | 1 | 2 | 0.0200 |
-| Determinant | MA101 | 1 | 2 | 0.0200 |
-| Forward Chaining | AI201 | 2 | 1 | 0.0200 |
-| Graph Traversal | CS102 | 2 | 1 | 0.0200 |
-| Inference | AI201 | 0 | 3 | 0.0200 |
-| Partitioning | DS401 | 2 | 1 | 0.0200 |
-| Queue | CS102 | 1 | 2 | 0.0200 |
-| Static Array | CS102 | 2 | 1 | 0.0200 |
-| Train Test Split | DS202 | 1 | 2 | 0.0200 |
+| CPU Scheduling- Basic concepts | 23DC4PCOPS | 1 | 3 | 0.0260 |
+| Constraint propagation | 23AI3PCIAI | 1 | 3 | 0.0260 |
+| Context Free Grammars | 23DC4ESTOC | 1 | 3 | 0.0260 |
+| Correlation Analysis | 23DS3PCFDS | 1 | 3 | 0.0260 |
+| Data Link Layer | 23DS4PCCON | 1 | 3 | 0.0260 |
+| Dealing with missing data | 23DS3PCFDS | 1 | 3 | 0.0260 |
+| Design of Fast Adders | 23DC3ESCOA | 1 | 3 | 0.0260 |
+| Dynamic Programming | 23DC4PCDAA | 1 | 3 | 0.0260 |
+| Ensemble Learning and Random Forests | 23DS4PCMLG | 1 | 3 | 0.0260 |
+| Entity Relation Model | 23DC3PCDBM | 1 | 3 | 0.0260 |
+| Heuristic Search Strategies | 23AI3PCIAI | 1 | 3 | 0.0260 |
+| Introduction to Assembly Language Concepts | 23DC3ESCOA | 1 | 3 | 0.0260 |
+| Linear list | 23DC3PCDSC | 1 | 3 | 0.0260 |
+| Logical Agents - Knowledge–based agents | 23AI3PCIAI | 1 | 3 | 0.0260 |
+| Memory Management Strategies | 23DC4PCOPS | 1 | 3 | 0.0260 |
+| Memory System | 23DC3ESCOA | 1 | 3 | 0.0260 |
+| Merge sort | 23DC4PCDAA | 1 | 3 | 0.0260 |
+| Network Layer | 23DS4PCCON | 1 | 3 | 0.0260 |
+| Probabilistic Learning Bayesian Learning | 23DS4PCMLG | 1 | 3 | 0.0260 |
+| Process Concept | 23DC4PCOPS | 1 | 3 | 0.0260 |
 
 ## Starting points
 
@@ -57,32 +57,21 @@ Concepts with no prerequisites, ranked by how much follows from them. These are 
 
 | Concept | Subject | Module | Leads to |
 |---|---|---|---|
-| Pointer | CS101 | CS101-M3 | 4 |
-| Supervised Learning | DS202 | DS202-M1 | 4 |
-| Array | CS101 | CS101-M2 | 3 |
-| Inference | AI201 | AI201-M3 | 3 |
-| AI Regulation | DS402 | DS402-M3 | 2 |
-| Binary Tree | CS102 | CS102-M3 | 2 |
-| Clustering | DS202 | DS202-M2 | 2 |
-| Confusion Matrix | DS202 | DS202-M3 | 2 |
-| Entity | CS201 | CS201-M1 | 2 |
-| Heuristic Function | AI201 | AI201-M2 | 2 |
+| Data Communications | 23DS4PCCON | 23DS4PCCON-M1 | 3 |
+| Functional Units | 23DC3ESCOA | 23DC3ESCOA-M1 | 3 |
+| Introduction To Data Structure | 23DC3PCDSC | 23DC3PCDSC-M1 | 3 |
+| Introduction to AI | 23AI3PCIAI | 23AI3PCIAI-M1 | 3 |
+| Introduction to Algorithm | 23DC4PCDAA | 23DC4PCDAA-M1 | 3 |
+| Introduction to Data Science | 23DS3PCFDS | 23DS3PCFDS-M1 | 3 |
+| Introduction to Database Systems | 23DC3PCDBM | 23DC3PCDBM-M1 | 3 |
+| Introduction to Finite Automata | 23DC4ESTOC | 23DC4ESTOC-M1 | 3 |
+| Introduction to Operating Systems | 23DC4PCOPS | 23DC4PCOPS-M1 | 3 |
+| Machine Learning Landscape | 23DS4PCMLG | 23DS4PCMLG-M1 | 3 |
 
 ## Links that cross subjects
 
-10 relations connect one subject to another. These are why the bridge scores above are not simply the busiest concept inside each module.
+0 relations connect one subject to another. These are why the bridge scores above are not simply the busiest concept inside each module.
 
-| From | To |
-|---|---|
-| Supervised Learning (DS202) | Perceptron (DS301) |
-| Overfitting (DS202) | Training Data Bias (DS402) |
-| Train Test Split (DS202) | Fairness Metric (DS402) |
-| Derivative (MA101) | Backpropagation (DS301) |
-| Eigenvalue (MA101) | Principal Component Analysis (DS202) |
-| Array (CS101) | Static Array (CS102) |
-| Pointer (CS101) | Singly Linked List (CS102) |
-| Graph Traversal (CS102) | State Space Search (AI201) |
-| Relational Model (CS201) | Partitioning (DS401) |
-| Transformer (DS301) | Pretrained Language Model (DS302) |
+_None._
 
-Full table for all 151 concepts: `data/processed/centrality.csv`.
+Full table for all 155 concepts: `data/processed/centrality.csv`.

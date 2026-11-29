@@ -1,49 +1,7 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "programme": "AI & DS",
   "years": [
-    {
-      "year": "Year 1",
-      "semesters": [
-        {
-          "semester": "Semester 1",
-          "subjects": [
-            {
-              "code": "MA101",
-              "name": "Engineering Mathematics I",
-              "modules": [
-                { "id": "MA101-M1", "title": "Calculus" },
-                { "id": "MA101-M2", "title": "Linear Algebra" },
-                { "id": "MA101-M3", "title": "Differential Equations" }
-              ]
-            },
-            {
-              "code": "CS101",
-              "name": "Programming in C",
-              "modules": [
-                { "id": "CS101-M1", "title": "Basics and Control Flow" },
-                { "id": "CS101-M2", "title": "Arrays and Strings" },
-                { "id": "CS101-M3", "title": "Pointers" }
-              ]
-            }
-          ]
-        },
-        {
-          "semester": "Semester 2",
-          "subjects": [
-            {
-              "code": "CS102",
-              "name": "Data Structures",
-              "modules": [
-                { "id": "CS102-M1", "title": "Arrays and Linked Lists" },
-                { "id": "CS102-M2", "title": "Stacks and Queues" },
-                { "id": "CS102-M3", "title": "Trees and Graphs" }
-              ]
-            }
-          ]
-        }
-      ]
-    },
     {
       "year": "Year 2",
       "semesters": [
@@ -51,22 +9,489 @@
           "semester": "Semester 3",
           "subjects": [
             {
-              "code": "AI201",
-              "name": "Artificial Intelligence",
+              "code": "23DC3ESCOA",
+              "name": "Computer Organization and Architecture",
               "modules": [
-                { "id": "AI201-M1", "title": "Introduction to AI" },
-                { "id": "AI201-M2", "title": "Problem Solving and Search" },
-                { "id": "AI201-M3", "title": "Knowledge Representation" }
-              ]
+                {
+                  "id": "23DC3ESCOA-M1",
+                  "title": "Basic Structure of Computers and Instruction Set Architecture",
+                  "topics": [
+                    "Basic Structure of Computers and Instruction Set Architecture",
+                    "Functional Units",
+                    "Basic Operational Concepts",
+                    "Number Representation and Arithmetic Operations",
+                    "Memory Locations and Addresses",
+                    "Memory Operations",
+                    "Instructions",
+                    "and Instruction Sequencing",
+                    "Addressing Modes",
+                    "Stored program concept"
+                  ]
+                },
+                {
+                  "id": "23DC3ESCOA-M2",
+                  "title": "Unit 2",
+                  "topics": [
+                    "Introduction to Assembly Language Concepts",
+                    "Stacks",
+                    "Subroutines",
+                    "Additional Instructions",
+                    "Basic Input/Output",
+                    "Accessing I/O Devices",
+                    "Interrupts",
+                    "Bus Structure",
+                    "Bus Operation",
+                    "Arbitration"
+                  ]
+                },
+                {
+                  "id": "23DC3ESCOA-M3",
+                  "title": "Memory System",
+                  "topics": [
+                    "Memory System",
+                    "Basic Concepts",
+                    "Semiconductor RAM Memories",
+                    "Read- only Memories",
+                    "Direct Memory Access",
+                    "Memory Hierarchy",
+                    "Cache Memories",
+                    "Mapping Functions",
+                    "Virtual Memory"
+                  ]
+                },
+                {
+                  "id": "23DC3ESCOA-M4",
+                  "title": "Arithmetic",
+                  "topics": [
+                    "Arithmetic",
+                    "Addition and Subtraction of Signed Numbers",
+                    "Design of Fast Adders",
+                    "Multiplication of Unsigned Numbers",
+                    "Multiplication of Signed Numbers Fast Multiplication",
+                    "Bit-Pair Recoding of Multipliers",
+                    "Carry-Save Addition of Summands",
+                    "Summand Addition Tree using 3-2 Reducers",
+                    "Integer Division",
+                    "Floating- Point Numbers and Operations",
+                    "Arithmetic Operations on Floating- Point Numbers",
+                    "Guard Bits and Truncation"
+                  ]
+                },
+                {
+                  "id": "23DC3ESCOA-M5",
+                  "title": "Basic Processing Unit",
+                  "topics": [
+                    "Basic Processing Unit",
+                    "Some Fundamental Concepts",
+                    "Instruction Execution",
+                    "Hardware Components",
+                    "Instruction Fetch and Execution Steps",
+                    "Hardwired Control Parallel Computer Architecture",
+                    "Processor Architecture and Technology Trends",
+                    "Flynn\u2019s Taxonomy of Parallel Architectures",
+                    "Memory Organization of Parallel Computers",
+                    "Computers with Distributed Memory Organization",
+                    "Computers with Shared Memory Organization",
+                    "Thread-Level Parallelism"
+                  ]
+                }
+              ],
+              "source_file": "AIDS_UG_Syllabus.pdf"
             },
             {
-              "code": "CS201",
-              "name": "Database Systems",
+              "code": "23DC3PCDSC",
+              "name": "Data Structures",
               "modules": [
-                { "id": "CS201-M1", "title": "ER Modelling" },
-                { "id": "CS201-M2", "title": "SQL" },
-                { "id": "CS201-M3", "title": "Normalization" }
-              ]
+                {
+                  "id": "23DC3PCDSC-M1",
+                  "title": "Introduction To Data Structure",
+                  "topics": [
+                    "Introduction To Data Structure",
+                    "Data Management concepts",
+                    "Data types \u2013 primitive and non-primitive",
+                    "Types of Data Structures- Linear & Non-Linear Data Structures",
+                    "Structures and pointers Dynamic memory allocation",
+                    "allocating a block of memory",
+                    "Malloc",
+                    "allocating multiple blocks of memory",
+                    "Calloc",
+                    "Releasing the used space",
+                    "Free Altering the size of memory",
+                    "Realloc"
+                  ]
+                },
+                {
+                  "id": "23DC3PCDSC-M2",
+                  "title": "Linear list",
+                  "topics": [
+                    "Linear list",
+                    "Singly linked list implementation",
+                    "insertion",
+                    "deletion and searching operations on linear list",
+                    "circularly linked lists- insertion",
+                    "deletion and searching operations for circularly linked lists",
+                    "doubly linked list implementation",
+                    "insertion",
+                    "deletion and searching operations",
+                    "maintaining directory of names",
+                    "Manipulation of polynomials (addition)",
+                    "representing sparse matrices"
+                  ]
+                },
+                {
+                  "id": "23DC3PCDSC-M3",
+                  "title": "Stacks",
+                  "topics": [
+                    "Stacks",
+                    "Operations",
+                    "array representations of stacks",
+                    "stack applications - infix to postfix conversion",
+                    "postfix expression evaluation",
+                    "and function call tracing",
+                    "recursion",
+                    "Queues",
+                    "Introduction",
+                    "Basic concept",
+                    "linear queue operations",
+                    "circular queue"
+                  ]
+                },
+                {
+                  "id": "23DC3PCDSC-M4",
+                  "title": "Trees",
+                  "topics": [
+                    "Trees",
+                    "Definitions",
+                    "tree representation",
+                    "properties of trees",
+                    "Binary tree",
+                    "Binary tree representation",
+                    "binary tree properties",
+                    "binary tree traversals",
+                    "binary tree implementation",
+                    "Binary Search Tree operations and its implementation",
+                    "applications of trees"
+                  ]
+                },
+                {
+                  "id": "23DC3PCDSC-M5",
+                  "title": "Balanced Trees",
+                  "topics": [
+                    "Balanced Trees",
+                    "AVL Trees",
+                    "Splay trees",
+                    "Red- Black Trees \u2013 Definitions",
+                    "Rotation and other basic operations",
+                    "Semester III Course Title",
+                    "Data Structures Course Code",
+                    "23DC3PCDSC Total Contact Hours",
+                    "40 hours L-T-P",
+                    "3-0-1 Total Credits",
+                    "B.M.S",
+                    "COLLEGE OF ENGINEERING"
+                  ]
+                }
+              ],
+              "source_file": "AIDS_UG_Syllabus.pdf"
+            },
+            {
+              "code": "23DC3PCDBM",
+              "name": "Database Management Systems",
+              "modules": [
+                {
+                  "id": "23DC3PCDBM-M1",
+                  "title": "Introduction to Database Systems",
+                  "topics": [
+                    "Introduction to Database Systems",
+                    "Introduction",
+                    "An Example",
+                    "Characteristics of Database approach",
+                    "Advantages of using DBMS approach",
+                    "when not to use a DBMS",
+                    "Database System Concepts and Architecture",
+                    "Data models",
+                    "Schemas and instances",
+                    "Three schema architecture",
+                    "SQL",
+                    "SQL Data Definition and Data Types specifying basic constraints in SQL"
+                  ]
+                },
+                {
+                  "id": "23DC3PCDBM-M2",
+                  "title": "Entity Relation Model",
+                  "topics": [
+                    "Entity Relation Model",
+                    "Using High-Level Conceptual Data Models for Database Design",
+                    "a sample Database Application",
+                    "Entity types",
+                    "Entity Sets",
+                    "Attributes and Keys",
+                    "Relationship Types",
+                    "Relationship Sets",
+                    "Roles and Structural Constraints",
+                    "Weak Entity types",
+                    "Refining the ER Design",
+                    "ER Diagrams"
+                  ]
+                },
+                {
+                  "id": "23DC3PCDBM-M3",
+                  "title": "Relation Algebra",
+                  "topics": [
+                    "Relation Algebra",
+                    "Unary Relational Operations",
+                    "SELECT and PROJECT",
+                    "Relational Algebra Operations from Set Theory",
+                    "Binary Relational Operations",
+                    "JOIN and DIVISION",
+                    "Additional Relational Operations",
+                    "Examples of Queries in Relational Algebra",
+                    "Normalization",
+                    "Informal Design Guidelines for Relation Schemas",
+                    "Functional Dependencies",
+                    "Normal Forms Based on Primary Keys"
+                  ]
+                },
+                {
+                  "id": "23DC3PCDBM-M4",
+                  "title": "Transaction Processing Concepts",
+                  "topics": [
+                    "Transaction Processing Concepts",
+                    "Introduction to Transaction Processing",
+                    "Transaction and System Concepts",
+                    "Desirable Properties of Transactions",
+                    "Characterizing Schedules Based on Recoverability",
+                    "Characterizing Schedules Based on Serializability",
+                    "Transaction Support in SQL",
+                    "Two-Phase Locking Techniques for Concurrency Control"
+                  ]
+                },
+                {
+                  "id": "23DC3PCDBM-M5",
+                  "title": "Storage Systems",
+                  "topics": [
+                    "Storage Systems",
+                    "Overview of Physical Storage Media",
+                    "Storage Interfaces",
+                    "Magnetic Disks",
+                    "Flash Memory",
+                    "RAID",
+                    "Disk-Block Access",
+                    "Database Backup and Recovery from Catastrophic Failures Indexing",
+                    "Basic Concepts",
+                    "Ordered Indices",
+                    "B+-Tree Index Files",
+                    "B+-Tree Extensions"
+                  ]
+                }
+              ],
+              "source_file": "AIDS_UG_Syllabus.pdf"
+            },
+            {
+              "code": "23AI3PCIAI",
+              "name": "Introduction to Artificial Intelligence",
+              "modules": [
+                {
+                  "id": "23AI3PCIAI-M1",
+                  "title": "Introduction to AI",
+                  "topics": [
+                    "Introduction to AI",
+                    "Foundations of Artificial Intelligence",
+                    "History of Artificial Intelligence",
+                    "The State of the Art",
+                    "Intelligent Agents \u2013 Agents and Environments",
+                    "Concept of rationality",
+                    "The nature of environments",
+                    "The structure of agents Problem solving based on searching",
+                    "Problems solving Agents",
+                    "Example problems",
+                    "Searching for solutions",
+                    "Uniformed Search strategies \u2013 Uniform cost search"
+                  ]
+                },
+                {
+                  "id": "23AI3PCIAI-M2",
+                  "title": "Heuristic Search Strategies",
+                  "topics": [
+                    "Heuristic Search Strategies",
+                    "Best-first Search",
+                    "A* algorithm",
+                    "Heuristic Functions Local Search & Optimization",
+                    "Hill Climbing",
+                    "Genetic Algorithms"
+                  ]
+                },
+                {
+                  "id": "23AI3PCIAI-M3",
+                  "title": "Constraint Satisfaction Problem",
+                  "topics": [
+                    "Constraint propagation",
+                    "Back tracking search for CSPs",
+                    "Local search for CSPs Game theory \u2013 Optimal decisions in games",
+                    "Alpha-Beta Search",
+                    "Stochastic games",
+                    "Partially observable games"
+                  ]
+                },
+                {
+                  "id": "23AI3PCIAI-M4",
+                  "title": "Logical Agents - Knowledge",
+                  "topics": [
+                    "Logical Agents - Knowledge\u2013based agents",
+                    "The Wumpus world",
+                    "Logic",
+                    "Propositional logic",
+                    "Reasoning patterns in Propositional Logic",
+                    "First Order Logic - Representation Revisited",
+                    "Syntax and Semantics of First Order logic",
+                    "Using First Order logic",
+                    "Unification",
+                    "Forward Chaining",
+                    "Backward Chaining",
+                    "Resolution"
+                  ]
+                },
+                {
+                  "id": "23AI3PCIAI-M5",
+                  "title": "Unit 5",
+                  "topics": [
+                    "Quantifying Uncertainty - Acting under Uncertainty",
+                    "Basic Probability Notation",
+                    "Inference using Full Joint Distributions",
+                    "Independence",
+                    "Baye\u2019s Rule and its use",
+                    "Wumpus World Revisited",
+                    "Semester III Course Title",
+                    "Introduction to Artificial Intelligence Course Code",
+                    "23AI3PCIAI Total Contact Hours",
+                    "40 hours L-T-P",
+                    "3-0-1 Total Credits",
+                    "B.M.S"
+                  ]
+                }
+              ],
+              "source_file": "AIDS_UG_Syllabus.pdf"
+            },
+            {
+              "code": "23DS3PCFDS",
+              "name": "Foundations of Data Science",
+              "modules": [
+                {
+                  "id": "23DS3PCFDS-M1",
+                  "title": "Introduction to Data Science",
+                  "topics": [
+                    "Introduction to Data Science",
+                    "Describing Data science",
+                    "The data science Venn diagram",
+                    "Python for Data Science",
+                    "Data science case studies Types of Data",
+                    "structured versus unstructured data",
+                    "quantitative versus qualitative data",
+                    "the four levels of data",
+                    "nominal",
+                    "ordinal",
+                    "interval and ratio Total information awareness",
+                    "Bonferroni\u2019s Principle"
+                  ]
+                },
+                {
+                  "id": "23DS3PCFDS-M2",
+                  "title": "Statistics & Probability",
+                  "topics": [
+                    "Statistics & Probability",
+                    "Statistics",
+                    "Obtaining data",
+                    "Sampling Data",
+                    "Statistical measures",
+                    "empirical rule",
+                    "Points estimates",
+                    "Sampling distributions",
+                    "Confidence intervals",
+                    "Hypothesis Tests",
+                    "Conducting a hypothesis test",
+                    "One sample t-tests"
+                  ]
+                },
+                {
+                  "id": "23DS3PCFDS-M3",
+                  "title": "Correlation Analysis",
+                  "topics": [
+                    "Correlation Analysis",
+                    "Types of correlation",
+                    "correlation coefficient",
+                    "Regression Analysis",
+                    "Linear Regression",
+                    "Simple Linear Regression",
+                    "Multilinear Regression,p-values",
+                    "Logistic Regression",
+                    "Multinomial logistic regression",
+                    "Time-Series Model",
+                    "Receiver Operating Characteristic"
+                  ]
+                },
+                {
+                  "id": "23DS3PCFDS-M4",
+                  "title": "Dealing with missing data",
+                  "topics": [
+                    "Dealing with missing data",
+                    "single and multiple data imputation",
+                    "Entropy based techniques",
+                    "Monte Carlo and MCMC simulations",
+                    "Correcting inconsistent data",
+                    "Deduplication",
+                    "Entity resolution",
+                    "Pairwise Matching",
+                    "Fellegi-Sunter Model Dimensionality Reduction",
+                    "Eigenvalues and Eigenvectors of Symmetric Matrices:Definitions",
+                    "Computing Eigenvalues and Eigenvectors",
+                    "Finding Eigenpairs by Power Iteration"
+                  ]
+                },
+                {
+                  "id": "23DS3PCFDS-M5",
+                  "title": "Data Analytics on Text",
+                  "topics": [
+                    "Data Analytics on Text",
+                    "Cleaning and Parsing",
+                    "Searching",
+                    "Retrieval",
+                    "Text Mining",
+                    "Part-of-Speech Tagging",
+                    "Stemming",
+                    "Text Analytics Pipeline",
+                    "NLP",
+                    "Major components of NLP",
+                    "stages of NLP",
+                    "and NLP applications"
+                  ]
+                }
+              ],
+              "source_file": "AIDS_UG_Syllabus.pdf"
+            },
+            {
+              "code": "22CS3AEFWD",
+              "name": "Full Stack Web development",
+              "modules": [
+                {
+                  "id": "22CS3AEFWD-M1",
+                  "title": "Course content",
+                  "topics": [
+                    "A Introduction",
+                    "integrate with databases and external services",
+                    "and apply best practices in web development",
+                    "Under this project work",
+                    "Python",
+                    "Node JS",
+                    "React",
+                    "Angular",
+                    "Students can form a group with minimum of two and maximum of four",
+                    "React",
+                    "etc",
+                    "during Class/Lab hours as per the allotment"
+                  ]
+                }
+              ],
+              "source_file": "AIDS_UG_Syllabus.pdf"
             }
           ]
         },
@@ -74,79 +499,465 @@
           "semester": "Semester 4",
           "subjects": [
             {
-              "code": "DS202",
+              "code": "23DC4ESTOC",
+              "name": "Theory of Computation",
+              "modules": [
+                {
+                  "id": "23DC4ESTOC-M1",
+                  "title": "Introduction to Finite Automata",
+                  "topics": [
+                    "Introduction to Finite Automata",
+                    "Central Concepts of Automata Theory",
+                    "Deterministic Finite Automata (DFA)",
+                    "Nondeterministic Finite Automata (NFA)",
+                    "Finite Automata with Epsilon Transition",
+                    "An Application Text Search",
+                    "NP Problems solvable in Polynomial Time",
+                    "Satisfiability Problem"
+                  ]
+                },
+                {
+                  "id": "23DC4ESTOC-M2",
+                  "title": "Regular Expressions and Languages",
+                  "topics": [
+                    "Regular Expressions and Languages",
+                    "Regular Expressions",
+                    "Finite Automata and Regular Expressions",
+                    "Applications of Regular Expressions",
+                    "Proving Languages Not to Be Regular",
+                    "Closure Properties of Regular Languages",
+                    "Equivalence and Minimization of Automata"
+                  ]
+                },
+                {
+                  "id": "23DC4ESTOC-M3",
+                  "title": "Context Free Grammars and Languages Parse Trees",
+                  "topics": [
+                    "Context Free Grammars and Languages Parse Trees",
+                    "Context Free Grammars",
+                    "Parse trees",
+                    "Applications of Context Free Grammars",
+                    "Ambiguity in Grammars and Languages",
+                    "Eliminating Useless Symbols",
+                    "Computing the Generating and Reachable Symbols",
+                    "Eliminating Epsilon Productions",
+                    "Eliminating Unit Productions",
+                    "Chomsky Normal Form",
+                    "Greibach Normal form"
+                  ]
+                },
+                {
+                  "id": "23DC4ESTOC-M4",
+                  "title": "Pushdown Automata",
+                  "topics": [
+                    "Pushdown Automata",
+                    "Definition of the Pushdown Automaton",
+                    "The Languages of a PDA",
+                    "Equivalence of PDA\u2019s and CFG\u2019s",
+                    "Deterministic Pushdown Automata",
+                    "The Pumping Lemma for Context Free Languages",
+                    "Closure Properties of Context Free Languages"
+                  ]
+                },
+                {
+                  "id": "23DC4ESTOC-M5",
+                  "title": "Introduction to Turing Machine",
+                  "topics": [
+                    "Introduction to Turing Machine",
+                    "Problems That Computers Cannot Solve",
+                    "The Turing Machine",
+                    "Programming Techniques for Turing Machines",
+                    "Extensions to the Basic Turing Machine",
+                    "Restricted Turing Machines",
+                    "Turing Machines and Computers",
+                    "Definition of Post Correspondence Problem",
+                    "A Language That Is Not Recursively Enumerable",
+                    "An Undecidable Problem That is RE",
+                    "Other Undecidable Problems Prescribed Text Book Sl",
+                    "Book Title Authors Edition Publisher Year 1"
+                  ]
+                }
+              ],
+              "source_file": "AIDS_UG_Syllabus.pdf"
+            },
+            {
+              "code": "23DC4PCOPS",
+              "name": "Operating Systems",
+              "modules": [
+                {
+                  "id": "23DC4PCOPS-M1",
+                  "title": "Introduction to Operating Systems",
+                  "topics": [
+                    "Introduction to Operating Systems",
+                    "What operating systems do",
+                    "Operating System operations",
+                    "Process management",
+                    "Memory management",
+                    "Storage management",
+                    "Protection and security System Structures",
+                    "Operating System Services",
+                    "System calls",
+                    "Operating System design and implementation",
+                    "Operating System structure",
+                    "System Boot"
+                  ]
+                },
+                {
+                  "id": "23DC4PCOPS-M2",
+                  "title": "Processes",
+                  "topics": [
+                    "Processes",
+                    "Process Concept",
+                    "Process Scheduling",
+                    "Operations on Processes",
+                    "Inter-process Communication",
+                    "Threads",
+                    "Overview",
+                    "Multi-core Programming",
+                    "Multithreading Models",
+                    "Implicit Threading",
+                    "Threading Issues",
+                    "Process Synchronization-Background"
+                  ]
+                },
+                {
+                  "id": "23DC4PCOPS-M3",
+                  "title": "Unit 3",
+                  "topics": [
+                    "CPU Scheduling- Basic concepts",
+                    "Scheduling criteria",
+                    "Scheduling algorithms",
+                    "Multiple-Processor scheduling",
+                    "Deadlocks",
+                    "System Model",
+                    "Deadlock characterization",
+                    "Methods for handling deadlocks",
+                    "Deadlock prevention",
+                    "Deadlock avoidance",
+                    "Deadlock detection and recovery from deadlock"
+                  ]
+                },
+                {
+                  "id": "23DC4PCOPS-M4",
+                  "title": "Memory Management Strategies",
+                  "topics": [
+                    "Memory Management Strategies",
+                    "Background",
+                    "Swapping",
+                    "Contiguous memory allocation",
+                    "Paging",
+                    "Structure of page table",
+                    "Segmentation",
+                    "Virtual Memory Management- Background",
+                    "Demand paging",
+                    "Page replacement",
+                    "Thrashing"
+                  ]
+                },
+                {
+                  "id": "23DC4PCOPS-M5",
+                  "title": "Virtual Machines",
+                  "topics": [
+                    "Virtual Machines",
+                    "Overview",
+                    "Benefits and features",
+                    "Building Blocks",
+                    "Types of Virtual Machines and their implementations",
+                    "Virtualization and Operating System Components",
+                    "Protection Rings Case Study",
+                    "VMWare Prescribed Text Book Sl",
+                    "Book Title Authors Edition Publisher Year 1",
+                    "Operating System Concepts Abraham Silberschatz",
+                    "Peter Baer 9th Edition John Wiley & Sons 2018 B.M.S",
+                    "COLLEGE OF ENGINEERING"
+                  ]
+                }
+              ],
+              "source_file": "AIDS_UG_Syllabus.pdf"
+            },
+            {
+              "code": "23DS4PCCON",
+              "name": "Computer Networks",
+              "modules": [
+                {
+                  "id": "23DS4PCCON-M1",
+                  "title": "Introduction",
+                  "topics": [
+                    "Introduction",
+                    "Data Communications",
+                    "Networks",
+                    "Network Types",
+                    "Network Models",
+                    "Protocol Layering",
+                    "Reference Models",
+                    "The OSI Reference Model",
+                    "The TCP/IP Reference Model",
+                    "Physical Layer",
+                    "Data and signals Digital Transmission",
+                    "(D-D Conversion) Bandwidth Utilization"
+                  ]
+                },
+                {
+                  "id": "23DS4PCCON-M2",
+                  "title": "Data Link Layer",
+                  "topics": [
+                    "Data Link Layer",
+                    "Link Layer Addressing",
+                    "Error Detection and Correction",
+                    "Block Coding",
+                    "Cyclic Codes",
+                    "Checksum",
+                    "Data Link Control",
+                    "DLC Services",
+                    "Data-Link Layer Protocols",
+                    "Media Access Control"
+                  ]
+                },
+                {
+                  "id": "23DS4PCCON-M3",
+                  "title": "Network Layer",
+                  "topics": [
+                    "Network Layer",
+                    "Network Layer Services",
+                    "Packet Switching",
+                    "Network Layer Performance",
+                    "IPV4 Addresses",
+                    "Network Layer Protocols",
+                    "Internet Protocol",
+                    "ICMPV4",
+                    "Unicast Routing",
+                    "Routing algorithms",
+                    "Unicast routing protocols",
+                    "Internet Structure"
+                  ]
+                },
+                {
+                  "id": "23DS4PCCON-M4",
+                  "title": "Transport Layer",
+                  "topics": [
+                    "Transport Layer",
+                    "Transport Layer Protocols",
+                    "User Datagram Protocol",
+                    "Transmission Control Protocol"
+                  ]
+                },
+                {
+                  "id": "23DS4PCCON-M5",
+                  "title": "Application Layer",
+                  "topics": [
+                    "Application Layer",
+                    "Introduction",
+                    "Standard Client Server Protocols",
+                    "DNS\u2014 The Internet\u2019s Directory Service",
+                    "SMTP",
+                    "SNMP",
+                    "FTP Prescribed Text Book Sl",
+                    "No Book Title Authors Edition Publisher Year 1",
+                    "Computer Networks Andrew S",
+                    "Tanenbaum",
+                    "David J",
+                    "Wetherall 5th Edition Pearson 2011 Reference Text Book Sl"
+                  ]
+                }
+              ],
+              "source_file": "AIDS_UG_Syllabus.pdf"
+            },
+            {
+              "code": "23DS4PCMLG",
               "name": "Machine Learning",
               "modules": [
-                { "id": "DS202-M1", "title": "Supervised Learning" },
-                { "id": "DS202-M2", "title": "Unsupervised Learning" },
-                { "id": "DS202-M3", "title": "Model Evaluation" }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "year": "Year 3",
-      "semesters": [
-        {
-          "semester": "Semester 5",
-          "subjects": [
+                {
+                  "id": "23DS4PCMLG-M1",
+                  "title": "Machine Learning Landscape",
+                  "topics": [
+                    "Machine Learning Landscape",
+                    "Introduction",
+                    "Types of Machine Learning",
+                    "Challenges of Machine Learning",
+                    "Testing and Validating",
+                    "Supervised Learning Decision Tree Learning",
+                    "Decision tree representation",
+                    "Appropriate problems for decision tree learning",
+                    "Basic decision tree learning algorithm",
+                    "Issues in Decision tree learning",
+                    "CART Training algorithm"
+                  ]
+                },
+                {
+                  "id": "23DS4PCMLG-M2",
+                  "title": "Support Vector Machines",
+                  "topics": [
+                    "Support Vector Machines",
+                    "Linear SVM",
+                    "Non Linear SVM",
+                    "SVM Regression",
+                    "Under the Hood",
+                    "Instance Based Learning",
+                    "Introduction",
+                    "k-Nearest Neighbor learning"
+                  ]
+                },
+                {
+                  "id": "23DS4PCMLG-M3",
+                  "title": "Probabilistic Learning Bayesian Learning",
+                  "topics": [
+                    "Probabilistic Learning Bayesian Learning",
+                    "Bayes Theorem and Concept Learning",
+                    "Maximum Likelihood",
+                    "Minimum Description Length Principle",
+                    "Bayes Optimal Classifier",
+                    "Gibbs Algorithm",
+                    "Na\u00efve Bayes Classifier",
+                    "Bayesian Belief Network",
+                    "EM Algorithm"
+                  ]
+                },
+                {
+                  "id": "23DS4PCMLG-M4",
+                  "title": "Ensemble Learning and Random Forests",
+                  "topics": [
+                    "Ensemble Learning and Random Forests",
+                    "Voting Classifiers",
+                    "Bagging and Pasting",
+                    "Random Patches and Random Subspaces",
+                    "Random Forests",
+                    "Boosting",
+                    "Stacking"
+                  ]
+                },
+                {
+                  "id": "23DS4PCMLG-M5",
+                  "title": "Unsupervised Learning Techniques Clustering",
+                  "topics": [
+                    "Unsupervised Learning Techniques Clustering \u2013 Kmeans",
+                    "DBSCAN",
+                    "Other Clustering Algorithms",
+                    "Gaussian Mixtures \u2013 Anomaly Detection",
+                    "Selecting Clustering",
+                    "Bayesian Gaussian Mixture Models",
+                    "Markov Decision Process",
+                    "Introduction",
+                    "Learning Task",
+                    "Q Learning Prescribed Text Book Sl",
+                    "Book Title Authors Edition Publisher Year 1",
+                    "Machine Learning Tom M"
+                  ]
+                }
+              ],
+              "source_file": "AIDS_UG_Syllabus.pdf"
+            },
             {
-              "code": "DS301",
-              "name": "Deep Learning",
+              "code": "23DC4PCDAA",
+              "name": "Design and Analysis of Algorithms",
               "modules": [
-                { "id": "DS301-M1", "title": "Neural Network Basics" },
-                { "id": "DS301-M2", "title": "Convolutional Networks" },
-                { "id": "DS301-M3", "title": "Sequence Models" }
-              ]
-            }
-          ]
-        },
-        {
-          "semester": "Semester 6",
-          "subjects": [
+                {
+                  "id": "23DC4PCDAA-M1",
+                  "title": "Unit 1",
+                  "topics": [
+                    "Introduction to Algorithm",
+                    "Fundamentals of Algorithmic Problem Solving",
+                    "Analysis of Algorithm Efficiency",
+                    "The Analysis Framework",
+                    "Asymptotic Notations and Basic Efficiency Classes",
+                    "Mathematical Analysis of Non Recursive Algorithm",
+                    "Mathematical Analysis of Recursive Algorithms"
+                  ]
+                },
+                {
+                  "id": "23DC4PCDAA-M2",
+                  "title": "Brute-Force",
+                  "topics": [
+                    "Brute-Force",
+                    "String Matching",
+                    "Exhaustive Search",
+                    "TSP",
+                    "Knapsack Problem",
+                    "Assignment Problem",
+                    "Depth-First Search and Breadth- FirstSearch",
+                    "Decrease-and-Conquer",
+                    "Topological Sorting",
+                    "Algorithms for Generating Combinatorial Objects",
+                    "Generating Permutations",
+                    "Decrease by-a- Constant-Factor Algorithms"
+                  ]
+                },
+                {
+                  "id": "23DC4PCDAA-M3",
+                  "title": "Divide-and-Conquer",
+                  "topics": [
+                    "Divide-and-Conquer",
+                    "Merge sort",
+                    "Quicksort",
+                    "Multiplication of Large Integers and Strassen\u2019s Matrix Multiplication",
+                    "Transform-and-Conquer",
+                    "Presorting",
+                    "Heaps and Heap sort",
+                    "Horner\u2019s Rule",
+                    "Space and Time Tradeoffs",
+                    "Horspool Algorithm",
+                    "Boyer-Moore Algorithm"
+                  ]
+                },
+                {
+                  "id": "23DC4PCDAA-M4",
+                  "title": "Dynamic Programming",
+                  "topics": [
+                    "Dynamic Programming",
+                    "Coin Problem",
+                    "The Knapsack Problem",
+                    "Warshall\u2019s and Floyd\u2019s Algorithms",
+                    "Greedy Technique",
+                    "Prim\u2019s Algorithm",
+                    "Kruskal\u2019s Algorithm-Without disjoint subsets and Union Find algorithms",
+                    "Dijkstra\u2019s Algorithm",
+                    "Huffman Trees"
+                  ]
+                },
+                {
+                  "id": "23DC4PCDAA-M5",
+                  "title": "Backtracking",
+                  "topics": [
+                    "Backtracking",
+                    "n-Queens Problem",
+                    "Subset-Sum Problem",
+                    "Branch-and-Bound",
+                    "Knapsack Problem",
+                    "Traveling Salesman Problem",
+                    "NP-Completeness",
+                    "Polynomial time",
+                    "Polynomial-time verification",
+                    "NP- completeness and reducibility",
+                    "NP-Complete Problems",
+                    "The Clique problem"
+                  ]
+                }
+              ],
+              "source_file": "AIDS_UG_Syllabus.pdf"
+            },
             {
-              "code": "DS302",
-              "name": "Natural Language Processing",
+              "code": "23DS4AEDVZ",
+              "name": "Data Visualization using Tools",
               "modules": [
-                { "id": "DS302-M1", "title": "Text Preprocessing" },
-                { "id": "DS302-M2", "title": "Language Models" },
-                { "id": "DS302-M3", "title": "Applications" }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "year": "Year 4",
-      "semesters": [
-        {
-          "semester": "Semester 7",
-          "subjects": [
-            {
-              "code": "DS401",
-              "name": "Big Data Analytics",
-              "modules": [
-                { "id": "DS401-M1", "title": "Distributed Storage" },
-                { "id": "DS401-M2", "title": "MapReduce and Spark" },
-                { "id": "DS401-M3", "title": "Streaming Analytics" }
-              ]
-            }
-          ]
-        },
-        {
-          "semester": "Semester 8",
-          "subjects": [
-            {
-              "code": "DS402",
-              "name": "AI Ethics and Governance",
-              "modules": [
-                { "id": "DS402-M1", "title": "Bias and Fairness" },
-                { "id": "DS402-M2", "title": "Privacy and Data Protection" },
-                { "id": "DS402-M3", "title": "Regulation and Accountability" }
-              ]
+                {
+                  "id": "23DS4AEDVZ-M1",
+                  "title": "About the course",
+                  "topics": [
+                    "About the course",
+                    "The course will be executed in two cycles",
+                    "During Cycle 1",
+                    "Seaborn etc",
+                    "In Cycle 2",
+                    "Google Data Studio etc",
+                    "Prescribed Text Book Sl",
+                    "Book Title Authors Edition Publisher Year 1",
+                    "Pro Tableau",
+                    "A Step by Step Guide Seema Acharya",
+                    "Book Title Authors Edition Publisher Year 1",
+                    "Data Analysis and Visualization Using Python"
+                  ]
+                }
+              ],
+              "source_file": "AIDS_UG_Syllabus.pdf"
             }
           ]
         }

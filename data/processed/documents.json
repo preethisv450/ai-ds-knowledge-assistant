@@ -1,44 +1,220 @@
 [
   {
-    "file": "AI201_syllabus.pdf",
-    "doc_type": "syllabus",
-    "subject_code": "AI201",
-    "modules": {
-      "AI201-M1": [
-        1,
-        1
-      ],
-      "AI201-M2": [
-        2,
-        2
-      ],
-      "AI201-M3": [
-        3,
-        3
-      ]
-    }
-  },
-  {
-    "file": "DS202_syllabus.pdf",
-    "doc_type": "syllabus",
-    "subject_code": "DS202",
-    "modules": {
-      "DS202-M1": [
-        1,
-        1
-      ],
-      "DS202-M2": [
-        2,
-        2
-      ],
-      "DS202-M3": [
-        3,
-        3
-      ]
-    }
-  },
-  {
     "file": "Academic_Regulations.pdf",
     "doc_type": "regulation"
+  },
+  {
+    "file": "AIDS_UG_Syllabus.pdf",
+    "doc_type": "syllabus",
+    "modules": {
+      "23DC3ESCOA-M1": [
+        3,
+        5
+      ],
+      "23DC3ESCOA-M2": [
+        3,
+        5
+      ],
+      "23DC3ESCOA-M3": [
+        3,
+        5
+      ],
+      "23DC3ESCOA-M4": [
+        3,
+        5
+      ],
+      "23DC3ESCOA-M5": [
+        3,
+        5
+      ],
+      "23DC3PCDSC-M1": [
+        6,
+        10
+      ],
+      "23DC3PCDSC-M2": [
+        6,
+        10
+      ],
+      "23DC3PCDSC-M3": [
+        6,
+        10
+      ],
+      "23DC3PCDSC-M4": [
+        6,
+        10
+      ],
+      "23DC3PCDSC-M5": [
+        6,
+        10
+      ],
+      "23DC3PCDBM-M1": [
+        11,
+        18
+      ],
+      "23DC3PCDBM-M2": [
+        11,
+        18
+      ],
+      "23DC3PCDBM-M3": [
+        11,
+        18
+      ],
+      "23DC3PCDBM-M4": [
+        11,
+        18
+      ],
+      "23DC3PCDBM-M5": [
+        11,
+        18
+      ],
+      "23AI3PCIAI-M1": [
+        19,
+        22
+      ],
+      "23AI3PCIAI-M2": [
+        19,
+        22
+      ],
+      "23AI3PCIAI-M3": [
+        19,
+        22
+      ],
+      "23AI3PCIAI-M4": [
+        19,
+        22
+      ],
+      "23AI3PCIAI-M5": [
+        19,
+        22
+      ],
+      "23DS3PCFDS-M1": [
+        23,
+        25
+      ],
+      "23DS3PCFDS-M2": [
+        23,
+        25
+      ],
+      "23DS3PCFDS-M3": [
+        23,
+        25
+      ],
+      "23DS3PCFDS-M4": [
+        23,
+        25
+      ],
+      "23DS3PCFDS-M5": [
+        23,
+        25
+      ],
+      "22CS3AEFWD-M1": [
+        26,
+        34
+      ],
+      "23DC4ESTOC-M1": [
+        35,
+        37
+      ],
+      "23DC4ESTOC-M2": [
+        35,
+        37
+      ],
+      "23DC4ESTOC-M3": [
+        35,
+        37
+      ],
+      "23DC4ESTOC-M4": [
+        35,
+        37
+      ],
+      "23DC4ESTOC-M5": [
+        35,
+        37
+      ],
+      "23DC4PCOPS-M1": [
+        38,
+        40
+      ],
+      "23DC4PCOPS-M2": [
+        38,
+        40
+      ],
+      "23DC4PCOPS-M3": [
+        38,
+        40
+      ],
+      "23DC4PCOPS-M4": [
+        38,
+        40
+      ],
+      "23DC4PCOPS-M5": [
+        38,
+        40
+      ],
+      "23DS4PCCON-M1": [
+        41,
+        42
+      ],
+      "23DS4PCCON-M2": [
+        41,
+        42
+      ],
+      "23DS4PCCON-M3": [
+        41,
+        42
+      ],
+      "23DS4PCCON-M4": [
+        41,
+        42
+      ],
+      "23DS4PCCON-M5": [
+        41,
+        42
+      ],
+      "23DS4PCMLG-M1": [
+        43,
+        45
+      ],
+      "23DS4PCMLG-M2": [
+        43,
+        45
+      ],
+      "23DS4PCMLG-M3": [
+        43,
+        45
+      ],
+      "23DS4PCMLG-M4": [
+        43,
+        45
+      ],
+      "23DS4PCMLG-M5": [
+        43,
+        45
+      ],
+      "23DC4PCDAA-M1": [
+        46,
+        49
+      ],
+      "23DC4PCDAA-M2": [
+        46,
+        49
+      ],
+      "23DC4PCDAA-M3": [
+        46,
+        49
+      ],
+      "23DC4PCDAA-M4": [
+        46,
+        49
+      ],
+      "23DC4PCDAA-M5": [
+        46,
+        49
+      ],
+      "23DS4AEDVZ-M1": [
+        50,
+        58
+      ]
+    }
   }
 ]
