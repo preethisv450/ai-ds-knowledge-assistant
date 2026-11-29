@@ -1,3219 +1,3034 @@
 {
   "generated_from": {
-    "graph": "data\\processed\\concept_graph.graphml",
-    "centrality": "data\\processed\\centrality.csv",
-    "communities": "data\\processed\\communities.csv"
+    "graph": "data/processed/concept_graph.graphml",
+    "centrality": "data/processed/centrality.csv",
+    "communities": "data/processed/communities.csv"
   },
   "counts": {
-    "concepts": 151,
-    "relations": 141,
-    "subjects": 10,
-    "modules": 30,
-    "communities": 21
+    "concepts": 155,
+    "relations": 143,
+    "subjects": 12,
+    "modules": 52,
+    "communities": 12
   },
   "nodes": [
     {
-      "id": "backpropagation",
-      "name": "Backpropagation",
-      "subject_code": "DS301",
-      "module_id": "DS301-M1",
-      "aliases": [
-        "backprop",
-        "gradient descent"
-      ],
-      "prerequisites": 2,
-      "leads_to": 1,
-      "degree_centrality": 0.02,
-      "betweenness": 0.00157,
-      "community_id": 4,
-      "community_label": "Across subjects: Engineering Mathematics I, Deep Learning"
-    },
-    {
-      "id": "convolution",
-      "name": "Convolution",
-      "subject_code": "DS301",
-      "module_id": "DS301-M2",
+      "id": "23dc4pcops-cpu-scheduling-basic-concepts",
+      "name": "CPU Scheduling- Basic concepts",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M3",
       "aliases": [],
       "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.00143,
-      "community_id": 15,
-      "community_label": "Convolutional Networks"
+      "leads_to": 3,
+      "degree_centrality": 0.02597,
+      "betweenness": 0.00068,
+      "community_id": 7,
+      "community_label": "Operating Systems \u2014 core"
     },
     {
-      "id": "filter-kernel",
-      "name": "Filter Kernel",
-      "subject_code": "DS301",
-      "module_id": "DS301-M2",
-      "aliases": [
-        "kernel",
-        "filter"
-      ],
+      "id": "23ai3pciai-constraint-propagation",
+      "name": "Constraint propagation",
+      "subject_code": "23AI3PCIAI",
+      "module_id": "23AI3PCIAI-M3",
+      "aliases": [],
       "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.00121,
-      "community_id": 15,
-      "community_label": "Convolutional Networks"
-    },
-    {
-      "id": "loss-function",
-      "name": "Loss Function",
-      "subject_code": "DS301",
-      "module_id": "DS301-M1",
-      "aliases": [
-        "cost function"
-      ],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.00107,
+      "leads_to": 3,
+      "degree_centrality": 0.02597,
+      "betweenness": 0.00068,
       "community_id": 4,
-      "community_label": "Across subjects: Engineering Mathematics I, Deep Learning"
+      "community_label": "Introduction to Artificial Intelligence \u2014 core"
     },
     {
-      "id": "feedforward-network",
-      "name": "Feedforward Network",
-      "subject_code": "DS301",
-      "module_id": "DS301-M1",
-      "aliases": [
-        "MLP"
-      ],
+      "id": "23dc4estoc-context-free-grammars",
+      "name": "Context Free Grammars",
+      "subject_code": "23DC4ESTOC",
+      "module_id": "23DC4ESTOC-M3",
+      "aliases": [],
       "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.00094,
-      "community_id": 4,
-      "community_label": "Across subjects: Engineering Mathematics I, Deep Learning"
+      "leads_to": 3,
+      "degree_centrality": 0.02597,
+      "betweenness": 0.00068,
+      "community_id": 6,
+      "community_label": "Theory of Computation \u2014 core"
     },
     {
-      "id": "pooling",
-      "name": "Pooling",
-      "subject_code": "DS301",
-      "module_id": "DS301-M2",
-      "aliases": [
-        "max pooling"
-      ],
+      "id": "23ds3pcfds-correlation-analysis",
+      "name": "Correlation Analysis",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M3",
+      "aliases": [],
       "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.00089,
-      "community_id": 15,
-      "community_label": "Convolutional Networks"
+      "leads_to": 3,
+      "degree_centrality": 0.02597,
+      "betweenness": 0.00068,
+      "community_id": 5,
+      "community_label": "Foundations of Data Science \u2014 core"
     },
     {
-      "id": "state-space-search",
-      "name": "State Space Search",
-      "subject_code": "AI201",
-      "module_id": "AI201-M2",
-      "aliases": [
-        "search problem",
-        "search space"
-      ],
-      "prerequisites": 2,
-      "leads_to": 2,
-      "degree_centrality": 0.02667,
-      "betweenness": 0.00089,
+      "id": "23dc3escoa-memory-system",
+      "name": "Memory System",
+      "subject_code": "23DC3ESCOA",
+      "module_id": "23DC3ESCOA-M3",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 3,
+      "degree_centrality": 0.02597,
+      "betweenness": 0.00068,
       "community_id": 1,
-      "community_label": "Artificial Intelligence \u2014 core"
+      "community_label": "Computer Organization and Architecture \u2014 core"
     },
     {
-      "id": "activation-function",
-      "name": "Activation Function",
-      "subject_code": "DS301",
-      "module_id": "DS301-M1",
-      "aliases": [
-        "ReLU",
-        "sigmoid"
-      ],
+      "id": "23ds4pccon-network-layer",
+      "name": "Network Layer",
+      "subject_code": "23DS4PCCON",
+      "module_id": "23DS4PCCON-M3",
+      "aliases": [],
       "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.00072,
-      "community_id": 4,
-      "community_label": "Across subjects: Engineering Mathematics I, Deep Learning"
+      "leads_to": 3,
+      "degree_centrality": 0.02597,
+      "betweenness": 0.00068,
+      "community_id": 8,
+      "community_label": "Computer Networks \u2014 core"
     },
     {
-      "id": "graph-traversal",
-      "name": "Graph Traversal",
-      "subject_code": "CS102",
-      "module_id": "CS102-M3",
-      "aliases": [
-        "BFS",
-        "DFS"
-      ],
-      "prerequisites": 2,
-      "leads_to": 1,
-      "degree_centrality": 0.02,
-      "betweenness": 0.00067,
-      "community_id": 1,
-      "community_label": "Artificial Intelligence \u2014 core"
-    },
-    {
-      "id": "breadth-first-search",
-      "name": "Breadth First Search",
-      "subject_code": "AI201",
-      "module_id": "AI201-M2",
-      "aliases": [
-        "BFS"
-      ],
+      "id": "23ds4pcmlg-probabilistic-learning-bayesian-learn",
+      "name": "Probabilistic Learning Bayesian Learning",
+      "subject_code": "23DS4PCMLG",
+      "module_id": "23DS4PCMLG-M3",
+      "aliases": [],
       "prerequisites": 1,
-      "leads_to": 2,
-      "degree_centrality": 0.02,
-      "betweenness": 0.00054,
-      "community_id": 1,
-      "community_label": "Artificial Intelligence \u2014 core"
+      "leads_to": 3,
+      "degree_centrality": 0.02597,
+      "betweenness": 0.00068,
+      "community_id": 9,
+      "community_label": "Machine Learning \u2014 core"
     },
     {
-      "id": "cnn-architecture",
-      "name": "CNN Architecture",
-      "subject_code": "DS301",
-      "module_id": "DS301-M2",
-      "aliases": [
-        "convolutional network"
-      ],
+      "id": "23dc3pcdbm-relation-algebra",
+      "name": "Relation Algebra",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M3",
+      "aliases": [],
       "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.00049,
-      "community_id": 15,
-      "community_label": "Convolutional Networks"
-    },
-    {
-      "id": "fairness-metric",
-      "name": "Fairness Metric",
-      "subject_code": "DS402",
-      "module_id": "DS402-M1",
-      "aliases": [
-        "fairness"
-      ],
-      "prerequisites": 2,
-      "leads_to": 2,
-      "degree_centrality": 0.02667,
-      "betweenness": 0.00045,
+      "leads_to": 3,
+      "degree_centrality": 0.02597,
+      "betweenness": 0.00068,
       "community_id": 3,
-      "community_label": "Across subjects: Machine Learning, AI Ethics and Governance"
+      "community_label": "Database Management Systems \u2014 core"
     },
     {
-      "id": "derivative",
-      "name": "Derivative",
-      "subject_code": "MA101",
-      "module_id": "MA101-M1",
-      "aliases": [
-        "differentiation"
-      ],
-      "prerequisites": 1,
-      "leads_to": 4,
-      "degree_centrality": 0.03333,
-      "betweenness": 0.0004,
-      "community_id": 4,
-      "community_label": "Across subjects: Engineering Mathematics I, Deep Learning"
-    },
-    {
-      "id": "named-entity-recognition",
-      "name": "Named Entity Recognition",
-      "subject_code": "DS302",
-      "module_id": "DS302-M3",
-      "aliases": [
-        "NER"
-      ],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.0004,
-      "community_id": 5,
-      "community_label": "Natural Language Processing \u2014 core"
-    },
-    {
-      "id": "perceptron",
-      "name": "Perceptron",
-      "subject_code": "DS301",
-      "module_id": "DS301-M1",
+      "id": "23dc3pcdsc-array-representations-of-stacks",
+      "name": "array representations of stacks",
+      "subject_code": "23DC3PCDSC",
+      "module_id": "23DC3PCDSC-M3",
       "aliases": [],
       "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.0004,
-      "community_id": 4,
-      "community_label": "Across subjects: Engineering Mathematics I, Deep Learning"
-    },
-    {
-      "id": "machine-translation",
-      "name": "Machine Translation",
-      "subject_code": "DS302",
-      "module_id": "DS302-M3",
-      "aliases": [],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.00036,
-      "community_id": 5,
-      "community_label": "Natural Language Processing \u2014 core"
-    },
-    {
-      "id": "singly-linked-list",
-      "name": "Singly Linked List",
-      "subject_code": "CS102",
-      "module_id": "CS102-M1",
-      "aliases": [
-        "linked list"
-      ],
-      "prerequisites": 2,
-      "leads_to": 2,
-      "degree_centrality": 0.02667,
-      "betweenness": 0.00036,
+      "leads_to": 3,
+      "degree_centrality": 0.02597,
+      "betweenness": 0.00068,
       "community_id": 2,
-      "community_label": "Programming in C \u2014 core"
+      "community_label": "Data Structures \u2014 core"
     },
     {
-      "id": "text-classification",
-      "name": "Text Classification",
-      "subject_code": "DS302",
-      "module_id": "DS302-M3",
-      "aliases": [
-        "sentiment analysis"
-      ],
+      "id": "23ds3pcfds-dealing-with-missing-data",
+      "name": "Dealing with missing data",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M4",
+      "aliases": [],
       "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.00036,
+      "leads_to": 3,
+      "degree_centrality": 0.02597,
+      "betweenness": 0.00064,
       "community_id": 5,
-      "community_label": "Natural Language Processing \u2014 core"
+      "community_label": "Foundations of Data Science \u2014 core"
     },
     {
-      "id": "a-star-search",
-      "name": "A Star Search",
-      "subject_code": "AI201",
-      "module_id": "AI201-M2",
-      "aliases": [
-        "A*",
-        "A star"
-      ],
-      "prerequisites": 2,
-      "leads_to": 1,
-      "degree_centrality": 0.02,
+      "id": "23dc3escoa-design-of-fast-adders",
+      "name": "Design of Fast Adders",
+      "subject_code": "23DC3ESCOA",
+      "module_id": "23DC3ESCOA-M4",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 3,
+      "degree_centrality": 0.02597,
+      "betweenness": 0.00064,
+      "community_id": 1,
+      "community_label": "Computer Organization and Architecture \u2014 core"
+    },
+    {
+      "id": "23ds4pcmlg-ensemble-learning-and-random-forests",
+      "name": "Ensemble Learning and Random Forests",
+      "subject_code": "23DS4PCMLG",
+      "module_id": "23DS4PCMLG-M4",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 3,
+      "degree_centrality": 0.02597,
+      "betweenness": 0.00064,
+      "community_id": 9,
+      "community_label": "Machine Learning \u2014 core"
+    },
+    {
+      "id": "23ai3pciai-logical-agents-knowledge-based-agents",
+      "name": "Logical Agents - Knowledge\u2013based agents",
+      "subject_code": "23AI3PCIAI",
+      "module_id": "23AI3PCIAI-M4",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 3,
+      "degree_centrality": 0.02597,
+      "betweenness": 0.00064,
+      "community_id": 4,
+      "community_label": "Introduction to Artificial Intelligence \u2014 core"
+    },
+    {
+      "id": "23dc4pcops-memory-management-strategies",
+      "name": "Memory Management Strategies",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M4",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 3,
+      "degree_centrality": 0.02597,
+      "betweenness": 0.00064,
+      "community_id": 7,
+      "community_label": "Operating Systems \u2014 core"
+    },
+    {
+      "id": "23dc4estoc-pushdown-automata",
+      "name": "Pushdown Automata",
+      "subject_code": "23DC4ESTOC",
+      "module_id": "23DC4ESTOC-M4",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 3,
+      "degree_centrality": 0.02597,
+      "betweenness": 0.00064,
+      "community_id": 6,
+      "community_label": "Theory of Computation \u2014 core"
+    },
+    {
+      "id": "23dc3pcdbm-transaction-processing-concepts",
+      "name": "Transaction Processing Concepts",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M4",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 3,
+      "degree_centrality": 0.02597,
+      "betweenness": 0.00064,
+      "community_id": 3,
+      "community_label": "Database Management Systems \u2014 core"
+    },
+    {
+      "id": "23ds4pccon-transport-layer",
+      "name": "Transport Layer",
+      "subject_code": "23DS4PCCON",
+      "module_id": "23DS4PCCON-M4",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 3,
+      "degree_centrality": 0.02597,
+      "betweenness": 0.00064,
+      "community_id": 8,
+      "community_label": "Computer Networks \u2014 core"
+    },
+    {
+      "id": "23dc3pcdsc-tree-representation",
+      "name": "tree representation",
+      "subject_code": "23DC3PCDSC",
+      "module_id": "23DC3PCDSC-M4",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 3,
+      "degree_centrality": 0.02597,
+      "betweenness": 0.00064,
+      "community_id": 2,
+      "community_label": "Data Structures \u2014 core"
+    },
+    {
+      "id": "23dc4pcdaa-merge-sort",
+      "name": "Merge sort",
+      "subject_code": "23DC4PCDAA",
+      "module_id": "23DC4PCDAA-M3",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 3,
+      "degree_centrality": 0.02597,
+      "betweenness": 0.00059,
+      "community_id": 10,
+      "community_label": "Design and Analysis of Algorithms \u2014 core"
+    },
+    {
+      "id": "23dc4pcdaa-dynamic-programming",
+      "name": "Dynamic Programming",
+      "subject_code": "23DC4PCDAA",
+      "module_id": "23DC4PCDAA-M4",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 3,
+      "degree_centrality": 0.02597,
+      "betweenness": 0.00051,
+      "community_id": 10,
+      "community_label": "Design and Analysis of Algorithms \u2014 core"
+    },
+    {
+      "id": "23ds4pccon-data-link-layer",
+      "name": "Data Link Layer",
+      "subject_code": "23DS4PCCON",
+      "module_id": "23DS4PCCON-M2",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 3,
+      "degree_centrality": 0.02597,
+      "betweenness": 0.00047,
+      "community_id": 8,
+      "community_label": "Computer Networks \u2014 core"
+    },
+    {
+      "id": "23dc3pcdbm-entity-relation-model",
+      "name": "Entity Relation Model",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M2",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 3,
+      "degree_centrality": 0.02597,
+      "betweenness": 0.00047,
+      "community_id": 3,
+      "community_label": "Database Management Systems \u2014 core"
+    },
+    {
+      "id": "23ai3pciai-heuristic-search-strategies",
+      "name": "Heuristic Search Strategies",
+      "subject_code": "23AI3PCIAI",
+      "module_id": "23AI3PCIAI-M2",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 3,
+      "degree_centrality": 0.02597,
+      "betweenness": 0.00047,
+      "community_id": 4,
+      "community_label": "Introduction to Artificial Intelligence \u2014 core"
+    },
+    {
+      "id": "23dc3escoa-introduction-to-assembly-language-con",
+      "name": "Introduction to Assembly Language Concepts",
+      "subject_code": "23DC3ESCOA",
+      "module_id": "23DC3ESCOA-M2",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 3,
+      "degree_centrality": 0.02597,
+      "betweenness": 0.00047,
+      "community_id": 1,
+      "community_label": "Computer Organization and Architecture \u2014 core"
+    },
+    {
+      "id": "23dc3pcdsc-linear-list",
+      "name": "Linear list",
+      "subject_code": "23DC3PCDSC",
+      "module_id": "23DC3PCDSC-M2",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 3,
+      "degree_centrality": 0.02597,
+      "betweenness": 0.00047,
+      "community_id": 2,
+      "community_label": "Data Structures \u2014 core"
+    },
+    {
+      "id": "23dc4pcops-process-concept",
+      "name": "Process Concept",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M2",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 3,
+      "degree_centrality": 0.02597,
+      "betweenness": 0.00047,
+      "community_id": 7,
+      "community_label": "Operating Systems \u2014 core"
+    },
+    {
+      "id": "23dc4estoc-regular-expressions-and-languages",
+      "name": "Regular Expressions and Languages",
+      "subject_code": "23DC4ESTOC",
+      "module_id": "23DC4ESTOC-M2",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 3,
+      "degree_centrality": 0.02597,
+      "betweenness": 0.00047,
+      "community_id": 6,
+      "community_label": "Theory of Computation \u2014 core"
+    },
+    {
+      "id": "23ds3pcfds-statistics-probability",
+      "name": "Statistics & Probability",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M2",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 3,
+      "degree_centrality": 0.02597,
+      "betweenness": 0.00047,
+      "community_id": 5,
+      "community_label": "Foundations of Data Science \u2014 core"
+    },
+    {
+      "id": "23ds4pcmlg-support-vector-machines",
+      "name": "Support Vector Machines",
+      "subject_code": "23DS4PCMLG",
+      "module_id": "23DS4PCMLG-M2",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 3,
+      "degree_centrality": 0.02597,
+      "betweenness": 0.00047,
+      "community_id": 9,
+      "community_label": "Machine Learning \u2014 core"
+    },
+    {
+      "id": "23dc4pcdaa-string-matching",
+      "name": "String Matching",
+      "subject_code": "23DC4PCDAA",
+      "module_id": "23DC4PCDAA-M2",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 3,
+      "degree_centrality": 0.02597,
+      "betweenness": 0.00042,
+      "community_id": 10,
+      "community_label": "Design and Analysis of Algorithms \u2014 core"
+    },
+    {
+      "id": "23ds4pccon-application-layer",
+      "name": "Application Layer",
+      "subject_code": "23DS4PCCON",
+      "module_id": "23DS4PCCON-M5",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 2,
+      "degree_centrality": 0.01948,
+      "betweenness": 0.00034,
+      "community_id": 8,
+      "community_label": "Computer Networks \u2014 core"
+    },
+    {
+      "id": "23dc3pcdsc-balanced-trees",
+      "name": "Balanced Trees",
+      "subject_code": "23DC3PCDSC",
+      "module_id": "23DC3PCDSC-M5",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 2,
+      "degree_centrality": 0.01948,
+      "betweenness": 0.00034,
+      "community_id": 2,
+      "community_label": "Data Structures \u2014 core"
+    },
+    {
+      "id": "23ai3pciai-basic-probability-notation",
+      "name": "Basic Probability Notation",
+      "subject_code": "23AI3PCIAI",
+      "module_id": "23AI3PCIAI-M5",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 2,
+      "degree_centrality": 0.01948,
+      "betweenness": 0.00034,
+      "community_id": 4,
+      "community_label": "Introduction to Artificial Intelligence \u2014 core"
+    },
+    {
+      "id": "23dc3escoa-basic-processing-unit",
+      "name": "Basic Processing Unit",
+      "subject_code": "23DC3ESCOA",
+      "module_id": "23DC3ESCOA-M5",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 2,
+      "degree_centrality": 0.01948,
       "betweenness": 0.00034,
       "community_id": 1,
-      "community_label": "Artificial Intelligence \u2014 core"
+      "community_label": "Computer Organization and Architecture \u2014 core"
     },
     {
-      "id": "attention-mechanism",
-      "name": "Attention Mechanism",
-      "subject_code": "DS301",
-      "module_id": "DS301-M3",
-      "aliases": [
-        "attention"
-      ],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.00027,
-      "community_id": 6,
-      "community_label": "Across subjects: Natural Language Processing, Deep Learning"
-    },
-    {
-      "id": "determinant",
-      "name": "Determinant",
-      "subject_code": "MA101",
-      "module_id": "MA101-M2",
+      "id": "23ds3pcfds-data-analytics-on-text",
+      "name": "Data Analytics on Text",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M5",
       "aliases": [],
       "prerequisites": 1,
       "leads_to": 2,
-      "degree_centrality": 0.02,
-      "betweenness": 0.00027,
+      "degree_centrality": 0.01948,
+      "betweenness": 0.00034,
+      "community_id": 5,
+      "community_label": "Foundations of Data Science \u2014 core"
+    },
+    {
+      "id": "23dc4estoc-introduction-to-turing-machine",
+      "name": "Introduction to Turing Machine",
+      "subject_code": "23DC4ESTOC",
+      "module_id": "23DC4ESTOC-M5",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 2,
+      "degree_centrality": 0.01948,
+      "betweenness": 0.00034,
+      "community_id": 6,
+      "community_label": "Theory of Computation \u2014 core"
+    },
+    {
+      "id": "23ds4pcmlg-other-clustering-algorithms",
+      "name": "Other Clustering Algorithms",
+      "subject_code": "23DS4PCMLG",
+      "module_id": "23DS4PCMLG-M5",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 2,
+      "degree_centrality": 0.01948,
+      "betweenness": 0.00034,
       "community_id": 9,
-      "community_label": "Linear Algebra"
+      "community_label": "Machine Learning \u2014 core"
     },
     {
-      "id": "lstm",
-      "name": "LSTM",
-      "subject_code": "DS301",
-      "module_id": "DS301-M3",
-      "aliases": [
-        "long short term memory"
-      ],
+      "id": "23dc3pcdbm-storage-systems",
+      "name": "Storage Systems",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M5",
+      "aliases": [],
       "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.00027,
-      "community_id": 6,
-      "community_label": "Across subjects: Natural Language Processing, Deep Learning"
-    },
-    {
-      "id": "static-array",
-      "name": "Static Array",
-      "subject_code": "CS102",
-      "module_id": "CS102-M1",
-      "aliases": [],
-      "prerequisites": 2,
-      "leads_to": 1,
-      "degree_centrality": 0.02,
-      "betweenness": 0.00027,
-      "community_id": 2,
-      "community_label": "Programming in C \u2014 core"
-    },
-    {
-      "id": "training-data-bias",
-      "name": "Training Data Bias",
-      "subject_code": "DS402",
-      "module_id": "DS402-M1",
-      "aliases": [],
-      "prerequisites": 2,
-      "leads_to": 1,
-      "degree_centrality": 0.02,
-      "betweenness": 0.00027,
+      "leads_to": 2,
+      "degree_centrality": 0.01948,
+      "betweenness": 0.00034,
       "community_id": 3,
-      "community_label": "Across subjects: Machine Learning, AI Ethics and Governance"
+      "community_label": "Database Management Systems \u2014 core"
     },
     {
-      "id": "tree-traversal",
-      "name": "Tree Traversal",
-      "subject_code": "CS102",
-      "module_id": "CS102-M3",
-      "aliases": [
-        "inorder",
-        "preorder",
-        "postorder"
-      ],
+      "id": "23dc4pcops-virtual-machines",
+      "name": "Virtual Machines",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M5",
+      "aliases": [],
       "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.00027,
-      "community_id": 1,
-      "community_label": "Artificial Intelligence \u2014 core"
-    },
-    {
-      "id": "bag-of-words",
-      "name": "Bag of Words",
-      "subject_code": "DS302",
-      "module_id": "DS302-M1",
-      "aliases": [
-        "BoW",
-        "TF-IDF"
-      ],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.00022,
-      "community_id": 5,
-      "community_label": "Natural Language Processing \u2014 core"
-    },
-    {
-      "id": "question-answering",
-      "name": "Question Answering",
-      "subject_code": "DS302",
-      "module_id": "DS302-M3",
-      "aliases": [
-        "QA"
-      ],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.00022,
-      "community_id": 5,
-      "community_label": "Natural Language Processing \u2014 core"
-    },
-    {
-      "id": "data-replication",
-      "name": "Data Replication",
-      "subject_code": "DS401",
-      "module_id": "DS401-M1",
-      "aliases": [
-        "replication"
-      ],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.00018,
+      "leads_to": 2,
+      "degree_centrality": 0.01948,
+      "betweenness": 0.00034,
       "community_id": 7,
-      "community_label": "Across subjects: Big Data Analytics, Database Systems"
+      "community_label": "Operating Systems \u2014 core"
     },
     {
-      "id": "linear-first-order",
-      "name": "Linear First Order Equation",
-      "subject_code": "MA101",
-      "module_id": "MA101-M3",
+      "id": "23dc4pcdaa-n-queens-problem",
+      "name": "n-Queens Problem",
+      "subject_code": "23DC4PCDAA",
+      "module_id": "23DC4PCDAA-M5",
       "aliases": [],
       "prerequisites": 1,
       "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.00018,
+      "degree_centrality": 0.01299,
+      "betweenness": 0.00017,
       "community_id": 10,
-      "community_label": "Differential Equations"
+      "community_label": "Design and Analysis of Algorithms \u2014 core"
     },
     {
-      "id": "matrix-operations",
-      "name": "Matrix Operations",
-      "subject_code": "MA101",
-      "module_id": "MA101-M2",
-      "aliases": [
-        "matrix algebra"
-      ],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.00018,
-      "community_id": 9,
-      "community_label": "Linear Algebra"
-    },
-    {
-      "id": "operator",
-      "name": "Operator",
-      "subject_code": "CS101",
-      "module_id": "CS101-M1",
-      "aliases": [
-        "operators"
-      ],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.00018,
+      "id": "22cs3aefwd-a-introduction",
+      "name": "A Introduction",
+      "subject_code": "22CS3AEFWD",
+      "module_id": "22CS3AEFWD-M1",
+      "aliases": [],
+      "prerequisites": 0,
+      "leads_to": 2,
+      "degree_centrality": 0.01299,
+      "betweenness": 0.0,
       "community_id": 11,
-      "community_label": "Basics and Control Flow"
+      "community_label": "Course content"
     },
     {
-      "id": "partitioning",
-      "name": "Partitioning",
-      "subject_code": "DS401",
-      "module_id": "DS401-M1",
-      "aliases": [
-        "sharding"
-      ],
-      "prerequisites": 2,
-      "leads_to": 1,
-      "degree_centrality": 0.02,
-      "betweenness": 0.00018,
-      "community_id": 7,
-      "community_label": "Across subjects: Big Data Analytics, Database Systems"
-    },
-    {
-      "id": "recurrent-network",
-      "name": "Recurrent Network",
-      "subject_code": "DS301",
-      "module_id": "DS301-M3",
-      "aliases": [
-        "RNN"
-      ],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.00018,
-      "community_id": 6,
-      "community_label": "Across subjects: Natural Language Processing, Deep Learning"
-    },
-    {
-      "id": "second-normal-form",
-      "name": "Second Normal Form",
-      "subject_code": "CS201",
-      "module_id": "CS201-M3",
-      "aliases": [
-        "2NF"
-      ],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.00018,
-      "community_id": 14,
-      "community_label": "Normalization"
-    },
-    {
-      "id": "train-test-split",
-      "name": "Train Test Split",
-      "subject_code": "DS202",
-      "module_id": "DS202-M3",
-      "aliases": [
-        "training and test data"
-      ],
-      "prerequisites": 1,
-      "leads_to": 2,
-      "degree_centrality": 0.02,
-      "betweenness": 0.00018,
-      "community_id": 3,
-      "community_label": "Across subjects: Machine Learning, AI Ethics and Governance"
-    },
-    {
-      "id": "transformer",
-      "name": "Transformer",
-      "subject_code": "DS301",
-      "module_id": "DS301-M3",
-      "aliases": [],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.00018,
-      "community_id": 6,
-      "community_label": "Across subjects: Natural Language Processing, Deep Learning"
-    },
-    {
-      "id": "word2vec",
-      "name": "Word2Vec",
-      "subject_code": "DS302",
-      "module_id": "DS302-M2",
-      "aliases": [],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.00018,
-      "community_id": 6,
-      "community_label": "Across subjects: Natural Language Processing, Deep Learning"
-    },
-    {
-      "id": "conditional-statement",
-      "name": "Conditional Statement",
-      "subject_code": "CS101",
-      "module_id": "CS101-M1",
-      "aliases": [
-        "if else"
-      ],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.00013,
-      "community_id": 11,
-      "community_label": "Basics and Control Flow"
-    },
-    {
-      "id": "contextual-embedding",
-      "name": "Contextual Embedding",
-      "subject_code": "DS302",
-      "module_id": "DS302-M2",
-      "aliases": [
-        "ELMo",
-        "BERT embeddings"
-      ],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.00013,
-      "community_id": 6,
-      "community_label": "Across subjects: Natural Language Processing, Deep Learning"
-    },
-    {
-      "id": "data-type",
-      "name": "Data Type",
-      "subject_code": "CS101",
-      "module_id": "CS101-M1",
-      "aliases": [
-        "types"
-      ],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.00013,
-      "community_id": 11,
-      "community_label": "Basics and Control Flow"
-    },
-    {
-      "id": "eigenvalue",
-      "name": "Eigenvalue",
-      "subject_code": "MA101",
-      "module_id": "MA101-M2",
-      "aliases": [
-        "eigenvector",
-        "eigenvalues"
-      ],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.00013,
-      "community_id": 9,
-      "community_label": "Linear Algebra"
-    },
-    {
-      "id": "first-normal-form",
-      "name": "First Normal Form",
-      "subject_code": "CS201",
-      "module_id": "CS201-M3",
-      "aliases": [
-        "1NF"
-      ],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.00013,
-      "community_id": 14,
-      "community_label": "Normalization"
-    },
-    {
-      "id": "hdfs",
-      "name": "HDFS",
-      "subject_code": "DS401",
-      "module_id": "DS401-M1",
-      "aliases": [
-        "hadoop file system"
-      ],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.00013,
-      "community_id": 7,
-      "community_label": "Across subjects: Big Data Analytics, Database Systems"
-    },
-    {
-      "id": "overfitting",
-      "name": "Overfitting",
-      "subject_code": "DS202",
-      "module_id": "DS202-M1",
-      "aliases": [],
-      "prerequisites": 1,
-      "leads_to": 3,
-      "degree_centrality": 0.02667,
-      "betweenness": 0.00013,
-      "community_id": 3,
-      "community_label": "Across subjects: Machine Learning, AI Ethics and Governance"
-    },
-    {
-      "id": "second-order-linear",
-      "name": "Second Order Linear Equation",
-      "subject_code": "MA101",
-      "module_id": "MA101-M3",
-      "aliases": [],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.00013,
-      "community_id": 10,
-      "community_label": "Differential Equations"
-    },
-    {
-      "id": "select-query",
-      "name": "Select Query",
-      "subject_code": "CS201",
-      "module_id": "CS201-M2",
-      "aliases": [
-        "SELECT"
-      ],
-      "prerequisites": 1,
-      "leads_to": 3,
-      "degree_centrality": 0.02667,
-      "betweenness": 0.00013,
-      "community_id": 7,
-      "community_label": "Across subjects: Big Data Analytics, Database Systems"
-    },
-    {
-      "id": "separable-equation",
-      "name": "Separable Equation",
-      "subject_code": "MA101",
-      "module_id": "MA101-M3",
-      "aliases": [],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.00013,
-      "community_id": 10,
-      "community_label": "Differential Equations"
-    },
-    {
-      "id": "third-normal-form",
-      "name": "Third Normal Form",
-      "subject_code": "CS201",
-      "module_id": "CS201-M3",
-      "aliases": [
-        "3NF"
-      ],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.00013,
-      "community_id": 14,
-      "community_label": "Normalization"
-    },
-    {
-      "id": "word-embedding",
-      "name": "Word Embedding",
-      "subject_code": "DS302",
-      "module_id": "DS302-M2",
-      "aliases": [
-        "embeddings"
-      ],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.00013,
-      "community_id": 6,
-      "community_label": "Across subjects: Natural Language Processing, Deep Learning"
-    },
-    {
-      "id": "auditability",
-      "name": "Auditability",
-      "subject_code": "DS402",
-      "module_id": "DS402-M3",
-      "aliases": [
-        "audit"
-      ],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 9e-05,
-      "community_id": 19,
-      "community_label": "Regulation and Accountability"
-    },
-    {
-      "id": "cardinality",
-      "name": "Cardinality",
-      "subject_code": "CS201",
-      "module_id": "CS201-M1",
-      "aliases": [
-        "one to many"
-      ],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 9e-05,
-      "community_id": 13,
-      "community_label": "ER Modelling"
-    },
-    {
-      "id": "forward-chaining",
-      "name": "Forward Chaining",
-      "subject_code": "AI201",
-      "module_id": "AI201-M3",
-      "aliases": [],
-      "prerequisites": 2,
-      "leads_to": 1,
-      "degree_centrality": 0.02,
-      "betweenness": 9e-05,
-      "community_id": 8,
-      "community_label": "Knowledge Representation"
-    },
-    {
-      "id": "horn-clause",
-      "name": "Horn Clause",
-      "subject_code": "AI201",
-      "module_id": "AI201-M3",
-      "aliases": [
-        "horn clauses",
-        "clauses"
-      ],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 9e-05,
-      "community_id": 8,
-      "community_label": "Knowledge Representation"
-    },
-    {
-      "id": "model-documentation",
-      "name": "Model Documentation",
-      "subject_code": "DS402",
-      "module_id": "DS402-M3",
-      "aliases": [
-        "model cards",
-        "datasheets"
-      ],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 9e-05,
-      "community_id": 19,
-      "community_label": "Regulation and Accountability"
-    },
-    {
-      "id": "queue",
-      "name": "Queue",
-      "subject_code": "CS102",
-      "module_id": "CS102-M2",
-      "aliases": [
-        "FIFO"
-      ],
-      "prerequisites": 1,
-      "leads_to": 2,
-      "degree_centrality": 0.02,
-      "betweenness": 9e-05,
-      "community_id": 12,
-      "community_label": "Stacks and Queues"
-    },
-    {
-      "id": "relationship",
-      "name": "Relationship",
-      "subject_code": "CS201",
-      "module_id": "CS201-M1",
-      "aliases": [
-        "relationship set"
-      ],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 9e-05,
-      "community_id": 13,
-      "community_label": "ER Modelling"
-    },
-    {
-      "id": "stemming",
-      "name": "Stemming",
-      "subject_code": "DS302",
-      "module_id": "DS302-M1",
-      "aliases": [],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 9e-05,
-      "community_id": 5,
-      "community_label": "Natural Language Processing \u2014 core"
-    },
-    {
-      "id": "stopword-removal",
-      "name": "Stopword Removal",
-      "subject_code": "DS302",
-      "module_id": "DS302-M1",
-      "aliases": [
-        "stopwords"
-      ],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 9e-05,
-      "community_id": 5,
-      "community_label": "Natural Language Processing \u2014 core"
-    },
-    {
-      "id": "anonymisation",
-      "name": "Anonymisation",
-      "subject_code": "DS402",
-      "module_id": "DS402-M2",
-      "aliases": [
-        "anonymization",
-        "de-identification"
-      ],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 4e-05,
-      "community_id": 18,
-      "community_label": "Privacy and Data Protection"
-    },
-    {
-      "id": "array-indexing",
-      "name": "Array Indexing",
-      "subject_code": "CS101",
-      "module_id": "CS101-M2",
-      "aliases": [
-        "index"
-      ],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 4e-05,
-      "community_id": 2,
-      "community_label": "Programming in C \u2014 core"
-    },
-    {
-      "id": "consent",
-      "name": "Consent",
-      "subject_code": "DS402",
-      "module_id": "DS402-M2",
-      "aliases": [],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 4e-05,
-      "community_id": 18,
-      "community_label": "Privacy and Data Protection"
-    },
-    {
-      "id": "cross-validation",
-      "name": "Cross Validation",
-      "subject_code": "DS202",
-      "module_id": "DS202-M3",
-      "aliases": [
-        "k-fold"
-      ],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 4e-05,
-      "community_id": 3,
-      "community_label": "Across subjects: Machine Learning, AI Ethics and Governance"
-    },
-    {
-      "id": "event-time",
-      "name": "Event Time",
-      "subject_code": "DS401",
-      "module_id": "DS401-M3",
-      "aliases": [],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 4e-05,
-      "community_id": 17,
-      "community_label": "Streaming Analytics"
-    },
-    {
-      "id": "first-order-logic",
-      "name": "First Order Logic",
-      "subject_code": "AI201",
-      "module_id": "AI201-M3",
-      "aliases": [
-        "FOL",
-        "predicate logic"
-      ],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 4e-05,
-      "community_id": 8,
-      "community_label": "Knowledge Representation"
-    },
-    {
-      "id": "linear-regression",
-      "name": "Linear Regression",
-      "subject_code": "DS202",
-      "module_id": "DS202-M1",
-      "aliases": [
-        "least squares",
-        "regression"
-      ],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 4e-05,
-      "community_id": 3,
-      "community_label": "Across subjects: Machine Learning, AI Ethics and Governance"
-    },
-    {
-      "id": "mapper-reducer",
-      "name": "Mapper and Reducer",
-      "subject_code": "DS401",
-      "module_id": "DS401-M2",
-      "aliases": [
-        "map",
-        "reduce"
-      ],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 4e-05,
-      "community_id": 16,
-      "community_label": "MapReduce and Spark"
-    },
-    {
-      "id": "message-queue",
-      "name": "Message Queue",
-      "subject_code": "DS401",
-      "module_id": "DS401-M3",
-      "aliases": [
-        "Kafka",
-        "broker"
-      ],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 4e-05,
-      "community_id": 17,
-      "community_label": "Streaming Analytics"
-    },
-    {
-      "id": "pointer-arithmetic",
-      "name": "Pointer Arithmetic",
-      "subject_code": "CS101",
-      "module_id": "CS101-M3",
-      "aliases": [],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 4e-05,
-      "community_id": 2,
-      "community_label": "Programming in C \u2014 core"
-    },
-    {
-      "id": "spark-rdd",
-      "name": "Spark RDD",
-      "subject_code": "DS401",
-      "module_id": "DS401-M2",
-      "aliases": [
-        "RDD"
-      ],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 4e-05,
-      "community_id": 16,
-      "community_label": "MapReduce and Spark"
-    },
-    {
-      "id": "c-string",
-      "name": "String",
-      "subject_code": "CS101",
-      "module_id": "CS101-M2",
-      "aliases": [
-        "char array"
-      ],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 4e-05,
-      "community_id": 2,
-      "community_label": "Programming in C \u2014 core"
-    },
-    {
-      "id": "admissibility",
-      "name": "Admissibility",
-      "subject_code": "AI201",
-      "module_id": "AI201-M2",
-      "aliases": [
-        "admissible heuristic"
-      ],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 2e-05,
-      "community_id": 1,
-      "community_label": "Artificial Intelligence \u2014 core"
-    },
-    {
-      "id": "ai-regulation",
-      "name": "AI Regulation",
-      "subject_code": "DS402",
-      "module_id": "DS402-M3",
-      "aliases": [
-        "regulation"
-      ],
-      "prerequisites": 0,
-      "leads_to": 2,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.0,
-      "community_id": 19,
-      "community_label": "Regulation and Accountability"
-    },
-    {
-      "id": "abstract-data-type",
-      "name": "Abstract Data Type",
-      "subject_code": "CS102",
-      "module_id": "CS102-M1",
-      "aliases": [
-        "ADT"
-      ],
-      "prerequisites": 0,
-      "leads_to": 1,
-      "degree_centrality": 0.00667,
-      "betweenness": 0.0,
-      "community_id": 2,
-      "community_label": "Programming in C \u2014 core"
-    },
-    {
-      "id": "accountability",
-      "name": "Accountability",
-      "subject_code": "DS402",
-      "module_id": "DS402-M3",
+      "id": "23ai3pciai-a-algorithm",
+      "name": "A* algorithm",
+      "subject_code": "23AI3PCIAI",
+      "module_id": "23AI3PCIAI-M2",
       "aliases": [],
       "prerequisites": 1,
       "leads_to": 0,
-      "degree_centrality": 0.00667,
-      "betweenness": 0.0,
-      "community_id": 19,
-      "community_label": "Regulation and Accountability"
-    },
-    {
-      "id": "aggregate-function",
-      "name": "Aggregate Function",
-      "subject_code": "CS201",
-      "module_id": "CS201-M2",
-      "aliases": [
-        "GROUP BY",
-        "COUNT",
-        "SUM"
-      ],
-      "prerequisites": 1,
-      "leads_to": 0,
-      "degree_centrality": 0.00667,
-      "betweenness": 0.0,
-      "community_id": 7,
-      "community_label": "Across subjects: Big Data Analytics, Database Systems"
-    },
-    {
-      "id": "algorithmic-bias",
-      "name": "Algorithmic Bias",
-      "subject_code": "DS402",
-      "module_id": "DS402-M1",
-      "aliases": [
-        "bias"
-      ],
-      "prerequisites": 0,
-      "leads_to": 1,
-      "degree_centrality": 0.00667,
-      "betweenness": 0.0,
-      "community_id": 3,
-      "community_label": "Across subjects: Machine Learning, AI Ethics and Governance"
-    },
-    {
-      "id": "array",
-      "name": "Array",
-      "subject_code": "CS101",
-      "module_id": "CS101-M2",
-      "aliases": [
-        "arrays"
-      ],
-      "prerequisites": 0,
-      "leads_to": 3,
-      "degree_centrality": 0.02,
-      "betweenness": 0.0,
-      "community_id": 2,
-      "community_label": "Programming in C \u2014 core"
-    },
-    {
-      "id": "attribute",
-      "name": "Attribute",
-      "subject_code": "CS201",
-      "module_id": "CS201-M1",
-      "aliases": [],
-      "prerequisites": 1,
-      "leads_to": 0,
-      "degree_centrality": 0.00667,
-      "betweenness": 0.0,
-      "community_id": 13,
-      "community_label": "ER Modelling"
-    },
-    {
-      "id": "backward-chaining",
-      "name": "Backward Chaining",
-      "subject_code": "AI201",
-      "module_id": "AI201-M3",
-      "aliases": [],
-      "prerequisites": 2,
-      "leads_to": 0,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.0,
-      "community_id": 8,
-      "community_label": "Knowledge Representation"
-    },
-    {
-      "id": "bias-mitigation",
-      "name": "Bias Mitigation",
-      "subject_code": "DS402",
-      "module_id": "DS402-M1",
-      "aliases": [
-        "debiasing"
-      ],
-      "prerequisites": 1,
-      "leads_to": 0,
-      "degree_centrality": 0.00667,
-      "betweenness": 0.0,
-      "community_id": 3,
-      "community_label": "Across subjects: Machine Learning, AI Ethics and Governance"
-    },
-    {
-      "id": "bias-variance",
-      "name": "Bias Variance Tradeoff",
-      "subject_code": "DS202",
-      "module_id": "DS202-M3",
-      "aliases": [
-        "bias-variance"
-      ],
-      "prerequisites": 2,
-      "leads_to": 0,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.0,
-      "community_id": 3,
-      "community_label": "Across subjects: Machine Learning, AI Ethics and Governance"
-    },
-    {
-      "id": "binary-search-tree",
-      "name": "Binary Search Tree",
-      "subject_code": "CS102",
-      "module_id": "CS102-M3",
-      "aliases": [
-        "BST"
-      ],
-      "prerequisites": 1,
-      "leads_to": 0,
-      "degree_centrality": 0.00667,
-      "betweenness": 0.0,
-      "community_id": 1,
-      "community_label": "Artificial Intelligence \u2014 core"
-    },
-    {
-      "id": "binary-tree",
-      "name": "Binary Tree",
-      "subject_code": "CS102",
-      "module_id": "CS102-M3",
-      "aliases": [
-        "tree"
-      ],
-      "prerequisites": 0,
-      "leads_to": 2,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.0,
-      "community_id": 1,
-      "community_label": "Artificial Intelligence \u2014 core"
-    },
-    {
-      "id": "boyce-codd-normal-form",
-      "name": "Boyce Codd Normal Form",
-      "subject_code": "CS201",
-      "module_id": "CS201-M3",
-      "aliases": [
-        "BCNF"
-      ],
-      "prerequisites": 1,
-      "leads_to": 0,
-      "degree_centrality": 0.00667,
-      "betweenness": 0.0,
-      "community_id": 14,
-      "community_label": "Normalization"
-    },
-    {
-      "id": "cap-theorem",
-      "name": "CAP Theorem",
-      "subject_code": "DS401",
-      "module_id": "DS401-M1",
-      "aliases": [],
-      "prerequisites": 1,
-      "leads_to": 0,
-      "degree_centrality": 0.00667,
-      "betweenness": 0.0,
-      "community_id": 7,
-      "community_label": "Across subjects: Big Data Analytics, Database Systems"
-    },
-    {
-      "id": "centroid",
-      "name": "Centroid",
-      "subject_code": "DS202",
-      "module_id": "DS202-M2",
-      "aliases": [
-        "cluster centre"
-      ],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.0,
-      "community_id": 20,
-      "community_label": "Unsupervised Learning"
-    },
-    {
-      "id": "chain-rule",
-      "name": "Chain Rule",
-      "subject_code": "MA101",
-      "module_id": "MA101-M1",
-      "aliases": [],
-      "prerequisites": 1,
-      "leads_to": 0,
-      "degree_centrality": 0.00667,
+      "degree_centrality": 0.00649,
       "betweenness": 0.0,
       "community_id": 4,
-      "community_label": "Across subjects: Engineering Mathematics I, Deep Learning"
+      "community_label": "Introduction to Artificial Intelligence \u2014 core"
     },
     {
-      "id": "circular-linked-list",
-      "name": "Circular Linked List",
-      "subject_code": "CS102",
-      "module_id": "CS102-M1",
+      "id": "23dc3pcdsc-avl-trees",
+      "name": "AVL Trees",
+      "subject_code": "23DC3PCDSC",
+      "module_id": "23DC3PCDSC-M5",
       "aliases": [],
       "prerequisites": 1,
       "leads_to": 0,
-      "degree_centrality": 0.00667,
+      "degree_centrality": 0.00649,
       "betweenness": 0.0,
       "community_id": 2,
-      "community_label": "Programming in C \u2014 core"
+      "community_label": "Data Structures \u2014 core"
     },
     {
-      "id": "circular-queue",
-      "name": "Circular Queue",
-      "subject_code": "CS102",
-      "module_id": "CS102-M2",
+      "id": "23ds4aedvz-about-the-course",
+      "name": "About the course",
+      "subject_code": "23DS4AEDVZ",
+      "module_id": "23DS4AEDVZ-M1",
       "aliases": [],
-      "prerequisites": 1,
-      "leads_to": 0,
-      "degree_centrality": 0.00667,
+      "prerequisites": 0,
+      "leads_to": 2,
+      "degree_centrality": 0.01299,
       "betweenness": 0.0,
       "community_id": 12,
-      "community_label": "Stacks and Queues"
+      "community_label": "About the course"
     },
     {
-      "id": "clustering",
-      "name": "Clustering",
-      "subject_code": "DS202",
-      "module_id": "DS202-M2",
-      "aliases": [],
-      "prerequisites": 0,
-      "leads_to": 2,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.0,
-      "community_id": 20,
-      "community_label": "Unsupervised Learning"
-    },
-    {
-      "id": "confusion-matrix",
-      "name": "Confusion Matrix",
-      "subject_code": "DS202",
-      "module_id": "DS202-M3",
-      "aliases": [],
-      "prerequisites": 0,
-      "leads_to": 2,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.0,
-      "community_id": 21,
-      "community_label": "Model Evaluation"
-    },
-    {
-      "id": "data-minimisation",
-      "name": "Data Minimisation",
-      "subject_code": "DS402",
-      "module_id": "DS402-M2",
+      "id": "23dc3escoa-additional-instructions",
+      "name": "Additional Instructions",
+      "subject_code": "23DC3ESCOA",
+      "module_id": "23DC3ESCOA-M2",
       "aliases": [],
       "prerequisites": 1,
       "leads_to": 0,
-      "degree_centrality": 0.00667,
+      "degree_centrality": 0.00649,
       "betweenness": 0.0,
-      "community_id": 18,
-      "community_label": "Privacy and Data Protection"
+      "community_id": 1,
+      "community_label": "Computer Organization and Architecture \u2014 core"
     },
     {
-      "id": "definite-integral",
-      "name": "Definite Integral",
-      "subject_code": "MA101",
-      "module_id": "MA101-M1",
-      "aliases": [
-        "integration"
-      ],
+      "id": "23ai3pciai-alpha-beta-search",
+      "name": "Alpha-Beta Search",
+      "subject_code": "23AI3PCIAI",
+      "module_id": "23AI3PCIAI-M3",
+      "aliases": [],
       "prerequisites": 1,
       "leads_to": 0,
-      "degree_centrality": 0.00667,
+      "degree_centrality": 0.00649,
       "betweenness": 0.0,
       "community_id": 4,
-      "community_label": "Across subjects: Engineering Mathematics I, Deep Learning"
+      "community_label": "Introduction to Artificial Intelligence \u2014 core"
     },
     {
-      "id": "depth-first-search",
-      "name": "Depth First Search",
-      "subject_code": "AI201",
-      "module_id": "AI201-M2",
-      "aliases": [
-        "DFS"
-      ],
-      "prerequisites": 2,
-      "leads_to": 0,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.0,
-      "community_id": 1,
-      "community_label": "Artificial Intelligence \u2014 core"
-    },
-    {
-      "id": "differential-equation",
-      "name": "Differential Equation",
-      "subject_code": "MA101",
-      "module_id": "MA101-M3",
-      "aliases": [
-        "ODE"
-      ],
-      "prerequisites": 0,
-      "leads_to": 1,
-      "degree_centrality": 0.00667,
-      "betweenness": 0.0,
-      "community_id": 10,
-      "community_label": "Differential Equations"
-    },
-    {
-      "id": "differential-privacy",
-      "name": "Differential Privacy",
-      "subject_code": "DS402",
-      "module_id": "DS402-M2",
+      "id": "23dc3pcdbm-an-example",
+      "name": "An Example",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M1",
       "aliases": [],
       "prerequisites": 1,
       "leads_to": 0,
-      "degree_centrality": 0.00667,
-      "betweenness": 0.0,
-      "community_id": 18,
-      "community_label": "Privacy and Data Protection"
-    },
-    {
-      "id": "disparate-impact",
-      "name": "Disparate Impact",
-      "subject_code": "DS402",
-      "module_id": "DS402-M1",
-      "aliases": [],
-      "prerequisites": 1,
-      "leads_to": 0,
-      "degree_centrality": 0.00667,
+      "degree_centrality": 0.00649,
       "betweenness": 0.0,
       "community_id": 3,
-      "community_label": "Across subjects: Machine Learning, AI Ethics and Governance"
+      "community_label": "Database Management Systems \u2014 core"
     },
     {
-      "id": "distributed-file-system",
-      "name": "Distributed File System",
-      "subject_code": "DS401",
-      "module_id": "DS401-M1",
+      "id": "23dc4pcdaa-analysis-of-algorithm-efficiency",
+      "name": "Analysis of Algorithm Efficiency",
+      "subject_code": "23DC4PCDAA",
+      "module_id": "23DC4PCDAA-M1",
       "aliases": [],
-      "prerequisites": 0,
-      "leads_to": 1,
-      "degree_centrality": 0.00667,
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 10,
+      "community_label": "Design and Analysis of Algorithms \u2014 core"
+    },
+    {
+      "id": "23dc4estoc-applications-of-context-free-grammars",
+      "name": "Applications of Context Free Grammars",
+      "subject_code": "23DC4ESTOC",
+      "module_id": "23DC4ESTOC-M3",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 6,
+      "community_label": "Theory of Computation \u2014 core"
+    },
+    {
+      "id": "23ai3pciai-back-tracking-search-for-csps",
+      "name": "Back tracking search for CSPs",
+      "subject_code": "23AI3PCIAI",
+      "module_id": "23AI3PCIAI-M3",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 4,
+      "community_label": "Introduction to Artificial Intelligence \u2014 core"
+    },
+    {
+      "id": "23ds4pcmlg-bagging-and-pasting",
+      "name": "Bagging and Pasting",
+      "subject_code": "23DS4PCMLG",
+      "module_id": "23DS4PCMLG-M4",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 9,
+      "community_label": "Machine Learning \u2014 core"
+    },
+    {
+      "id": "23dc3escoa-basic-concepts",
+      "name": "Basic Concepts",
+      "subject_code": "23DC3ESCOA",
+      "module_id": "23DC3ESCOA-M3",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 1,
+      "community_label": "Computer Organization and Architecture \u2014 core"
+    },
+    {
+      "id": "23dc3escoa-basic-input-output",
+      "name": "Basic Input/Output",
+      "subject_code": "23DC3ESCOA",
+      "module_id": "23DC3ESCOA-M2",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 1,
+      "community_label": "Computer Organization and Architecture \u2014 core"
+    },
+    {
+      "id": "23dc3escoa-basic-operational-concepts",
+      "name": "Basic Operational Concepts",
+      "subject_code": "23DC3ESCOA",
+      "module_id": "23DC3ESCOA-M1",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 1,
+      "community_label": "Computer Organization and Architecture \u2014 core"
+    },
+    {
+      "id": "23ds4pcmlg-bayes-theorem-and-concept-learning",
+      "name": "Bayes Theorem and Concept Learning",
+      "subject_code": "23DS4PCMLG",
+      "module_id": "23DS4PCMLG-M3",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 9,
+      "community_label": "Machine Learning \u2014 core"
+    },
+    {
+      "id": "23ai3pciai-baye-s-rule-and-its-use",
+      "name": "Baye\u2019s Rule and its use",
+      "subject_code": "23AI3PCIAI",
+      "module_id": "23AI3PCIAI-M5",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 4,
+      "community_label": "Introduction to Artificial Intelligence \u2014 core"
+    },
+    {
+      "id": "23dc4pcops-benefits-and-features",
+      "name": "Benefits and features",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M5",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
       "betweenness": 0.0,
       "community_id": 7,
-      "community_label": "Across subjects: Big Data Analytics, Database Systems"
+      "community_label": "Operating Systems \u2014 core"
     },
     {
-      "id": "doubly-linked-list",
-      "name": "Doubly Linked List",
-      "subject_code": "CS102",
-      "module_id": "CS102-M1",
+      "id": "23ai3pciai-best-first-search",
+      "name": "Best-first Search",
+      "subject_code": "23AI3PCIAI",
+      "module_id": "23AI3PCIAI-M2",
       "aliases": [],
       "prerequisites": 1,
       "leads_to": 0,
-      "degree_centrality": 0.00667,
+      "degree_centrality": 0.00649,
       "betweenness": 0.0,
-      "community_id": 2,
-      "community_label": "Programming in C \u2014 core"
+      "community_id": 4,
+      "community_label": "Introduction to Artificial Intelligence \u2014 core"
     },
     {
-      "id": "dynamic-memory",
-      "name": "Dynamic Memory",
-      "subject_code": "CS101",
-      "module_id": "CS101-M3",
-      "aliases": [
-        "malloc",
-        "free"
-      ],
-      "prerequisites": 1,
-      "leads_to": 0,
-      "degree_centrality": 0.00667,
-      "betweenness": 0.0,
-      "community_id": 2,
-      "community_label": "Programming in C \u2014 core"
-    },
-    {
-      "id": "er-diagram",
-      "name": "ER Diagram",
-      "subject_code": "CS201",
-      "module_id": "CS201-M1",
-      "aliases": [
-        "entity relationship diagram"
-      ],
-      "prerequisites": 1,
-      "leads_to": 0,
-      "degree_centrality": 0.00667,
-      "betweenness": 0.0,
-      "community_id": 13,
-      "community_label": "ER Modelling"
-    },
-    {
-      "id": "entity",
-      "name": "Entity",
-      "subject_code": "CS201",
-      "module_id": "CS201-M1",
-      "aliases": [
-        "entity set"
-      ],
-      "prerequisites": 0,
-      "leads_to": 2,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.0,
-      "community_id": 13,
-      "community_label": "ER Modelling"
-    },
-    {
-      "id": "function-pointer",
-      "name": "Function Pointer",
-      "subject_code": "CS101",
-      "module_id": "CS101-M3",
+      "id": "23dc3pcdsc-binary-tree",
+      "name": "Binary tree",
+      "subject_code": "23DC3PCDSC",
+      "module_id": "23DC3PCDSC-M4",
       "aliases": [],
       "prerequisites": 1,
       "leads_to": 0,
-      "degree_centrality": 0.00667,
+      "degree_centrality": 0.00649,
       "betweenness": 0.0,
       "community_id": 2,
-      "community_label": "Programming in C \u2014 core"
+      "community_label": "Data Structures \u2014 core"
     },
     {
-      "id": "functional-dependency",
-      "name": "Functional Dependency",
-      "subject_code": "CS201",
-      "module_id": "CS201-M3",
-      "aliases": [
-        "FD"
-      ],
-      "prerequisites": 0,
-      "leads_to": 1,
-      "degree_centrality": 0.00667,
-      "betweenness": 0.0,
-      "community_id": 14,
-      "community_label": "Normalization"
-    },
-    {
-      "id": "graph-representation",
-      "name": "Graph Representation",
-      "subject_code": "CS102",
-      "module_id": "CS102-M3",
-      "aliases": [
-        "adjacency list",
-        "adjacency matrix"
-      ],
-      "prerequisites": 0,
-      "leads_to": 1,
-      "degree_centrality": 0.00667,
+      "id": "23dc3escoa-bit-pair-recoding-of-multipliers",
+      "name": "Bit-Pair Recoding of Multipliers",
+      "subject_code": "23DC3ESCOA",
+      "module_id": "23DC3ESCOA-M4",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
       "betweenness": 0.0,
       "community_id": 1,
-      "community_label": "Artificial Intelligence \u2014 core"
+      "community_label": "Computer Organization and Architecture \u2014 core"
     },
     {
-      "id": "heuristic-function",
-      "name": "Heuristic Function",
-      "subject_code": "AI201",
-      "module_id": "AI201-M2",
-      "aliases": [
-        "heuristic",
-        "h(n)"
-      ],
-      "prerequisites": 0,
-      "leads_to": 2,
-      "degree_centrality": 0.01333,
+      "id": "23dc4pcops-building-blocks",
+      "name": "Building Blocks",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M5",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
       "betweenness": 0.0,
-      "community_id": 1,
-      "community_label": "Artificial Intelligence \u2014 core"
+      "community_id": 7,
+      "community_label": "Operating Systems \u2014 core"
     },
     {
-      "id": "inference",
-      "name": "Inference",
-      "subject_code": "AI201",
-      "module_id": "AI201-M3",
-      "aliases": [
-        "inference procedure"
-      ],
+      "id": "23dc4estoc-central-concepts-of-automata-theory",
+      "name": "Central Concepts of Automata Theory",
+      "subject_code": "23DC4ESTOC",
+      "module_id": "23DC4ESTOC-M1",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 6,
+      "community_label": "Theory of Computation \u2014 core"
+    },
+    {
+      "id": "23ds4pcmlg-challenges-of-machine-learning",
+      "name": "Challenges of Machine Learning",
+      "subject_code": "23DS4PCMLG",
+      "module_id": "23DS4PCMLG-M1",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 9,
+      "community_label": "Machine Learning \u2014 core"
+    },
+    {
+      "id": "23dc3pcdbm-characteristics-of-database-approach",
+      "name": "Characteristics of Database approach",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M1",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 3,
+      "community_label": "Database Management Systems \u2014 core"
+    },
+    {
+      "id": "23ds3pcfds-cleaning-and-parsing",
+      "name": "Cleaning and Parsing",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M5",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 5,
+      "community_label": "Foundations of Data Science \u2014 core"
+    },
+    {
+      "id": "23dc4pcdaa-coin-problem",
+      "name": "Coin Problem",
+      "subject_code": "23DC4PCDAA",
+      "module_id": "23DC4PCDAA-M4",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 10,
+      "community_label": "Design and Analysis of Algorithms \u2014 core"
+    },
+    {
+      "id": "23dc4pcops-contiguous-memory-allocation",
+      "name": "Contiguous memory allocation",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M4",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 7,
+      "community_label": "Operating Systems \u2014 core"
+    },
+    {
+      "id": "23ds4pccon-dns-the-internet-s-directory-service",
+      "name": "DNS\u2014 The Internet\u2019s Directory Service",
+      "subject_code": "23DS4PCCON",
+      "module_id": "23DS4PCCON-M5",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 8,
+      "community_label": "Computer Networks \u2014 core"
+    },
+    {
+      "id": "23ds4pccon-data-communications",
+      "name": "Data Communications",
+      "subject_code": "23DS4PCCON",
+      "module_id": "23DS4PCCON-M1",
+      "aliases": [],
       "prerequisites": 0,
       "leads_to": 3,
-      "degree_centrality": 0.02,
+      "degree_centrality": 0.01948,
       "betweenness": 0.0,
       "community_id": 8,
-      "community_label": "Knowledge Representation"
+      "community_label": "Computer Networks \u2014 core"
     },
     {
-      "id": "join",
-      "name": "Join",
-      "subject_code": "CS201",
-      "module_id": "CS201-M2",
-      "aliases": [
-        "inner join",
-        "outer join"
-      ],
-      "prerequisites": 1,
-      "leads_to": 0,
-      "degree_centrality": 0.00667,
-      "betweenness": 0.0,
-      "community_id": 7,
-      "community_label": "Across subjects: Big Data Analytics, Database Systems"
-    },
-    {
-      "id": "k-means",
-      "name": "K Means",
-      "subject_code": "DS202",
-      "module_id": "DS202-M2",
-      "aliases": [
-        "k-means clustering"
-      ],
-      "prerequisites": 2,
-      "leads_to": 0,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.0,
-      "community_id": 20,
-      "community_label": "Unsupervised Learning"
-    },
-    {
-      "id": "laplace-transform",
-      "name": "Laplace Transform",
-      "subject_code": "MA101",
-      "module_id": "MA101-M3",
+      "id": "23dc3pcdsc-data-management-concepts",
+      "name": "Data Management concepts",
+      "subject_code": "23DC3PCDSC",
+      "module_id": "23DC3PCDSC-M1",
       "aliases": [],
       "prerequisites": 1,
       "leads_to": 0,
-      "degree_centrality": 0.00667,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 2,
+      "community_label": "Data Structures \u2014 core"
+    },
+    {
+      "id": "23dc4estoc-definition-of-the-pushdown-automaton",
+      "name": "Definition of the Pushdown Automaton",
+      "subject_code": "23DC4ESTOC",
+      "module_id": "23DC4ESTOC-M4",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 6,
+      "community_label": "Theory of Computation \u2014 core"
+    },
+    {
+      "id": "23ds3pcfds-describing-data-science",
+      "name": "Describing Data science",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M1",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 5,
+      "community_label": "Foundations of Data Science \u2014 core"
+    },
+    {
+      "id": "23dc4estoc-deterministic-finite-automata-dfa",
+      "name": "Deterministic Finite Automata (DFA)",
+      "subject_code": "23DC4ESTOC",
+      "module_id": "23DC4ESTOC-M1",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 6,
+      "community_label": "Theory of Computation \u2014 core"
+    },
+    {
+      "id": "23ds4aedvz-during-cycle-1",
+      "name": "During Cycle 1",
+      "subject_code": "23DS4AEDVZ",
+      "module_id": "23DS4AEDVZ-M1",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 12,
+      "community_label": "About the course"
+    },
+    {
+      "id": "23dc3pcdbm-entity-types",
+      "name": "Entity types",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M2",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 3,
+      "community_label": "Database Management Systems \u2014 core"
+    },
+    {
+      "id": "23ds3pcfds-entropy-based-techniques",
+      "name": "Entropy based techniques",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M4",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 5,
+      "community_label": "Foundations of Data Science \u2014 core"
+    },
+    {
+      "id": "23ds4pccon-error-detection-and-correction",
+      "name": "Error Detection and Correction",
+      "subject_code": "23DS4PCCON",
+      "module_id": "23DS4PCCON-M2",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 8,
+      "community_label": "Computer Networks \u2014 core"
+    },
+    {
+      "id": "23dc4pcdaa-exhaustive-search",
+      "name": "Exhaustive Search",
+      "subject_code": "23DC4PCDAA",
+      "module_id": "23DC4PCDAA-M2",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
       "betweenness": 0.0,
       "community_id": 10,
-      "community_label": "Differential Equations"
+      "community_label": "Design and Analysis of Algorithms \u2014 core"
     },
     {
-      "id": "lemmatization",
-      "name": "Lemmatization",
-      "subject_code": "DS302",
-      "module_id": "DS302-M1",
+      "id": "23dc4estoc-finite-automata-and-regular-expressio",
+      "name": "Finite Automata and Regular Expressions",
+      "subject_code": "23DC4ESTOC",
+      "module_id": "23DC4ESTOC-M2",
       "aliases": [],
       "prerequisites": 1,
       "leads_to": 0,
-      "degree_centrality": 0.00667,
+      "degree_centrality": 0.00649,
       "betweenness": 0.0,
-      "community_id": 5,
-      "community_label": "Natural Language Processing \u2014 core"
+      "community_id": 6,
+      "community_label": "Theory of Computation \u2014 core"
     },
     {
-      "id": "limit",
-      "name": "Limit",
-      "subject_code": "MA101",
-      "module_id": "MA101-M1",
+      "id": "23ai3pciai-foundations-of-artificial-intelligenc",
+      "name": "Foundations of Artificial Intelligence",
+      "subject_code": "23AI3PCIAI",
+      "module_id": "23AI3PCIAI-M1",
       "aliases": [],
-      "prerequisites": 0,
-      "leads_to": 1,
-      "degree_centrality": 0.00667,
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
       "betweenness": 0.0,
       "community_id": 4,
-      "community_label": "Across subjects: Engineering Mathematics I, Deep Learning"
+      "community_label": "Introduction to Artificial Intelligence \u2014 core"
     },
     {
-      "id": "loop",
-      "name": "Loop",
-      "subject_code": "CS101",
-      "module_id": "CS101-M1",
-      "aliases": [
-        "for loop",
-        "while loop"
-      ],
-      "prerequisites": 1,
-      "leads_to": 0,
-      "degree_centrality": 0.00667,
-      "betweenness": 0.0,
-      "community_id": 11,
-      "community_label": "Basics and Control Flow"
-    },
-    {
-      "id": "mapreduce",
-      "name": "MapReduce",
-      "subject_code": "DS401",
-      "module_id": "DS401-M2",
+      "id": "23dc3escoa-functional-units",
+      "name": "Functional Units",
+      "subject_code": "23DC3ESCOA",
+      "module_id": "23DC3ESCOA-M1",
       "aliases": [],
       "prerequisites": 0,
-      "leads_to": 2,
-      "degree_centrality": 0.01333,
+      "leads_to": 3,
+      "degree_centrality": 0.01948,
       "betweenness": 0.0,
-      "community_id": 16,
-      "community_label": "MapReduce and Spark"
+      "community_id": 1,
+      "community_label": "Computer Organization and Architecture \u2014 core"
     },
     {
-      "id": "matrix-inverse",
-      "name": "Matrix Inverse",
-      "subject_code": "MA101",
-      "module_id": "MA101-M2",
-      "aliases": [
-        "inverse"
-      ],
+      "id": "23dc4pcdaa-fundamentals-of-algorithmic-problem-s",
+      "name": "Fundamentals of Algorithmic Problem Solving",
+      "subject_code": "23DC4PCDAA",
+      "module_id": "23DC4PCDAA-M1",
+      "aliases": [],
       "prerequisites": 1,
       "leads_to": 0,
-      "degree_centrality": 0.00667,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 10,
+      "community_label": "Design and Analysis of Algorithms \u2014 core"
+    },
+    {
+      "id": "23ds4pcmlg-gaussian-mixtures-anomaly-detection",
+      "name": "Gaussian Mixtures \u2013 Anomaly Detection",
+      "subject_code": "23DS4PCMLG",
+      "module_id": "23DS4PCMLG-M5",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
       "betweenness": 0.0,
       "community_id": 9,
-      "community_label": "Linear Algebra"
+      "community_label": "Machine Learning \u2014 core"
     },
     {
-      "id": "multidimensional-array",
-      "name": "Multidimensional Array",
-      "subject_code": "CS101",
-      "module_id": "CS101-M2",
-      "aliases": [
-        "2D array"
-      ],
-      "prerequisites": 1,
-      "leads_to": 0,
-      "degree_centrality": 0.00667,
-      "betweenness": 0.0,
-      "community_id": 2,
-      "community_label": "Programming in C \u2014 core"
-    },
-    {
-      "id": "n-gram-model",
-      "name": "N Gram Model",
-      "subject_code": "DS302",
-      "module_id": "DS302-M2",
-      "aliases": [
-        "ngram"
-      ],
-      "prerequisites": 0,
-      "leads_to": 1,
-      "degree_centrality": 0.00667,
-      "betweenness": 0.0,
-      "community_id": 6,
-      "community_label": "Across subjects: Natural Language Processing, Deep Learning"
-    },
-    {
-      "id": "optimality",
-      "name": "Optimality",
-      "subject_code": "AI201",
-      "module_id": "AI201-M2",
-      "aliases": [
-        "optimal solution"
-      ],
-      "prerequisites": 2,
-      "leads_to": 0,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.0,
-      "community_id": 1,
-      "community_label": "Artificial Intelligence \u2014 core"
-    },
-    {
-      "id": "peas",
-      "name": "PEAS Description",
-      "subject_code": "AI201",
-      "module_id": "AI201-M1",
-      "aliases": [
-        "PEAS"
-      ],
-      "prerequisites": 0,
-      "leads_to": 1,
-      "degree_centrality": 0.00667,
-      "betweenness": 0.0,
-      "community_id": 1,
-      "community_label": "Artificial Intelligence \u2014 core"
-    },
-    {
-      "id": "personal-data",
-      "name": "Personal Data",
-      "subject_code": "DS402",
-      "module_id": "DS402-M2",
-      "aliases": [
-        "PII"
-      ],
-      "prerequisites": 0,
-      "leads_to": 2,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.0,
-      "community_id": 18,
-      "community_label": "Privacy and Data Protection"
-    },
-    {
-      "id": "pointer",
-      "name": "Pointer",
-      "subject_code": "CS101",
-      "module_id": "CS101-M3",
-      "aliases": [
-        "pointers"
-      ],
-      "prerequisites": 0,
-      "leads_to": 4,
-      "degree_centrality": 0.02667,
-      "betweenness": 0.0,
-      "community_id": 2,
-      "community_label": "Programming in C \u2014 core"
-    },
-    {
-      "id": "pointer-to-array",
-      "name": "Pointer to Array",
-      "subject_code": "CS101",
-      "module_id": "CS101-M3",
+      "id": "23dc4pcdaa-heaps-and-heap-sort",
+      "name": "Heaps and Heap sort",
+      "subject_code": "23DC4PCDAA",
+      "module_id": "23DC4PCDAA-M3",
       "aliases": [],
       "prerequisites": 1,
       "leads_to": 0,
-      "degree_centrality": 0.00667,
+      "degree_centrality": 0.00649,
       "betweenness": 0.0,
-      "community_id": 2,
-      "community_label": "Programming in C \u2014 core"
+      "community_id": 10,
+      "community_label": "Design and Analysis of Algorithms \u2014 core"
     },
     {
-      "id": "precision-recall",
-      "name": "Precision and Recall",
-      "subject_code": "DS202",
-      "module_id": "DS202-M3",
-      "aliases": [
-        "precision",
-        "recall",
-        "F1"
-      ],
-      "prerequisites": 1,
-      "leads_to": 1,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.0,
-      "community_id": 21,
-      "community_label": "Model Evaluation"
-    },
-    {
-      "id": "pretrained-language-model",
-      "name": "Pretrained Language Model",
-      "subject_code": "DS302",
-      "module_id": "DS302-M2",
-      "aliases": [
-        "LLM",
-        "BERT"
-      ],
-      "prerequisites": 2,
-      "leads_to": 0,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.0,
-      "community_id": 6,
-      "community_label": "Across subjects: Natural Language Processing, Deep Learning"
-    },
-    {
-      "id": "principal-component-analysis",
-      "name": "Principal Component Analysis",
-      "subject_code": "DS202",
-      "module_id": "DS202-M2",
-      "aliases": [
-        "PCA"
-      ],
-      "prerequisites": 2,
-      "leads_to": 0,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.0,
-      "community_id": 9,
-      "community_label": "Linear Algebra"
-    },
-    {
-      "id": "priority-queue",
-      "name": "Priority Queue",
-      "subject_code": "CS102",
-      "module_id": "CS102-M2",
-      "aliases": [
-        "heap"
-      ],
-      "prerequisites": 1,
-      "leads_to": 0,
-      "degree_centrality": 0.00667,
-      "betweenness": 0.0,
-      "community_id": 12,
-      "community_label": "Stacks and Queues"
-    },
-    {
-      "id": "propositional-logic",
-      "name": "Propositional Logic",
-      "subject_code": "AI201",
-      "module_id": "AI201-M3",
-      "aliases": [],
-      "prerequisites": 0,
-      "leads_to": 2,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.0,
-      "community_id": 8,
-      "community_label": "Knowledge Representation"
-    },
-    {
-      "id": "roc-curve",
-      "name": "ROC Curve",
-      "subject_code": "DS202",
-      "module_id": "DS202-M3",
-      "aliases": [
-        "true positive rate",
-        "AUC"
-      ],
-      "prerequisites": 2,
-      "leads_to": 0,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.0,
-      "community_id": 21,
-      "community_label": "Model Evaluation"
-    },
-    {
-      "id": "rational-agent",
-      "name": "Rational Agent",
-      "subject_code": "AI201",
-      "module_id": "AI201-M1",
-      "aliases": [
-        "agent",
-        "intelligent agent"
-      ],
-      "prerequisites": 0,
-      "leads_to": 2,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.0,
-      "community_id": 1,
-      "community_label": "Artificial Intelligence \u2014 core"
-    },
-    {
-      "id": "regularisation",
-      "name": "Regularisation",
-      "subject_code": "DS202",
-      "module_id": "DS202-M1",
-      "aliases": [
-        "L1",
-        "L2",
-        "ridge",
-        "lasso"
-      ],
-      "prerequisites": 1,
-      "leads_to": 0,
-      "degree_centrality": 0.00667,
-      "betweenness": 0.0,
-      "community_id": 3,
-      "community_label": "Across subjects: Machine Learning, AI Ethics and Governance"
-    },
-    {
-      "id": "relational-model",
-      "name": "Relational Model",
-      "subject_code": "CS201",
-      "module_id": "CS201-M2",
-      "aliases": [
-        "relations",
-        "tables"
-      ],
-      "prerequisites": 0,
-      "leads_to": 2,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.0,
-      "community_id": 7,
-      "community_label": "Across subjects: Big Data Analytics, Database Systems"
-    },
-    {
-      "id": "resolution",
-      "name": "Resolution",
-      "subject_code": "AI201",
-      "module_id": "AI201-M3",
-      "aliases": [],
-      "prerequisites": 2,
-      "leads_to": 0,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.0,
-      "community_id": 8,
-      "community_label": "Knowledge Representation"
-    },
-    {
-      "id": "risk-assessment",
-      "name": "Risk Assessment",
-      "subject_code": "DS402",
-      "module_id": "DS402-M3",
-      "aliases": [
-        "impact assessment"
-      ],
-      "prerequisites": 1,
-      "leads_to": 0,
-      "degree_centrality": 0.00667,
-      "betweenness": 0.0,
-      "community_id": 19,
-      "community_label": "Regulation and Accountability"
-    },
-    {
-      "id": "sequence-data",
-      "name": "Sequence Data",
-      "subject_code": "DS301",
-      "module_id": "DS301-M3",
-      "aliases": [
-        "time series",
-        "sequences"
-      ],
-      "prerequisites": 0,
-      "leads_to": 1,
-      "degree_centrality": 0.00667,
-      "betweenness": 0.0,
-      "community_id": 6,
-      "community_label": "Across subjects: Natural Language Processing, Deep Learning"
-    },
-    {
-      "id": "shuffle-sort",
-      "name": "Shuffle and Sort",
-      "subject_code": "DS401",
-      "module_id": "DS401-M2",
+      "id": "23ai3pciai-history-of-artificial-intelligence",
+      "name": "History of Artificial Intelligence",
+      "subject_code": "23AI3PCIAI",
+      "module_id": "23AI3PCIAI-M1",
       "aliases": [],
       "prerequisites": 1,
       "leads_to": 0,
-      "degree_centrality": 0.00667,
-      "betweenness": 0.0,
-      "community_id": 16,
-      "community_label": "MapReduce and Spark"
-    },
-    {
-      "id": "spark-dataframe",
-      "name": "Spark DataFrame",
-      "subject_code": "DS401",
-      "module_id": "DS401-M2",
-      "aliases": [
-        "dataframe"
-      ],
-      "prerequisites": 1,
-      "leads_to": 0,
-      "degree_centrality": 0.00667,
-      "betweenness": 0.0,
-      "community_id": 16,
-      "community_label": "MapReduce and Spark"
-    },
-    {
-      "id": "stack",
-      "name": "Stack",
-      "subject_code": "CS102",
-      "module_id": "CS102-M2",
-      "aliases": [
-        "LIFO"
-      ],
-      "prerequisites": 0,
-      "leads_to": 2,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.0,
-      "community_id": 12,
-      "community_label": "Stacks and Queues"
-    },
-    {
-      "id": "stack-application",
-      "name": "Stack Application",
-      "subject_code": "CS102",
-      "module_id": "CS102-M2",
-      "aliases": [
-        "expression evaluation"
-      ],
-      "prerequisites": 1,
-      "leads_to": 0,
-      "degree_centrality": 0.00667,
-      "betweenness": 0.0,
-      "community_id": 12,
-      "community_label": "Stacks and Queues"
-    },
-    {
-      "id": "stream-processing",
-      "name": "Stream Processing",
-      "subject_code": "DS401",
-      "module_id": "DS401-M3",
-      "aliases": [],
-      "prerequisites": 1,
-      "leads_to": 0,
-      "degree_centrality": 0.00667,
-      "betweenness": 0.0,
-      "community_id": 17,
-      "community_label": "Streaming Analytics"
-    },
-    {
-      "id": "streaming-data",
-      "name": "Streaming Data",
-      "subject_code": "DS401",
-      "module_id": "DS401-M3",
-      "aliases": [
-        "stream"
-      ],
-      "prerequisites": 0,
-      "leads_to": 2,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.0,
-      "community_id": 17,
-      "community_label": "Streaming Analytics"
-    },
-    {
-      "id": "string-function",
-      "name": "String Function",
-      "subject_code": "CS101",
-      "module_id": "CS101-M2",
-      "aliases": [
-        "strlen",
-        "strcpy"
-      ],
-      "prerequisites": 1,
-      "leads_to": 0,
-      "degree_centrality": 0.00667,
-      "betweenness": 0.0,
-      "community_id": 2,
-      "community_label": "Programming in C \u2014 core"
-    },
-    {
-      "id": "subquery",
-      "name": "Subquery",
-      "subject_code": "CS201",
-      "module_id": "CS201-M2",
-      "aliases": [
-        "nested query"
-      ],
-      "prerequisites": 1,
-      "leads_to": 0,
-      "degree_centrality": 0.00667,
-      "betweenness": 0.0,
-      "community_id": 7,
-      "community_label": "Across subjects: Big Data Analytics, Database Systems"
-    },
-    {
-      "id": "supervised-learning",
-      "name": "Supervised Learning",
-      "subject_code": "DS202",
-      "module_id": "DS202-M1",
-      "aliases": [],
-      "prerequisites": 0,
-      "leads_to": 4,
-      "degree_centrality": 0.02667,
-      "betweenness": 0.0,
-      "community_id": 3,
-      "community_label": "Across subjects: Machine Learning, AI Ethics and Governance"
-    },
-    {
-      "id": "task-environment",
-      "name": "Task Environment",
-      "subject_code": "AI201",
-      "module_id": "AI201-M1",
-      "aliases": [
-        "environment types"
-      ],
-      "prerequisites": 2,
-      "leads_to": 0,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.0,
-      "community_id": 1,
-      "community_label": "Artificial Intelligence \u2014 core"
-    },
-    {
-      "id": "taylor-series",
-      "name": "Taylor Series",
-      "subject_code": "MA101",
-      "module_id": "MA101-M1",
-      "aliases": [
-        "series expansion"
-      ],
-      "prerequisites": 1,
-      "leads_to": 0,
-      "degree_centrality": 0.00667,
+      "degree_centrality": 0.00649,
       "betweenness": 0.0,
       "community_id": 4,
-      "community_label": "Across subjects: Engineering Mathematics I, Deep Learning"
+      "community_label": "Introduction to Artificial Intelligence \u2014 core"
     },
     {
-      "id": "text-summarisation",
-      "name": "Text Summarisation",
-      "subject_code": "DS302",
-      "module_id": "DS302-M3",
-      "aliases": [
-        "summarization"
-      ],
+      "id": "23dc4pcdaa-horner-s-rule",
+      "name": "Horner\u2019s Rule",
+      "subject_code": "23DC4PCDAA",
+      "module_id": "23DC4PCDAA-M3",
+      "aliases": [],
       "prerequisites": 1,
       "leads_to": 0,
-      "degree_centrality": 0.00667,
+      "degree_centrality": 0.00649,
       "betweenness": 0.0,
-      "community_id": 5,
-      "community_label": "Natural Language Processing \u2014 core"
+      "community_id": 10,
+      "community_label": "Design and Analysis of Algorithms \u2014 core"
     },
     {
-      "id": "tokenization",
-      "name": "Tokenization",
-      "subject_code": "DS302",
-      "module_id": "DS302-M1",
-      "aliases": [
-        "tokens"
-      ],
-      "prerequisites": 0,
-      "leads_to": 2,
-      "degree_centrality": 0.01333,
-      "betweenness": 0.0,
-      "community_id": 5,
-      "community_label": "Natural Language Processing \u2014 core"
-    },
-    {
-      "id": "transfer-learning",
-      "name": "Transfer Learning",
-      "subject_code": "DS301",
-      "module_id": "DS301-M2",
-      "aliases": [
-        "fine tuning"
-      ],
+      "id": "23ai3pciai-inference-using-full-joint-distributi",
+      "name": "Inference using Full Joint Distributions",
+      "subject_code": "23AI3PCIAI",
+      "module_id": "23AI3PCIAI-M5",
+      "aliases": [],
       "prerequisites": 1,
       "leads_to": 0,
-      "degree_centrality": 0.00667,
+      "degree_centrality": 0.00649,
       "betweenness": 0.0,
-      "community_id": 15,
-      "community_label": "Convolutional Networks"
+      "community_id": 4,
+      "community_label": "Introduction to Artificial Intelligence \u2014 core"
     },
     {
-      "id": "variable",
-      "name": "Variable",
-      "subject_code": "CS101",
-      "module_id": "CS101-M1",
+      "id": "23dc3escoa-instruction-execution",
+      "name": "Instruction Execution",
+      "subject_code": "23DC3ESCOA",
+      "module_id": "23DC3ESCOA-M5",
       "aliases": [],
-      "prerequisites": 0,
-      "leads_to": 1,
-      "degree_centrality": 0.00667,
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
       "betweenness": 0.0,
-      "community_id": 11,
-      "community_label": "Basics and Control Flow"
+      "community_id": 1,
+      "community_label": "Computer Organization and Architecture \u2014 core"
     },
     {
-      "id": "vector-space",
-      "name": "Vector Space",
-      "subject_code": "MA101",
-      "module_id": "MA101-M2",
+      "id": "23dc3pcdsc-introduction-to-data-structure",
+      "name": "Introduction To Data Structure",
+      "subject_code": "23DC3PCDSC",
+      "module_id": "23DC3PCDSC-M1",
       "aliases": [],
       "prerequisites": 0,
-      "leads_to": 1,
-      "degree_centrality": 0.00667,
+      "leads_to": 3,
+      "degree_centrality": 0.01948,
+      "betweenness": 0.0,
+      "community_id": 2,
+      "community_label": "Data Structures \u2014 core"
+    },
+    {
+      "id": "23ai3pciai-introduction-to-ai",
+      "name": "Introduction to AI",
+      "subject_code": "23AI3PCIAI",
+      "module_id": "23AI3PCIAI-M1",
+      "aliases": [],
+      "prerequisites": 0,
+      "leads_to": 3,
+      "degree_centrality": 0.01948,
+      "betweenness": 0.0,
+      "community_id": 4,
+      "community_label": "Introduction to Artificial Intelligence \u2014 core"
+    },
+    {
+      "id": "23dc4pcdaa-introduction-to-algorithm",
+      "name": "Introduction to Algorithm",
+      "subject_code": "23DC4PCDAA",
+      "module_id": "23DC4PCDAA-M1",
+      "aliases": [],
+      "prerequisites": 0,
+      "leads_to": 3,
+      "degree_centrality": 0.01948,
+      "betweenness": 0.0,
+      "community_id": 10,
+      "community_label": "Design and Analysis of Algorithms \u2014 core"
+    },
+    {
+      "id": "23ds3pcfds-introduction-to-data-science",
+      "name": "Introduction to Data Science",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M1",
+      "aliases": [],
+      "prerequisites": 0,
+      "leads_to": 3,
+      "degree_centrality": 0.01948,
+      "betweenness": 0.0,
+      "community_id": 5,
+      "community_label": "Foundations of Data Science \u2014 core"
+    },
+    {
+      "id": "23dc3pcdbm-introduction-to-database-systems",
+      "name": "Introduction to Database Systems",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M1",
+      "aliases": [],
+      "prerequisites": 0,
+      "leads_to": 3,
+      "degree_centrality": 0.01948,
+      "betweenness": 0.0,
+      "community_id": 3,
+      "community_label": "Database Management Systems \u2014 core"
+    },
+    {
+      "id": "23dc4estoc-introduction-to-finite-automata",
+      "name": "Introduction to Finite Automata",
+      "subject_code": "23DC4ESTOC",
+      "module_id": "23DC4ESTOC-M1",
+      "aliases": [],
+      "prerequisites": 0,
+      "leads_to": 3,
+      "degree_centrality": 0.01948,
+      "betweenness": 0.0,
+      "community_id": 6,
+      "community_label": "Theory of Computation \u2014 core"
+    },
+    {
+      "id": "23dc4pcops-introduction-to-operating-systems",
+      "name": "Introduction to Operating Systems",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M1",
+      "aliases": [],
+      "prerequisites": 0,
+      "leads_to": 3,
+      "degree_centrality": 0.01948,
+      "betweenness": 0.0,
+      "community_id": 7,
+      "community_label": "Operating Systems \u2014 core"
+    },
+    {
+      "id": "23dc3pcdbm-introduction-to-transaction-processin",
+      "name": "Introduction to Transaction Processing",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M4",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 3,
+      "community_label": "Database Management Systems \u2014 core"
+    },
+    {
+      "id": "23dc4pcdaa-knapsack-problem",
+      "name": "Knapsack Problem",
+      "subject_code": "23DC4PCDAA",
+      "module_id": "23DC4PCDAA-M2",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 10,
+      "community_label": "Design and Analysis of Algorithms \u2014 core"
+    },
+    {
+      "id": "23ds4pcmlg-linear-svm",
+      "name": "Linear SVM",
+      "subject_code": "23DS4PCMLG",
+      "module_id": "23DS4PCMLG-M2",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
       "betweenness": 0.0,
       "community_id": 9,
-      "community_label": "Linear Algebra"
+      "community_label": "Machine Learning \u2014 core"
     },
     {
-      "id": "windowing",
-      "name": "Windowing",
-      "subject_code": "DS401",
-      "module_id": "DS401-M3",
-      "aliases": [
-        "tumbling window",
-        "sliding window"
-      ],
+      "id": "23ds4pccon-link-layer-addressing",
+      "name": "Link Layer Addressing",
+      "subject_code": "23DS4PCCON",
+      "module_id": "23DS4PCCON-M2",
+      "aliases": [],
       "prerequisites": 1,
       "leads_to": 0,
-      "degree_centrality": 0.00667,
+      "degree_centrality": 0.00649,
       "betweenness": 0.0,
-      "community_id": 17,
-      "community_label": "Streaming Analytics"
+      "community_id": 8,
+      "community_label": "Computer Networks \u2014 core"
+    },
+    {
+      "id": "23ds4pcmlg-machine-learning-landscape",
+      "name": "Machine Learning Landscape",
+      "subject_code": "23DS4PCMLG",
+      "module_id": "23DS4PCMLG-M1",
+      "aliases": [],
+      "prerequisites": 0,
+      "leads_to": 3,
+      "degree_centrality": 0.01948,
+      "betweenness": 0.0,
+      "community_id": 9,
+      "community_label": "Machine Learning \u2014 core"
+    },
+    {
+      "id": "23ds4pcmlg-maximum-likelihood",
+      "name": "Maximum Likelihood",
+      "subject_code": "23DS4PCMLG",
+      "module_id": "23DS4PCMLG-M3",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 9,
+      "community_label": "Machine Learning \u2014 core"
+    },
+    {
+      "id": "23dc3escoa-multiplication-of-unsigned-numbers",
+      "name": "Multiplication of Unsigned Numbers",
+      "subject_code": "23DC3ESCOA",
+      "module_id": "23DC3ESCOA-M4",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 1,
+      "community_label": "Computer Organization and Architecture \u2014 core"
+    },
+    {
+      "id": "23ds4pccon-network-layer-services",
+      "name": "Network Layer Services",
+      "subject_code": "23DS4PCCON",
+      "module_id": "23DS4PCCON-M3",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 8,
+      "community_label": "Computer Networks \u2014 core"
+    },
+    {
+      "id": "23ds4pccon-network-models",
+      "name": "Network Models",
+      "subject_code": "23DS4PCCON",
+      "module_id": "23DS4PCCON-M1",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 8,
+      "community_label": "Computer Networks \u2014 core"
+    },
+    {
+      "id": "23ds4pccon-network-types",
+      "name": "Network Types",
+      "subject_code": "23DS4PCCON",
+      "module_id": "23DS4PCCON-M1",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 8,
+      "community_label": "Computer Networks \u2014 core"
+    },
+    {
+      "id": "22cs3aefwd-node-js",
+      "name": "Node JS",
+      "subject_code": "22CS3AEFWD",
+      "module_id": "22CS3AEFWD-M1",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 11,
+      "community_label": "Course content"
+    },
+    {
+      "id": "23ds4pcmlg-non-linear-svm",
+      "name": "Non Linear SVM",
+      "subject_code": "23DS4PCMLG",
+      "module_id": "23DS4PCMLG-M2",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 9,
+      "community_label": "Machine Learning \u2014 core"
+    },
+    {
+      "id": "23dc3escoa-number-representation-and-arithmetic-",
+      "name": "Number Representation and Arithmetic Operations",
+      "subject_code": "23DC3ESCOA",
+      "module_id": "23DC3ESCOA-M1",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 1,
+      "community_label": "Computer Organization and Architecture \u2014 core"
+    },
+    {
+      "id": "23ds3pcfds-obtaining-data",
+      "name": "Obtaining data",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M2",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 5,
+      "community_label": "Foundations of Data Science \u2014 core"
+    },
+    {
+      "id": "23dc4pcops-operating-system-operations",
+      "name": "Operating System operations",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M1",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 7,
+      "community_label": "Operating Systems \u2014 core"
+    },
+    {
+      "id": "23dc4pcops-operations-on-processes",
+      "name": "Operations on Processes",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M2",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 7,
+      "community_label": "Operating Systems \u2014 core"
+    },
+    {
+      "id": "23dc3pcdbm-overview-of-physical-storage-media",
+      "name": "Overview of Physical Storage Media",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M5",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 3,
+      "community_label": "Database Management Systems \u2014 core"
+    },
+    {
+      "id": "23ds4pccon-packet-switching",
+      "name": "Packet Switching",
+      "subject_code": "23DS4PCCON",
+      "module_id": "23DS4PCCON-M3",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 8,
+      "community_label": "Computer Networks \u2014 core"
+    },
+    {
+      "id": "23dc4estoc-parse-trees",
+      "name": "Parse trees",
+      "subject_code": "23DC4ESTOC",
+      "module_id": "23DC4ESTOC-M3",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 6,
+      "community_label": "Theory of Computation \u2014 core"
+    },
+    {
+      "id": "23dc4estoc-problems-that-computers-cannot-solve",
+      "name": "Problems That Computers Cannot Solve",
+      "subject_code": "23DC4ESTOC",
+      "module_id": "23DC4ESTOC-M5",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 6,
+      "community_label": "Theory of Computation \u2014 core"
+    },
+    {
+      "id": "23dc4pcops-process-scheduling",
+      "name": "Process Scheduling",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M2",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 7,
+      "community_label": "Operating Systems \u2014 core"
+    },
+    {
+      "id": "23ai3pciai-propositional-logic",
+      "name": "Propositional logic",
+      "subject_code": "23AI3PCIAI",
+      "module_id": "23AI3PCIAI-M4",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 4,
+      "community_label": "Introduction to Artificial Intelligence \u2014 core"
+    },
+    {
+      "id": "23dc4estoc-regular-expressions",
+      "name": "Regular Expressions",
+      "subject_code": "23DC4ESTOC",
+      "module_id": "23DC4ESTOC-M2",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 6,
+      "community_label": "Theory of Computation \u2014 core"
+    },
+    {
+      "id": "23dc3pcdbm-select-and-project",
+      "name": "SELECT and PROJECT",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M3",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 3,
+      "community_label": "Database Management Systems \u2014 core"
+    },
+    {
+      "id": "23ds3pcfds-sampling-data",
+      "name": "Sampling Data",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M2",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 5,
+      "community_label": "Foundations of Data Science \u2014 core"
+    },
+    {
+      "id": "23dc4pcops-scheduling-algorithms",
+      "name": "Scheduling algorithms",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M3",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 7,
+      "community_label": "Operating Systems \u2014 core"
+    },
+    {
+      "id": "23dc4pcops-scheduling-criteria",
+      "name": "Scheduling criteria",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M3",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 7,
+      "community_label": "Operating Systems \u2014 core"
+    },
+    {
+      "id": "23ds4aedvz-seaborn-etc",
+      "name": "Seaborn etc",
+      "subject_code": "23DS4AEDVZ",
+      "module_id": "23DS4AEDVZ-M1",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 12,
+      "community_label": "About the course"
+    },
+    {
+      "id": "23ds4pcmlg-selecting-clustering",
+      "name": "Selecting Clustering",
+      "subject_code": "23DS4PCMLG",
+      "module_id": "23DS4PCMLG-M5",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 9,
+      "community_label": "Machine Learning \u2014 core"
+    },
+    {
+      "id": "23dc3escoa-semiconductor-ram-memories",
+      "name": "Semiconductor RAM Memories",
+      "subject_code": "23DC3ESCOA",
+      "module_id": "23DC3ESCOA-M3",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 1,
+      "community_label": "Computer Organization and Architecture \u2014 core"
+    },
+    {
+      "id": "23dc3pcdsc-singly-linked-list-implementation",
+      "name": "Singly linked list implementation",
+      "subject_code": "23DC3PCDSC",
+      "module_id": "23DC3PCDSC-M2",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 2,
+      "community_label": "Data Structures \u2014 core"
+    },
+    {
+      "id": "23dc3escoa-some-fundamental-concepts",
+      "name": "Some Fundamental Concepts",
+      "subject_code": "23DC3ESCOA",
+      "module_id": "23DC3ESCOA-M5",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 1,
+      "community_label": "Computer Organization and Architecture \u2014 core"
+    },
+    {
+      "id": "23dc3pcdsc-splay-trees",
+      "name": "Splay trees",
+      "subject_code": "23DC3PCDSC",
+      "module_id": "23DC3PCDSC-M5",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 2,
+      "community_label": "Data Structures \u2014 core"
+    },
+    {
+      "id": "23ds4pccon-standard-client-server-protocols",
+      "name": "Standard Client Server Protocols",
+      "subject_code": "23DS4PCCON",
+      "module_id": "23DS4PCCON-M5",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 8,
+      "community_label": "Computer Networks \u2014 core"
+    },
+    {
+      "id": "23dc3pcdbm-storage-interfaces",
+      "name": "Storage Interfaces",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M5",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 3,
+      "community_label": "Database Management Systems \u2014 core"
+    },
+    {
+      "id": "23dc4pcops-structure-of-page-table",
+      "name": "Structure of page table",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M4",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 7,
+      "community_label": "Operating Systems \u2014 core"
+    },
+    {
+      "id": "23dc4pcdaa-subset-sum-problem",
+      "name": "Subset-Sum Problem",
+      "subject_code": "23DC4PCDAA",
+      "module_id": "23DC4PCDAA-M5",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 10,
+      "community_label": "Design and Analysis of Algorithms \u2014 core"
+    },
+    {
+      "id": "23ds3pcfds-text-mining",
+      "name": "Text Mining",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M5",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 5,
+      "community_label": "Foundations of Data Science \u2014 core"
+    },
+    {
+      "id": "23dc4pcdaa-the-knapsack-problem",
+      "name": "The Knapsack Problem",
+      "subject_code": "23DC4PCDAA",
+      "module_id": "23DC4PCDAA-M4",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 10,
+      "community_label": "Design and Analysis of Algorithms \u2014 core"
+    },
+    {
+      "id": "23dc4estoc-the-languages-of-a-pda",
+      "name": "The Languages of a PDA",
+      "subject_code": "23DC4ESTOC",
+      "module_id": "23DC4ESTOC-M4",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 6,
+      "community_label": "Theory of Computation \u2014 core"
+    },
+    {
+      "id": "23dc4estoc-the-turing-machine",
+      "name": "The Turing Machine",
+      "subject_code": "23DC4ESTOC",
+      "module_id": "23DC4ESTOC-M5",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 6,
+      "community_label": "Theory of Computation \u2014 core"
+    },
+    {
+      "id": "23ai3pciai-the-wumpus-world",
+      "name": "The Wumpus world",
+      "subject_code": "23AI3PCIAI",
+      "module_id": "23AI3PCIAI-M4",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 4,
+      "community_label": "Introduction to Artificial Intelligence \u2014 core"
+    },
+    {
+      "id": "23ds3pcfds-the-data-science-venn-diagram",
+      "name": "The data science Venn diagram",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M1",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 5,
+      "community_label": "Foundations of Data Science \u2014 core"
+    },
+    {
+      "id": "23dc3pcdbm-transaction-and-system-concepts",
+      "name": "Transaction and System Concepts",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M4",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 3,
+      "community_label": "Database Management Systems \u2014 core"
+    },
+    {
+      "id": "23ds4pccon-transport-layer-protocols",
+      "name": "Transport Layer Protocols",
+      "subject_code": "23DS4PCCON",
+      "module_id": "23DS4PCCON-M4",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 8,
+      "community_label": "Computer Networks \u2014 core"
+    },
+    {
+      "id": "23ds4pcmlg-types-of-machine-learning",
+      "name": "Types of Machine Learning",
+      "subject_code": "23DS4PCMLG",
+      "module_id": "23DS4PCMLG-M1",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 9,
+      "community_label": "Machine Learning \u2014 core"
+    },
+    {
+      "id": "23ds3pcfds-types-of-correlation",
+      "name": "Types of correlation",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M3",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 5,
+      "community_label": "Foundations of Data Science \u2014 core"
+    },
+    {
+      "id": "23dc3pcdbm-unary-relational-operations",
+      "name": "Unary Relational Operations",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M3",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 3,
+      "community_label": "Database Management Systems \u2014 core"
+    },
+    {
+      "id": "22cs3aefwd-under-this-project-work",
+      "name": "Under this project work",
+      "subject_code": "22CS3AEFWD",
+      "module_id": "22CS3AEFWD-M1",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 11,
+      "community_label": "Course content"
+    },
+    {
+      "id": "23ds4pccon-user-datagram-protocol",
+      "name": "User Datagram Protocol",
+      "subject_code": "23DS4PCCON",
+      "module_id": "23DS4PCCON-M4",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 8,
+      "community_label": "Computer Networks \u2014 core"
+    },
+    {
+      "id": "23ds4pcmlg-voting-classifiers",
+      "name": "Voting Classifiers",
+      "subject_code": "23DS4PCMLG",
+      "module_id": "23DS4PCMLG-M4",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 9,
+      "community_label": "Machine Learning \u2014 core"
+    },
+    {
+      "id": "23dc4pcops-what-operating-systems-do",
+      "name": "What operating systems do",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M1",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 7,
+      "community_label": "Operating Systems \u2014 core"
+    },
+    {
+      "id": "23dc3pcdbm-a-sample-database-application",
+      "name": "a sample Database Application",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M2",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 3,
+      "community_label": "Database Management Systems \u2014 core"
+    },
+    {
+      "id": "23dc3pcdsc-allocating-a-block-of-memory",
+      "name": "allocating a block of memory",
+      "subject_code": "23DC3PCDSC",
+      "module_id": "23DC3PCDSC-M1",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 2,
+      "community_label": "Data Structures \u2014 core"
+    },
+    {
+      "id": "23dc3pcdsc-and-function-call-tracing",
+      "name": "and function call tracing",
+      "subject_code": "23DC3PCDSC",
+      "module_id": "23DC3PCDSC-M3",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 2,
+      "community_label": "Data Structures \u2014 core"
+    },
+    {
+      "id": "23dc3pcdsc-circularly-linked-lists-insertion",
+      "name": "circularly linked lists- insertion",
+      "subject_code": "23DC3PCDSC",
+      "module_id": "23DC3PCDSC-M2",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 2,
+      "community_label": "Data Structures \u2014 core"
+    },
+    {
+      "id": "23ds3pcfds-correlation-coefficient",
+      "name": "correlation coefficient",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M3",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 5,
+      "community_label": "Foundations of Data Science \u2014 core"
+    },
+    {
+      "id": "23dc3pcdsc-postfix-expression-evaluation",
+      "name": "postfix expression evaluation",
+      "subject_code": "23DC3PCDSC",
+      "module_id": "23DC3PCDSC-M3",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 2,
+      "community_label": "Data Structures \u2014 core"
+    },
+    {
+      "id": "23dc3pcdsc-properties-of-trees",
+      "name": "properties of trees",
+      "subject_code": "23DC3PCDSC",
+      "module_id": "23DC3PCDSC-M4",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 2,
+      "community_label": "Data Structures \u2014 core"
+    },
+    {
+      "id": "23ds3pcfds-single-and-multiple-data-imputation",
+      "name": "single and multiple data imputation",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M4",
+      "aliases": [],
+      "prerequisites": 1,
+      "leads_to": 0,
+      "degree_centrality": 0.00649,
+      "betweenness": 0.0,
+      "community_id": 5,
+      "community_label": "Foundations of Data Science \u2014 core"
     }
   ],
   "edges": [
     {
-      "source": "rational-agent",
-      "target": "task-environment",
-      "relation": "related-to",
-      "weight": 2.0,
-      "note": "both introduced together when defining an agent"
-    },
-    {
-      "source": "rational-agent",
-      "target": "state-space-search",
-      "relation": "prerequisite",
-      "weight": 1.0,
-      "note": "an agent formulates its problem as a search"
-    },
-    {
-      "source": "peas",
-      "target": "task-environment",
+      "source": "23dc3escoa-functional-units",
+      "target": "23dc3escoa-basic-operational-concepts",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "PEAS is how a task environment is described"
+      "note": "taught together in 23DC3ESCOA-M1"
     },
     {
-      "source": "state-space-search",
-      "target": "breadth-first-search",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "BFS is a strategy over the state space"
-    },
-    {
-      "source": "state-space-search",
-      "target": "depth-first-search",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "DFS is a strategy over the state space"
-    },
-    {
-      "source": "breadth-first-search",
-      "target": "depth-first-search",
-      "relation": "related-to",
-      "weight": 2.0,
-      "note": "the two uninformed strategies are compared"
-    },
-    {
-      "source": "breadth-first-search",
-      "target": "a-star-search",
+      "source": "23dc3escoa-functional-units",
+      "target": "23dc3escoa-number-representation-and-arithmetic-",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "uninformed search comes before informed search"
+      "note": "taught together in 23DC3ESCOA-M1"
     },
     {
-      "source": "heuristic-function",
-      "target": "a-star-search",
+      "source": "23dc3escoa-functional-units",
+      "target": "23dc3escoa-introduction-to-assembly-language-con",
       "relation": "prerequisite",
       "weight": 3.0,
-      "note": "A star is defined in terms of h(n)"
+      "note": "unit order in 23DC3ESCOA"
     },
     {
-      "source": "heuristic-function",
-      "target": "admissibility",
-      "relation": "prerequisite",
-      "weight": 2.0,
-      "note": "admissibility is a property of a heuristic"
-    },
-    {
-      "source": "admissibility",
-      "target": "optimality",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "an admissible heuristic is what makes A star optimal"
-    },
-    {
-      "source": "a-star-search",
-      "target": "optimality",
-      "relation": "related-to",
-      "weight": 2.0,
-      "note": "optimality is discussed as a property of A star"
-    },
-    {
-      "source": "propositional-logic",
-      "target": "first-order-logic",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "FOL extends propositional logic"
-    },
-    {
-      "source": "propositional-logic",
-      "target": "horn-clause",
+      "source": "23dc3escoa-introduction-to-assembly-language-con",
+      "target": "23dc3escoa-additional-instructions",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "horn clauses are a restricted propositional form"
+      "note": "taught together in 23DC3ESCOA-M2"
     },
     {
-      "source": "first-order-logic",
-      "target": "resolution",
+      "source": "23dc3escoa-introduction-to-assembly-language-con",
+      "target": "23dc3escoa-basic-input-output",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "resolution works on first order clauses"
+      "note": "taught together in 23DC3ESCOA-M2"
     },
     {
-      "source": "horn-clause",
-      "target": "forward-chaining",
+      "source": "23dc3escoa-introduction-to-assembly-language-con",
+      "target": "23dc3escoa-memory-system",
       "relation": "prerequisite",
       "weight": 3.0,
-      "note": "forward chaining runs over horn clauses"
+      "note": "unit order in 23DC3ESCOA"
     },
     {
-      "source": "inference",
-      "target": "forward-chaining",
-      "relation": "prerequisite",
-      "weight": 2.0,
-      "note": "chaining is one inference procedure"
-    },
-    {
-      "source": "inference",
-      "target": "backward-chaining",
+      "source": "23dc3escoa-memory-system",
+      "target": "23dc3escoa-basic-concepts",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "chaining is one inference procedure"
+      "note": "taught together in 23DC3ESCOA-M3"
     },
     {
-      "source": "inference",
-      "target": "resolution",
+      "source": "23dc3escoa-memory-system",
+      "target": "23dc3escoa-semiconductor-ram-memories",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "resolution is an inference procedure"
+      "note": "taught together in 23DC3ESCOA-M3"
     },
     {
-      "source": "forward-chaining",
-      "target": "backward-chaining",
-      "relation": "related-to",
-      "weight": 3.0,
-      "note": "the two directions are taught as a pair"
-    },
-    {
-      "source": "supervised-learning",
-      "target": "linear-regression",
+      "source": "23dc3escoa-memory-system",
+      "target": "23dc3escoa-design-of-fast-adders",
       "relation": "prerequisite",
       "weight": 3.0,
-      "note": "regression is the first supervised method taught"
+      "note": "unit order in 23DC3ESCOA"
     },
     {
-      "source": "supervised-learning",
-      "target": "overfitting",
-      "relation": "related-to",
-      "weight": 2.0,
-      "note": "overfitting is introduced with supervised models"
-    },
-    {
-      "source": "supervised-learning",
-      "target": "train-test-split",
+      "source": "23dc3escoa-design-of-fast-adders",
+      "target": "23dc3escoa-multiplication-of-unsigned-numbers",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "held out data assumes a supervised setting"
+      "note": "taught together in 23DC3ESCOA-M4"
     },
     {
-      "source": "supervised-learning",
-      "target": "perceptron",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "a neural network is a supervised model"
-    },
-    {
-      "source": "linear-regression",
-      "target": "principal-component-analysis",
-      "relation": "related-to",
-      "weight": 1.0,
-      "note": "both are linear methods taught in different modules"
-    },
-    {
-      "source": "overfitting",
-      "target": "regularisation",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "regularisation is the answer to overfitting"
-    },
-    {
-      "source": "overfitting",
-      "target": "bias-variance",
+      "source": "23dc3escoa-design-of-fast-adders",
+      "target": "23dc3escoa-bit-pair-recoding-of-multipliers",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "the tradeoff explains why overfitting happens"
+      "note": "taught together in 23DC3ESCOA-M4"
     },
     {
-      "source": "overfitting",
-      "target": "training-data-bias",
-      "relation": "related-to",
-      "weight": 1.0,
-      "note": "both are faults that come from the data"
+      "source": "23dc3escoa-design-of-fast-adders",
+      "target": "23dc3escoa-basic-processing-unit",
+      "relation": "prerequisite",
+      "weight": 3.0,
+      "note": "unit order in 23DC3ESCOA"
     },
     {
-      "source": "clustering",
-      "target": "centroid",
+      "source": "23dc3escoa-basic-processing-unit",
+      "target": "23dc3escoa-some-fundamental-concepts",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "a cluster is summarised by its centroid"
+      "note": "taught together in 23DC3ESCOA-M5"
     },
     {
-      "source": "clustering",
-      "target": "k-means",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "k means is the first clustering algorithm"
-    },
-    {
-      "source": "centroid",
-      "target": "k-means",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "k means moves centroids until they settle"
-    },
-    {
-      "source": "train-test-split",
-      "target": "cross-validation",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "cross validation generalises a single split"
-    },
-    {
-      "source": "train-test-split",
-      "target": "fairness-metric",
-      "relation": "related-to",
-      "weight": 1.0,
-      "note": "both are measured on held out data"
-    },
-    {
-      "source": "cross-validation",
-      "target": "bias-variance",
-      "relation": "related-to",
-      "weight": 2.0,
-      "note": "both are about generalisation"
-    },
-    {
-      "source": "confusion-matrix",
-      "target": "precision-recall",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "precision and recall are read off the matrix"
-    },
-    {
-      "source": "confusion-matrix",
-      "target": "roc-curve",
+      "source": "23dc3escoa-basic-processing-unit",
+      "target": "23dc3escoa-instruction-execution",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "the ROC curve is built from matrix rates"
+      "note": "taught together in 23DC3ESCOA-M5"
     },
     {
-      "source": "precision-recall",
-      "target": "roc-curve",
-      "relation": "related-to",
-      "weight": 2.0,
-      "note": "both summarise classifier behaviour"
-    },
-    {
-      "source": "limit",
-      "target": "derivative",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "a derivative is defined as a limit"
-    },
-    {
-      "source": "derivative",
-      "target": "chain-rule",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "the chain rule is a rule for derivatives"
-    },
-    {
-      "source": "derivative",
-      "target": "definite-integral",
+      "source": "23dc3pcdsc-introduction-to-data-structure",
+      "target": "23dc3pcdsc-data-management-concepts",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "integration is introduced as the inverse of differentiation"
+      "note": "taught together in 23DC3PCDSC-M1"
     },
     {
-      "source": "derivative",
-      "target": "taylor-series",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "the series is built from repeated derivatives"
-    },
-    {
-      "source": "derivative",
-      "target": "backpropagation",
+      "source": "23dc3pcdsc-introduction-to-data-structure",
+      "target": "23dc3pcdsc-allocating-a-block-of-memory",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "backpropagation is the chain rule applied to a network"
+      "note": "taught together in 23DC3PCDSC-M1"
     },
     {
-      "source": "vector-space",
-      "target": "matrix-operations",
+      "source": "23dc3pcdsc-introduction-to-data-structure",
+      "target": "23dc3pcdsc-linear-list",
       "relation": "prerequisite",
       "weight": 3.0,
-      "note": "matrices act on vectors"
+      "note": "unit order in 23DC3PCDSC"
     },
     {
-      "source": "matrix-operations",
-      "target": "determinant",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "the determinant is computed from the matrix"
-    },
-    {
-      "source": "determinant",
-      "target": "matrix-inverse",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "a matrix is invertible when its determinant is non zero"
-    },
-    {
-      "source": "determinant",
-      "target": "eigenvalue",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "eigenvalues come from the characteristic determinant"
-    },
-    {
-      "source": "eigenvalue",
-      "target": "principal-component-analysis",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "PCA is an eigenvalue problem"
-    },
-    {
-      "source": "differential-equation",
-      "target": "separable-equation",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "the simplest solvable form"
-    },
-    {
-      "source": "separable-equation",
-      "target": "linear-first-order",
+      "source": "23dc3pcdsc-linear-list",
+      "target": "23dc3pcdsc-singly-linked-list-implementation",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "the next family of first order equations"
+      "note": "taught together in 23DC3PCDSC-M2"
     },
     {
-      "source": "linear-first-order",
-      "target": "second-order-linear",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "second order builds on first order methods"
-    },
-    {
-      "source": "second-order-linear",
-      "target": "laplace-transform",
+      "source": "23dc3pcdsc-linear-list",
+      "target": "23dc3pcdsc-circularly-linked-lists-insertion",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "transforms give another route to the same solutions"
+      "note": "taught together in 23DC3PCDSC-M2"
     },
     {
-      "source": "variable",
-      "target": "data-type",
+      "source": "23dc3pcdsc-linear-list",
+      "target": "23dc3pcdsc-array-representations-of-stacks",
       "relation": "prerequisite",
       "weight": 3.0,
-      "note": "every variable has a type"
+      "note": "unit order in 23DC3PCDSC"
     },
     {
-      "source": "data-type",
-      "target": "operator",
+      "source": "23dc3pcdsc-array-representations-of-stacks",
+      "target": "23dc3pcdsc-postfix-expression-evaluation",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "operators act on typed values"
+      "note": "taught together in 23DC3PCDSC-M3"
     },
     {
-      "source": "operator",
-      "target": "conditional-statement",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "conditions are built from comparison operators"
-    },
-    {
-      "source": "conditional-statement",
-      "target": "loop",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "a loop repeats while a condition holds"
-    },
-    {
-      "source": "array",
-      "target": "array-indexing",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "elements are reached by index"
-    },
-    {
-      "source": "array",
-      "target": "c-string",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "a string is an array of characters"
-    },
-    {
-      "source": "array",
-      "target": "static-array",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "the C array is the structure studied here"
-    },
-    {
-      "source": "array-indexing",
-      "target": "multidimensional-array",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "two indices instead of one"
-    },
-    {
-      "source": "c-string",
-      "target": "string-function",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "the library functions operate on char arrays"
-    },
-    {
-      "source": "pointer",
-      "target": "pointer-arithmetic",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "arithmetic is defined on addresses"
-    },
-    {
-      "source": "pointer",
-      "target": "dynamic-memory",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "allocated memory is reached through a pointer"
-    },
-    {
-      "source": "pointer",
-      "target": "function-pointer",
+      "source": "23dc3pcdsc-array-representations-of-stacks",
+      "target": "23dc3pcdsc-and-function-call-tracing",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "a function also has an address"
+      "note": "taught together in 23DC3PCDSC-M3"
     },
     {
-      "source": "pointer",
-      "target": "singly-linked-list",
+      "source": "23dc3pcdsc-array-representations-of-stacks",
+      "target": "23dc3pcdsc-tree-representation",
       "relation": "prerequisite",
       "weight": 3.0,
-      "note": "nodes are joined by pointers"
+      "note": "unit order in 23DC3PCDSC"
     },
     {
-      "source": "pointer-arithmetic",
-      "target": "pointer-to-array",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "array access is pointer arithmetic"
-    },
-    {
-      "source": "abstract-data-type",
-      "target": "static-array",
+      "source": "23dc3pcdsc-tree-representation",
+      "target": "23dc3pcdsc-properties-of-trees",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "the array is the first concrete structure"
+      "note": "taught together in 23DC3PCDSC-M4"
     },
     {
-      "source": "static-array",
-      "target": "singly-linked-list",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "the list fixes the array's fixed size"
-    },
-    {
-      "source": "singly-linked-list",
-      "target": "doubly-linked-list",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "a second link per node"
-    },
-    {
-      "source": "singly-linked-list",
-      "target": "circular-linked-list",
+      "source": "23dc3pcdsc-tree-representation",
+      "target": "23dc3pcdsc-binary-tree",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "the tail links back to the head"
+      "note": "taught together in 23DC3PCDSC-M4"
     },
     {
-      "source": "stack",
-      "target": "stack-application",
+      "source": "23dc3pcdsc-tree-representation",
+      "target": "23dc3pcdsc-balanced-trees",
       "relation": "prerequisite",
       "weight": 3.0,
-      "note": "applications follow the operations"
+      "note": "unit order in 23DC3PCDSC"
     },
     {
-      "source": "stack",
-      "target": "queue",
+      "source": "23dc3pcdsc-balanced-trees",
+      "target": "23dc3pcdsc-avl-trees",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "the two orders are taught as a pair"
+      "note": "taught together in 23DC3PCDSC-M5"
     },
     {
-      "source": "queue",
-      "target": "circular-queue",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "the circular form reuses freed slots"
-    },
-    {
-      "source": "queue",
-      "target": "priority-queue",
+      "source": "23dc3pcdsc-balanced-trees",
+      "target": "23dc3pcdsc-splay-trees",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "ordering by priority instead of arrival"
+      "note": "taught together in 23DC3PCDSC-M5"
     },
     {
-      "source": "binary-tree",
-      "target": "tree-traversal",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "traversal is defined over the tree"
-    },
-    {
-      "source": "binary-tree",
-      "target": "binary-search-tree",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "the BST adds an ordering rule"
-    },
-    {
-      "source": "tree-traversal",
-      "target": "graph-traversal",
+      "source": "23dc3pcdbm-introduction-to-database-systems",
+      "target": "23dc3pcdbm-an-example",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "traversal generalises from trees to graphs"
+      "note": "taught together in 23DC3PCDBM-M1"
     },
     {
-      "source": "graph-representation",
-      "target": "graph-traversal",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "traversal walks the stored representation"
-    },
-    {
-      "source": "graph-traversal",
-      "target": "state-space-search",
+      "source": "23dc3pcdbm-introduction-to-database-systems",
+      "target": "23dc3pcdbm-characteristics-of-database-approach",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "search is traversal over a state graph"
+      "note": "taught together in 23DC3PCDBM-M1"
     },
     {
-      "source": "entity",
-      "target": "attribute",
+      "source": "23dc3pcdbm-introduction-to-database-systems",
+      "target": "23dc3pcdbm-entity-relation-model",
       "relation": "prerequisite",
       "weight": 3.0,
-      "note": "entities are described by attributes"
+      "note": "unit order in 23DC3PCDBM"
     },
     {
-      "source": "entity",
-      "target": "relationship",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "relationships join entities"
-    },
-    {
-      "source": "relationship",
-      "target": "cardinality",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "cardinality constrains a relationship"
-    },
-    {
-      "source": "cardinality",
-      "target": "er-diagram",
+      "source": "23dc3pcdbm-entity-relation-model",
+      "target": "23dc3pcdbm-a-sample-database-application",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "the diagram records entities relationships and cardinality"
+      "note": "taught together in 23DC3PCDBM-M2"
     },
     {
-      "source": "relational-model",
-      "target": "select-query",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "queries run over relations"
-    },
-    {
-      "source": "relational-model",
-      "target": "partitioning",
-      "relation": "related-to",
-      "weight": 1.0,
-      "note": "tables are partitioned across nodes"
-    },
-    {
-      "source": "select-query",
-      "target": "join",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "a join combines two selects"
-    },
-    {
-      "source": "select-query",
-      "target": "aggregate-function",
+      "source": "23dc3pcdbm-entity-relation-model",
+      "target": "23dc3pcdbm-entity-types",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "aggregates summarise selected rows"
+      "note": "taught together in 23DC3PCDBM-M2"
     },
     {
-      "source": "select-query",
-      "target": "subquery",
+      "source": "23dc3pcdbm-entity-relation-model",
+      "target": "23dc3pcdbm-relation-algebra",
+      "relation": "prerequisite",
+      "weight": 3.0,
+      "note": "unit order in 23DC3PCDBM"
+    },
+    {
+      "source": "23dc3pcdbm-relation-algebra",
+      "target": "23dc3pcdbm-unary-relational-operations",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "a query nested inside another"
+      "note": "taught together in 23DC3PCDBM-M3"
     },
     {
-      "source": "functional-dependency",
-      "target": "first-normal-form",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "normalisation is defined through dependencies"
-    },
-    {
-      "source": "first-normal-form",
-      "target": "second-normal-form",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "each form assumes the previous one"
-    },
-    {
-      "source": "second-normal-form",
-      "target": "third-normal-form",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "each form assumes the previous one"
-    },
-    {
-      "source": "third-normal-form",
-      "target": "boyce-codd-normal-form",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "BCNF is a stricter 3NF"
-    },
-    {
-      "source": "perceptron",
-      "target": "activation-function",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "the unit needs a non linearity"
-    },
-    {
-      "source": "activation-function",
-      "target": "feedforward-network",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "layers of activated units"
-    },
-    {
-      "source": "feedforward-network",
-      "target": "loss-function",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "the network's output is scored"
-    },
-    {
-      "source": "loss-function",
-      "target": "backpropagation",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "gradients of the loss train the weights"
-    },
-    {
-      "source": "backpropagation",
-      "target": "convolution",
-      "relation": "prerequisite",
-      "weight": 1.0,
-      "note": "convolutional layers are trained the same way"
-    },
-    {
-      "source": "convolution",
-      "target": "filter-kernel",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "the kernel is what convolves"
-    },
-    {
-      "source": "filter-kernel",
-      "target": "pooling",
+      "source": "23dc3pcdbm-relation-algebra",
+      "target": "23dc3pcdbm-select-and-project",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "pooling follows the convolution layer"
+      "note": "taught together in 23DC3PCDBM-M3"
     },
     {
-      "source": "pooling",
-      "target": "cnn-architecture",
+      "source": "23dc3pcdbm-relation-algebra",
+      "target": "23dc3pcdbm-transaction-processing-concepts",
       "relation": "prerequisite",
       "weight": 3.0,
-      "note": "the stack of layers forms the architecture"
+      "note": "unit order in 23DC3PCDBM"
     },
     {
-      "source": "cnn-architecture",
-      "target": "transfer-learning",
+      "source": "23dc3pcdbm-transaction-processing-concepts",
+      "target": "23dc3pcdbm-introduction-to-transaction-processin",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "a trained architecture is reused"
+      "note": "taught together in 23DC3PCDBM-M4"
     },
     {
-      "source": "sequence-data",
-      "target": "recurrent-network",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "recurrence handles ordered input"
-    },
-    {
-      "source": "recurrent-network",
-      "target": "lstm",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "LSTM fixes the vanishing gradient"
-    },
-    {
-      "source": "lstm",
-      "target": "attention-mechanism",
+      "source": "23dc3pcdbm-transaction-processing-concepts",
+      "target": "23dc3pcdbm-transaction-and-system-concepts",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "attention replaces carrying state along"
+      "note": "taught together in 23DC3PCDBM-M4"
     },
     {
-      "source": "attention-mechanism",
-      "target": "transformer",
+      "source": "23dc3pcdbm-transaction-processing-concepts",
+      "target": "23dc3pcdbm-storage-systems",
       "relation": "prerequisite",
       "weight": 3.0,
-      "note": "the transformer is built from attention"
+      "note": "unit order in 23DC3PCDBM"
     },
     {
-      "source": "transformer",
-      "target": "pretrained-language-model",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "modern language models are transformers"
-    },
-    {
-      "source": "tokenization",
-      "target": "stopword-removal",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "stopwords are removed from tokens"
-    },
-    {
-      "source": "tokenization",
-      "target": "bag-of-words",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "counts are taken over tokens"
-    },
-    {
-      "source": "stopword-removal",
-      "target": "stemming",
+      "source": "23dc3pcdbm-storage-systems",
+      "target": "23dc3pcdbm-overview-of-physical-storage-media",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "the remaining tokens are reduced"
+      "note": "taught together in 23DC3PCDBM-M5"
     },
     {
-      "source": "stemming",
-      "target": "lemmatization",
+      "source": "23dc3pcdbm-storage-systems",
+      "target": "23dc3pcdbm-storage-interfaces",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "lemmatisation is the dictionary aware version"
+      "note": "taught together in 23DC3PCDBM-M5"
     },
     {
-      "source": "bag-of-words",
-      "target": "text-classification",
+      "source": "23ai3pciai-introduction-to-ai",
+      "target": "23ai3pciai-foundations-of-artificial-intelligenc",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "the first classifiers run on bag of words"
+      "note": "taught together in 23AI3PCIAI-M1"
     },
     {
-      "source": "n-gram-model",
-      "target": "word-embedding",
+      "source": "23ai3pciai-introduction-to-ai",
+      "target": "23ai3pciai-history-of-artificial-intelligence",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "embeddings replace sparse counts"
+      "note": "taught together in 23AI3PCIAI-M1"
     },
     {
-      "source": "word-embedding",
-      "target": "word2vec",
+      "source": "23ai3pciai-introduction-to-ai",
+      "target": "23ai3pciai-heuristic-search-strategies",
       "relation": "prerequisite",
       "weight": 3.0,
-      "note": "word2vec is the first embedding method taught"
+      "note": "unit order in 23AI3PCIAI"
     },
     {
-      "source": "word2vec",
-      "target": "contextual-embedding",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "context dependent vectors follow static ones"
-    },
-    {
-      "source": "contextual-embedding",
-      "target": "pretrained-language-model",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "the model that produces the vectors"
-    },
-    {
-      "source": "text-classification",
-      "target": "named-entity-recognition",
+      "source": "23ai3pciai-heuristic-search-strategies",
+      "target": "23ai3pciai-best-first-search",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "tagging follows whole document labelling"
+      "note": "taught together in 23AI3PCIAI-M2"
     },
     {
-      "source": "named-entity-recognition",
-      "target": "machine-translation",
-      "relation": "prerequisite",
-      "weight": 1.0,
-      "note": "sequence to sequence tasks build on tagging"
-    },
-    {
-      "source": "machine-translation",
-      "target": "question-answering",
+      "source": "23ai3pciai-heuristic-search-strategies",
+      "target": "23ai3pciai-a-algorithm",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "both generate text conditioned on input"
+      "note": "taught together in 23AI3PCIAI-M2"
     },
     {
-      "source": "question-answering",
-      "target": "text-summarisation",
+      "source": "23ai3pciai-heuristic-search-strategies",
+      "target": "23ai3pciai-constraint-propagation",
+      "relation": "prerequisite",
+      "weight": 3.0,
+      "note": "unit order in 23AI3PCIAI"
+    },
+    {
+      "source": "23ai3pciai-constraint-propagation",
+      "target": "23ai3pciai-back-tracking-search-for-csps",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "both select and rewrite source content"
+      "note": "taught together in 23AI3PCIAI-M3"
     },
     {
-      "source": "distributed-file-system",
-      "target": "hdfs",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "HDFS is the worked example"
-    },
-    {
-      "source": "hdfs",
-      "target": "data-replication",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "blocks are replicated across nodes"
-    },
-    {
-      "source": "data-replication",
-      "target": "partitioning",
+      "source": "23ai3pciai-constraint-propagation",
+      "target": "23ai3pciai-alpha-beta-search",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "data is split as well as copied"
+      "note": "taught together in 23AI3PCIAI-M3"
     },
     {
-      "source": "partitioning",
-      "target": "cap-theorem",
+      "source": "23ai3pciai-constraint-propagation",
+      "target": "23ai3pciai-logical-agents-knowledge-based-agents",
+      "relation": "prerequisite",
+      "weight": 3.0,
+      "note": "unit order in 23AI3PCIAI"
+    },
+    {
+      "source": "23ai3pciai-logical-agents-knowledge-based-agents",
+      "target": "23ai3pciai-the-wumpus-world",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "the trade off the design faces"
+      "note": "taught together in 23AI3PCIAI-M4"
     },
     {
-      "source": "mapreduce",
-      "target": "mapper-reducer",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "the two halves of the model"
-    },
-    {
-      "source": "mapreduce",
-      "target": "spark-rdd",
+      "source": "23ai3pciai-logical-agents-knowledge-based-agents",
+      "target": "23ai3pciai-propositional-logic",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "Spark generalises the model"
+      "note": "taught together in 23AI3PCIAI-M4"
     },
     {
-      "source": "mapper-reducer",
-      "target": "shuffle-sort",
+      "source": "23ai3pciai-logical-agents-knowledge-based-agents",
+      "target": "23ai3pciai-basic-probability-notation",
       "relation": "prerequisite",
       "weight": 3.0,
-      "note": "the stage between map and reduce"
+      "note": "unit order in 23AI3PCIAI"
     },
     {
-      "source": "spark-rdd",
-      "target": "spark-dataframe",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "the typed API over RDDs"
-    },
-    {
-      "source": "streaming-data",
-      "target": "event-time",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "records carry the time they happened"
-    },
-    {
-      "source": "streaming-data",
-      "target": "message-queue",
+      "source": "23ai3pciai-basic-probability-notation",
+      "target": "23ai3pciai-inference-using-full-joint-distributi",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "the stream arrives through a broker"
+      "note": "taught together in 23AI3PCIAI-M5"
     },
     {
-      "source": "event-time",
-      "target": "windowing",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "windows are cut on event time"
-    },
-    {
-      "source": "message-queue",
-      "target": "stream-processing",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "the engine consumes from the queue"
-    },
-    {
-      "source": "algorithmic-bias",
-      "target": "training-data-bias",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "most bias enters through the data"
-    },
-    {
-      "source": "training-data-bias",
-      "target": "fairness-metric",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "metrics are needed to measure it"
-    },
-    {
-      "source": "fairness-metric",
-      "target": "disparate-impact",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "one such measure"
-    },
-    {
-      "source": "fairness-metric",
-      "target": "bias-mitigation",
+      "source": "23ai3pciai-basic-probability-notation",
+      "target": "23ai3pciai-baye-s-rule-and-its-use",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "you mitigate against a measure"
+      "note": "taught together in 23AI3PCIAI-M5"
     },
     {
-      "source": "personal-data",
-      "target": "consent",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "consent governs personal data"
-    },
-    {
-      "source": "personal-data",
-      "target": "anonymisation",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "anonymisation is applied to personal data"
-    },
-    {
-      "source": "consent",
-      "target": "data-minimisation",
+      "source": "23ds3pcfds-introduction-to-data-science",
+      "target": "23ds3pcfds-describing-data-science",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "collect only what consent covers"
+      "note": "taught together in 23DS3PCFDS-M1"
     },
     {
-      "source": "anonymisation",
-      "target": "differential-privacy",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "a formal guarantee where anonymisation is weak"
-    },
-    {
-      "source": "ai-regulation",
-      "target": "model-documentation",
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "regulation asks for documentation"
-    },
-    {
-      "source": "ai-regulation",
-      "target": "risk-assessment",
+      "source": "23ds3pcfds-introduction-to-data-science",
+      "target": "23ds3pcfds-the-data-science-venn-diagram",
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "risk tiers drive the obligations"
+      "note": "taught together in 23DS3PCFDS-M1"
     },
     {
-      "source": "model-documentation",
-      "target": "auditability",
+      "source": "23ds3pcfds-introduction-to-data-science",
+      "target": "23ds3pcfds-statistics-probability",
       "relation": "prerequisite",
       "weight": 3.0,
-      "note": "documentation is what makes an audit possible"
+      "note": "unit order in 23DS3PCFDS"
     },
     {
-      "source": "auditability",
-      "target": "accountability",
+      "source": "23ds3pcfds-statistics-probability",
+      "target": "23ds3pcfds-obtaining-data",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M2"
+    },
+    {
+      "source": "23ds3pcfds-statistics-probability",
+      "target": "23ds3pcfds-sampling-data",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M2"
+    },
+    {
+      "source": "23ds3pcfds-statistics-probability",
+      "target": "23ds3pcfds-correlation-analysis",
       "relation": "prerequisite",
       "weight": 3.0,
-      "note": "audits are how accountability is enforced"
+      "note": "unit order in 23DS3PCFDS"
+    },
+    {
+      "source": "23ds3pcfds-correlation-analysis",
+      "target": "23ds3pcfds-types-of-correlation",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M3"
+    },
+    {
+      "source": "23ds3pcfds-correlation-analysis",
+      "target": "23ds3pcfds-correlation-coefficient",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M3"
+    },
+    {
+      "source": "23ds3pcfds-correlation-analysis",
+      "target": "23ds3pcfds-dealing-with-missing-data",
+      "relation": "prerequisite",
+      "weight": 3.0,
+      "note": "unit order in 23DS3PCFDS"
+    },
+    {
+      "source": "23ds3pcfds-dealing-with-missing-data",
+      "target": "23ds3pcfds-single-and-multiple-data-imputation",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M4"
+    },
+    {
+      "source": "23ds3pcfds-dealing-with-missing-data",
+      "target": "23ds3pcfds-entropy-based-techniques",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M4"
+    },
+    {
+      "source": "23ds3pcfds-dealing-with-missing-data",
+      "target": "23ds3pcfds-data-analytics-on-text",
+      "relation": "prerequisite",
+      "weight": 3.0,
+      "note": "unit order in 23DS3PCFDS"
+    },
+    {
+      "source": "23ds3pcfds-data-analytics-on-text",
+      "target": "23ds3pcfds-cleaning-and-parsing",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M5"
+    },
+    {
+      "source": "23ds3pcfds-data-analytics-on-text",
+      "target": "23ds3pcfds-text-mining",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M5"
+    },
+    {
+      "source": "22cs3aefwd-a-introduction",
+      "target": "22cs3aefwd-under-this-project-work",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 22CS3AEFWD-M1"
+    },
+    {
+      "source": "22cs3aefwd-a-introduction",
+      "target": "22cs3aefwd-node-js",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 22CS3AEFWD-M1"
+    },
+    {
+      "source": "23dc4estoc-introduction-to-finite-automata",
+      "target": "23dc4estoc-central-concepts-of-automata-theory",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4ESTOC-M1"
+    },
+    {
+      "source": "23dc4estoc-introduction-to-finite-automata",
+      "target": "23dc4estoc-deterministic-finite-automata-dfa",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4ESTOC-M1"
+    },
+    {
+      "source": "23dc4estoc-introduction-to-finite-automata",
+      "target": "23dc4estoc-regular-expressions-and-languages",
+      "relation": "prerequisite",
+      "weight": 3.0,
+      "note": "unit order in 23DC4ESTOC"
+    },
+    {
+      "source": "23dc4estoc-regular-expressions-and-languages",
+      "target": "23dc4estoc-regular-expressions",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4ESTOC-M2"
+    },
+    {
+      "source": "23dc4estoc-regular-expressions-and-languages",
+      "target": "23dc4estoc-finite-automata-and-regular-expressio",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4ESTOC-M2"
+    },
+    {
+      "source": "23dc4estoc-regular-expressions-and-languages",
+      "target": "23dc4estoc-context-free-grammars",
+      "relation": "prerequisite",
+      "weight": 3.0,
+      "note": "unit order in 23DC4ESTOC"
+    },
+    {
+      "source": "23dc4estoc-context-free-grammars",
+      "target": "23dc4estoc-parse-trees",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4ESTOC-M3"
+    },
+    {
+      "source": "23dc4estoc-context-free-grammars",
+      "target": "23dc4estoc-applications-of-context-free-grammars",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4ESTOC-M3"
+    },
+    {
+      "source": "23dc4estoc-context-free-grammars",
+      "target": "23dc4estoc-pushdown-automata",
+      "relation": "prerequisite",
+      "weight": 3.0,
+      "note": "unit order in 23DC4ESTOC"
+    },
+    {
+      "source": "23dc4estoc-pushdown-automata",
+      "target": "23dc4estoc-definition-of-the-pushdown-automaton",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4ESTOC-M4"
+    },
+    {
+      "source": "23dc4estoc-pushdown-automata",
+      "target": "23dc4estoc-the-languages-of-a-pda",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4ESTOC-M4"
+    },
+    {
+      "source": "23dc4estoc-pushdown-automata",
+      "target": "23dc4estoc-introduction-to-turing-machine",
+      "relation": "prerequisite",
+      "weight": 3.0,
+      "note": "unit order in 23DC4ESTOC"
+    },
+    {
+      "source": "23dc4estoc-introduction-to-turing-machine",
+      "target": "23dc4estoc-problems-that-computers-cannot-solve",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4ESTOC-M5"
+    },
+    {
+      "source": "23dc4estoc-introduction-to-turing-machine",
+      "target": "23dc4estoc-the-turing-machine",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4ESTOC-M5"
+    },
+    {
+      "source": "23dc4pcops-introduction-to-operating-systems",
+      "target": "23dc4pcops-what-operating-systems-do",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCOPS-M1"
+    },
+    {
+      "source": "23dc4pcops-introduction-to-operating-systems",
+      "target": "23dc4pcops-operating-system-operations",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCOPS-M1"
+    },
+    {
+      "source": "23dc4pcops-introduction-to-operating-systems",
+      "target": "23dc4pcops-process-concept",
+      "relation": "prerequisite",
+      "weight": 3.0,
+      "note": "unit order in 23DC4PCOPS"
+    },
+    {
+      "source": "23dc4pcops-process-concept",
+      "target": "23dc4pcops-process-scheduling",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCOPS-M2"
+    },
+    {
+      "source": "23dc4pcops-process-concept",
+      "target": "23dc4pcops-operations-on-processes",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCOPS-M2"
+    },
+    {
+      "source": "23dc4pcops-process-concept",
+      "target": "23dc4pcops-cpu-scheduling-basic-concepts",
+      "relation": "prerequisite",
+      "weight": 3.0,
+      "note": "unit order in 23DC4PCOPS"
+    },
+    {
+      "source": "23dc4pcops-cpu-scheduling-basic-concepts",
+      "target": "23dc4pcops-scheduling-criteria",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCOPS-M3"
+    },
+    {
+      "source": "23dc4pcops-cpu-scheduling-basic-concepts",
+      "target": "23dc4pcops-scheduling-algorithms",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCOPS-M3"
+    },
+    {
+      "source": "23dc4pcops-cpu-scheduling-basic-concepts",
+      "target": "23dc4pcops-memory-management-strategies",
+      "relation": "prerequisite",
+      "weight": 3.0,
+      "note": "unit order in 23DC4PCOPS"
+    },
+    {
+      "source": "23dc4pcops-memory-management-strategies",
+      "target": "23dc4pcops-contiguous-memory-allocation",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCOPS-M4"
+    },
+    {
+      "source": "23dc4pcops-memory-management-strategies",
+      "target": "23dc4pcops-structure-of-page-table",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCOPS-M4"
+    },
+    {
+      "source": "23dc4pcops-memory-management-strategies",
+      "target": "23dc4pcops-virtual-machines",
+      "relation": "prerequisite",
+      "weight": 3.0,
+      "note": "unit order in 23DC4PCOPS"
+    },
+    {
+      "source": "23dc4pcops-virtual-machines",
+      "target": "23dc4pcops-benefits-and-features",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCOPS-M5"
+    },
+    {
+      "source": "23dc4pcops-virtual-machines",
+      "target": "23dc4pcops-building-blocks",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCOPS-M5"
+    },
+    {
+      "source": "23ds4pccon-data-communications",
+      "target": "23ds4pccon-network-types",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCCON-M1"
+    },
+    {
+      "source": "23ds4pccon-data-communications",
+      "target": "23ds4pccon-network-models",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCCON-M1"
+    },
+    {
+      "source": "23ds4pccon-data-communications",
+      "target": "23ds4pccon-data-link-layer",
+      "relation": "prerequisite",
+      "weight": 3.0,
+      "note": "unit order in 23DS4PCCON"
+    },
+    {
+      "source": "23ds4pccon-data-link-layer",
+      "target": "23ds4pccon-link-layer-addressing",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCCON-M2"
+    },
+    {
+      "source": "23ds4pccon-data-link-layer",
+      "target": "23ds4pccon-error-detection-and-correction",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCCON-M2"
+    },
+    {
+      "source": "23ds4pccon-data-link-layer",
+      "target": "23ds4pccon-network-layer",
+      "relation": "prerequisite",
+      "weight": 3.0,
+      "note": "unit order in 23DS4PCCON"
+    },
+    {
+      "source": "23ds4pccon-network-layer",
+      "target": "23ds4pccon-network-layer-services",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCCON-M3"
+    },
+    {
+      "source": "23ds4pccon-network-layer",
+      "target": "23ds4pccon-packet-switching",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCCON-M3"
+    },
+    {
+      "source": "23ds4pccon-network-layer",
+      "target": "23ds4pccon-transport-layer",
+      "relation": "prerequisite",
+      "weight": 3.0,
+      "note": "unit order in 23DS4PCCON"
+    },
+    {
+      "source": "23ds4pccon-transport-layer",
+      "target": "23ds4pccon-transport-layer-protocols",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCCON-M4"
+    },
+    {
+      "source": "23ds4pccon-transport-layer",
+      "target": "23ds4pccon-user-datagram-protocol",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCCON-M4"
+    },
+    {
+      "source": "23ds4pccon-transport-layer",
+      "target": "23ds4pccon-application-layer",
+      "relation": "prerequisite",
+      "weight": 3.0,
+      "note": "unit order in 23DS4PCCON"
+    },
+    {
+      "source": "23ds4pccon-application-layer",
+      "target": "23ds4pccon-standard-client-server-protocols",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCCON-M5"
+    },
+    {
+      "source": "23ds4pccon-application-layer",
+      "target": "23ds4pccon-dns-the-internet-s-directory-service",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCCON-M5"
+    },
+    {
+      "source": "23ds4pcmlg-machine-learning-landscape",
+      "target": "23ds4pcmlg-types-of-machine-learning",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCMLG-M1"
+    },
+    {
+      "source": "23ds4pcmlg-machine-learning-landscape",
+      "target": "23ds4pcmlg-challenges-of-machine-learning",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCMLG-M1"
+    },
+    {
+      "source": "23ds4pcmlg-machine-learning-landscape",
+      "target": "23ds4pcmlg-support-vector-machines",
+      "relation": "prerequisite",
+      "weight": 3.0,
+      "note": "unit order in 23DS4PCMLG"
+    },
+    {
+      "source": "23ds4pcmlg-support-vector-machines",
+      "target": "23ds4pcmlg-linear-svm",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCMLG-M2"
+    },
+    {
+      "source": "23ds4pcmlg-support-vector-machines",
+      "target": "23ds4pcmlg-non-linear-svm",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCMLG-M2"
+    },
+    {
+      "source": "23ds4pcmlg-support-vector-machines",
+      "target": "23ds4pcmlg-probabilistic-learning-bayesian-learn",
+      "relation": "prerequisite",
+      "weight": 3.0,
+      "note": "unit order in 23DS4PCMLG"
+    },
+    {
+      "source": "23ds4pcmlg-probabilistic-learning-bayesian-learn",
+      "target": "23ds4pcmlg-bayes-theorem-and-concept-learning",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCMLG-M3"
+    },
+    {
+      "source": "23ds4pcmlg-probabilistic-learning-bayesian-learn",
+      "target": "23ds4pcmlg-maximum-likelihood",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCMLG-M3"
+    },
+    {
+      "source": "23ds4pcmlg-probabilistic-learning-bayesian-learn",
+      "target": "23ds4pcmlg-ensemble-learning-and-random-forests",
+      "relation": "prerequisite",
+      "weight": 3.0,
+      "note": "unit order in 23DS4PCMLG"
+    },
+    {
+      "source": "23ds4pcmlg-ensemble-learning-and-random-forests",
+      "target": "23ds4pcmlg-voting-classifiers",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCMLG-M4"
+    },
+    {
+      "source": "23ds4pcmlg-ensemble-learning-and-random-forests",
+      "target": "23ds4pcmlg-bagging-and-pasting",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCMLG-M4"
+    },
+    {
+      "source": "23ds4pcmlg-ensemble-learning-and-random-forests",
+      "target": "23ds4pcmlg-other-clustering-algorithms",
+      "relation": "prerequisite",
+      "weight": 3.0,
+      "note": "unit order in 23DS4PCMLG"
+    },
+    {
+      "source": "23ds4pcmlg-other-clustering-algorithms",
+      "target": "23ds4pcmlg-gaussian-mixtures-anomaly-detection",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCMLG-M5"
+    },
+    {
+      "source": "23ds4pcmlg-other-clustering-algorithms",
+      "target": "23ds4pcmlg-selecting-clustering",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCMLG-M5"
+    },
+    {
+      "source": "23dc4pcdaa-introduction-to-algorithm",
+      "target": "23dc4pcdaa-fundamentals-of-algorithmic-problem-s",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCDAA-M1"
+    },
+    {
+      "source": "23dc4pcdaa-introduction-to-algorithm",
+      "target": "23dc4pcdaa-analysis-of-algorithm-efficiency",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCDAA-M1"
+    },
+    {
+      "source": "23dc4pcdaa-introduction-to-algorithm",
+      "target": "23dc4pcdaa-string-matching",
+      "relation": "prerequisite",
+      "weight": 3.0,
+      "note": "unit order in 23DC4PCDAA"
+    },
+    {
+      "source": "23dc4pcdaa-string-matching",
+      "target": "23dc4pcdaa-exhaustive-search",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCDAA-M2"
+    },
+    {
+      "source": "23dc4pcdaa-string-matching",
+      "target": "23dc4pcdaa-knapsack-problem",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCDAA-M2"
+    },
+    {
+      "source": "23dc4pcdaa-string-matching",
+      "target": "23dc4pcdaa-merge-sort",
+      "relation": "prerequisite",
+      "weight": 3.0,
+      "note": "unit order in 23DC4PCDAA"
+    },
+    {
+      "source": "23dc4pcdaa-merge-sort",
+      "target": "23dc4pcdaa-heaps-and-heap-sort",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCDAA-M3"
+    },
+    {
+      "source": "23dc4pcdaa-merge-sort",
+      "target": "23dc4pcdaa-horner-s-rule",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCDAA-M3"
+    },
+    {
+      "source": "23dc4pcdaa-merge-sort",
+      "target": "23dc4pcdaa-dynamic-programming",
+      "relation": "prerequisite",
+      "weight": 3.0,
+      "note": "unit order in 23DC4PCDAA"
+    },
+    {
+      "source": "23dc4pcdaa-dynamic-programming",
+      "target": "23dc4pcdaa-coin-problem",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCDAA-M4"
+    },
+    {
+      "source": "23dc4pcdaa-dynamic-programming",
+      "target": "23dc4pcdaa-the-knapsack-problem",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCDAA-M4"
+    },
+    {
+      "source": "23dc4pcdaa-dynamic-programming",
+      "target": "23dc4pcdaa-n-queens-problem",
+      "relation": "prerequisite",
+      "weight": 3.0,
+      "note": "unit order in 23DC4PCDAA"
+    },
+    {
+      "source": "23dc4pcdaa-n-queens-problem",
+      "target": "23dc4pcdaa-subset-sum-problem",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCDAA-M5"
+    },
+    {
+      "source": "23ds4aedvz-about-the-course",
+      "target": "23ds4aedvz-during-cycle-1",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4AEDVZ-M1"
+    },
+    {
+      "source": "23ds4aedvz-about-the-course",
+      "target": "23ds4aedvz-seaborn-etc",
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4AEDVZ-M1"
     }
   ]
 }
