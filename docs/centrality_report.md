@@ -1,6 +1,6 @@
 # Concept centrality — D12
 
-Graph: 155 concepts, 143 relations, built by `scripts/build_concept_graph.py`.
+Graph: 406 concepts, 394 relations, built by `scripts/build_concept_graph.py`.
 Measures are Freeman's degree and betweenness centrality, both normalised, computed with NetworkX on the directed graph.
 
 - **prerequisites** — concepts that must come first (in-degree)
@@ -13,16 +13,16 @@ These carry the most traffic between topics. Skipping one blocks the largest num
 
 | Rank | Concept | Subject | Module | Betweenness | Leads to |
 |---|---|---|---|---|---|
-| 1 | CPU Scheduling- Basic concepts | 23DC4PCOPS | 23DC4PCOPS-M3 | 0.0007 | 3 |
-| 2 | Constraint propagation | 23AI3PCIAI | 23AI3PCIAI-M3 | 0.0007 | 3 |
-| 3 | Context Free Grammars | 23DC4ESTOC | 23DC4ESTOC-M3 | 0.0007 | 3 |
-| 4 | Correlation Analysis | 23DS3PCFDS | 23DS3PCFDS-M3 | 0.0007 | 3 |
-| 5 | Memory System | 23DC3ESCOA | 23DC3ESCOA-M3 | 0.0007 | 3 |
-| 6 | Network Layer | 23DS4PCCON | 23DS4PCCON-M3 | 0.0007 | 3 |
-| 7 | Probabilistic Learning Bayesian Learning | 23DS4PCMLG | 23DS4PCMLG-M3 | 0.0007 | 3 |
-| 8 | Relation Algebra | 23DC3PCDBM | 23DC3PCDBM-M3 | 0.0007 | 3 |
-| 9 | array representations of stacks | 23DC3PCDSC | 23DC3PCDSC-M3 | 0.0007 | 3 |
-| 10 | Dealing with missing data | 23DS3PCFDS | 23DS3PCFDS-M4 | 0.0006 | 3 |
+| 1 | Addition and Subtraction of Signed Numbers | 23DC3ESCOA | 23DC3ESCOA-M4 | 0.0003 | 10 |
+| 2 | Types of correlation | 23DS3PCFDS | 23DS3PCFDS-M3 | 0.0003 | 10 |
+| 3 | Unary Relational Operations | 23DC3PCDBM | 23DC3PCDBM-M3 | 0.0003 | 10 |
+| 4 | Semiconductor RAM Memories | 23DC3ESCOA | 23DC3ESCOA-M3 | 0.0003 | 7 |
+| 5 | single and multiple data imputation | 23DS3PCFDS | 23DS3PCFDS-M4 | 0.0003 | 10 |
+| 6 | Introduction to Transaction Processing | 23DC3PCDBM | 23DC3PCDBM-M4 | 0.0003 | 7 |
+| 7 | CPU Scheduling- Basic concepts | 23DC4PCOPS | 23DC4PCOPS-M3 | 0.0003 | 10 |
+| 8 | Context Free Grammars | 23DC4ESTOC | 23DC4ESTOC-M3 | 0.0003 | 10 |
+| 9 | array representations of stacks | 23DC3PCDSC | 23DC3PCDSC-M3 | 0.0003 | 9 |
+| 10 | tree representation | 23DC3PCDSC | 23DC3PCDSC-M4 | 0.0003 | 9 |
 
 ## Top 20 by degree centrality
 
@@ -30,26 +30,26 @@ Degree centrality counts direct connections, so this is a measure of how densely
 
 | Concept | Subject | Prerequisites | Leads to | Degree |
 |---|---|---|---|---|
-| CPU Scheduling- Basic concepts | 23DC4PCOPS | 1 | 3 | 0.0260 |
-| Constraint propagation | 23AI3PCIAI | 1 | 3 | 0.0260 |
-| Context Free Grammars | 23DC4ESTOC | 1 | 3 | 0.0260 |
-| Correlation Analysis | 23DS3PCFDS | 1 | 3 | 0.0260 |
-| Data Link Layer | 23DS4PCCON | 1 | 3 | 0.0260 |
-| Dealing with missing data | 23DS3PCFDS | 1 | 3 | 0.0260 |
-| Design of Fast Adders | 23DC3ESCOA | 1 | 3 | 0.0260 |
-| Dynamic Programming | 23DC4PCDAA | 1 | 3 | 0.0260 |
-| Ensemble Learning and Random Forests | 23DS4PCMLG | 1 | 3 | 0.0260 |
-| Entity Relation Model | 23DC3PCDBM | 1 | 3 | 0.0260 |
-| Heuristic Search Strategies | 23AI3PCIAI | 1 | 3 | 0.0260 |
-| Introduction to Assembly Language Concepts | 23DC3ESCOA | 1 | 3 | 0.0260 |
-| Linear list | 23DC3PCDSC | 1 | 3 | 0.0260 |
-| Logical Agents - Knowledge–based agents | 23AI3PCIAI | 1 | 3 | 0.0260 |
-| Memory Management Strategies | 23DC4PCOPS | 1 | 3 | 0.0260 |
-| Memory System | 23DC3ESCOA | 1 | 3 | 0.0260 |
-| Merge sort | 23DC4PCDAA | 1 | 3 | 0.0260 |
-| Network Layer | 23DS4PCCON | 1 | 3 | 0.0260 |
-| Probabilistic Learning Bayesian Learning | 23DS4PCMLG | 1 | 3 | 0.0260 |
-| Process Concept | 23DC4PCOPS | 1 | 3 | 0.0260 |
+| Addition and Subtraction of Signed Numbers | 23DC3ESCOA | 1 | 10 | 0.0272 |
+| CPU Scheduling- Basic concepts | 23DC4PCOPS | 1 | 10 | 0.0272 |
+| Context Free Grammars | 23DC4ESTOC | 1 | 10 | 0.0272 |
+| Entity types | 23DC3PCDBM | 1 | 10 | 0.0272 |
+| Obtaining data | 23DS3PCFDS | 1 | 10 | 0.0272 |
+| Process Concept | 23DC4PCOPS | 1 | 10 | 0.0272 |
+| String Matching | 23DC4PCDAA | 1 | 10 | 0.0272 |
+| Types of correlation | 23DS3PCFDS | 1 | 10 | 0.0272 |
+| Unary Relational Operations | 23DC3PCDBM | 1 | 10 | 0.0272 |
+| single and multiple data imputation | 23DS3PCFDS | 1 | 10 | 0.0272 |
+| Foundations of Artificial Intelligence | 23AI3PCIAI | 0 | 10 | 0.0247 |
+| Instruction Execution | 23DC3ESCOA | 1 | 9 | 0.0247 |
+| Network Layer Services | 23DS4PCCON | 1 | 9 | 0.0247 |
+| Overview of Physical Storage Media | 23DC3PCDBM | 1 | 9 | 0.0247 |
+| Problems That Computers Cannot Solve | 23DC4ESTOC | 1 | 9 | 0.0247 |
+| What operating systems do | 23DC4PCOPS | 0 | 10 | 0.0247 |
+| array representations of stacks | 23DC3PCDSC | 1 | 9 | 0.0247 |
+| tree representation | 23DC3PCDSC | 1 | 9 | 0.0247 |
+| Bayes Theorem and Concept Learning | 23DS4PCMLG | 1 | 8 | 0.0222 |
+| Benefits and features | 23DC4PCOPS | 1 | 8 | 0.0222 |
 
 ## Starting points
 
@@ -57,16 +57,16 @@ Concepts with no prerequisites, ranked by how much follows from them. These are 
 
 | Concept | Subject | Module | Leads to |
 |---|---|---|---|
-| Data Communications | 23DS4PCCON | 23DS4PCCON-M1 | 3 |
-| Functional Units | 23DC3ESCOA | 23DC3ESCOA-M1 | 3 |
-| Introduction To Data Structure | 23DC3PCDSC | 23DC3PCDSC-M1 | 3 |
-| Introduction to AI | 23AI3PCIAI | 23AI3PCIAI-M1 | 3 |
-| Introduction to Algorithm | 23DC4PCDAA | 23DC4PCDAA-M1 | 3 |
-| Introduction to Data Science | 23DS3PCFDS | 23DS3PCFDS-M1 | 3 |
-| Introduction to Database Systems | 23DC3PCDBM | 23DC3PCDBM-M1 | 3 |
-| Introduction to Finite Automata | 23DC4ESTOC | 23DC4ESTOC-M1 | 3 |
-| Introduction to Operating Systems | 23DC4PCOPS | 23DC4PCOPS-M1 | 3 |
-| Machine Learning Landscape | 23DS4PCMLG | 23DS4PCMLG-M1 | 3 |
+| Foundations of Artificial Intelligence | 23AI3PCIAI | 23AI3PCIAI-M1 | 10 |
+| What operating systems do | 23DC4PCOPS | 23DC4PCOPS-M1 | 10 |
+| Characteristics of Database approach | 23DC3PCDBM | 23DC3PCDBM-M1 | 9 |
+| Data Communications | 23DS4PCCON | 23DS4PCCON-M1 | 9 |
+| Describing Data science | 23DS3PCFDS | 23DS3PCFDS-M1 | 9 |
+| Types of Machine Learning | 23DS4PCMLG | 23DS4PCMLG-M1 | 9 |
+| During Cycle 1 | 23DS4AEDVZ | 23DS4AEDVZ-M1 | 8 |
+| Data Management concepts | 23DC3PCDSC | 23DC3PCDSC-M1 | 7 |
+| Functional Units | 23DC3ESCOA | 23DC3ESCOA-M1 | 7 |
+| Central Concepts of Automata Theory | 23DC4ESTOC | 23DC4ESTOC-M1 | 6 |
 
 ## Links that cross subjects
 
@@ -74,4 +74,4 @@ Concepts with no prerequisites, ranked by how much follows from them. These are 
 
 _None._
 
-Full table for all 155 concepts: `data/processed/centrality.csv`.
+Full table for all 406 concepts: `data/processed/centrality.csv`.

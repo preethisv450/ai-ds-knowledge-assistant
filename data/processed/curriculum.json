@@ -74,7 +74,8 @@
                     "Integer Division",
                     "Floating- Point Numbers and Operations",
                     "Arithmetic Operations on Floating- Point Numbers",
-                    "Guard Bits and Truncation"
+                    "Guard Bits and Truncation",
+                    "Implementing Floating-Point Operations"
                   ]
                 },
                 {
@@ -92,7 +93,11 @@
                     "Memory Organization of Parallel Computers",
                     "Computers with Distributed Memory Organization",
                     "Computers with Shared Memory Organization",
-                    "Thread-Level Parallelism"
+                    "Thread-Level Parallelism",
+                    "Simultaneous Multithreading",
+                    "Multicore Processors B.M.S",
+                    "COLLEGE OF ENGINEERING",
+                    "BENGALURU-19 Autonomous Institute"
                   ]
                 }
               ],
@@ -153,7 +158,11 @@
                     "Introduction",
                     "Basic concept",
                     "linear queue operations",
-                    "circular queue"
+                    "circular queue",
+                    "priority queues",
+                    "double ended queues",
+                    "Applications of Queues",
+                    "Stack and queue implementation using linked lists"
                   ]
                 },
                 {
@@ -188,7 +197,11 @@
                     "40 hours L-T-P",
                     "3-0-1 Total Credits",
                     "B.M.S",
-                    "COLLEGE OF ENGINEERING"
+                    "COLLEGE OF ENGINEERING",
+                    "BENGALURU-19 Autonomous Institute",
+                    "Book Title Authors Edition Publisher Year 1",
+                    "Fundamentals of Data Structures in C Horowitz",
+                    "Sahni"
                   ]
                 }
               ],
@@ -213,7 +226,11 @@
                     "Schemas and instances",
                     "Three schema architecture",
                     "SQL",
-                    "SQL Data Definition and Data Types specifying basic constraints in SQL"
+                    "SQL Data Definition and Data Types specifying basic constraints in SQL",
+                    "Basic retrieval queries in SQL",
+                    "Insert",
+                    "Delete and Update statements in SQL",
+                    "Additional features of SQL"
                   ]
                 },
                 {
@@ -231,7 +248,11 @@
                     "Roles and Structural Constraints",
                     "Weak Entity types",
                     "Refining the ER Design",
-                    "ER Diagrams"
+                    "ER Diagrams",
+                    "Relationship Types of Degree Higher than two",
+                    "Relational Database Design using ER to Relational Mapping",
+                    "Relational Databases",
+                    "Relational Model Concepts"
                   ]
                 },
                 {
@@ -249,7 +270,11 @@
                     "Normalization",
                     "Informal Design Guidelines for Relation Schemas",
                     "Functional Dependencies",
-                    "Normal Forms Based on Primary Keys"
+                    "Normal Forms Based on Primary Keys",
+                    "General Definitions of Second and Third Normal Forms",
+                    "Boyce-Codd Normal Form",
+                    "Multi-valued Dependencies and a Fourth Normal Form",
+                    "Join Dependencies"
                   ]
                 },
                 {
@@ -281,7 +306,11 @@
                     "Basic Concepts",
                     "Ordered Indices",
                     "B+-Tree Index Files",
-                    "B+-Tree Extensions"
+                    "B+-Tree Extensions",
+                    "Hash Indices",
+                    "Multiple-Key Access",
+                    "Creation of Indices",
+                    "Write- Optimized Index Structures"
                   ]
                 }
               ],
@@ -306,7 +335,11 @@
                     "Problems solving Agents",
                     "Example problems",
                     "Searching for solutions",
-                    "Uniformed Search strategies \u2013 Uniform cost search"
+                    "Uniformed Search strategies \u2013 Uniform cost search",
+                    "Breadth First Search",
+                    "Depth First Search",
+                    "Depth Limited Search",
+                    "Iterative Deepening Depth First"
                   ]
                 },
                 {
@@ -366,7 +399,11 @@
                     "23AI3PCIAI Total Contact Hours",
                     "40 hours L-T-P",
                     "3-0-1 Total Credits",
-                    "B.M.S"
+                    "B.M.S",
+                    "COLLEGE OF ENGINEERING",
+                    "BENGALURU-19 Autonomous Institute",
+                    "Book Title Authors Edition Publisher Year 1",
+                    "Artificial Intelligence Stuart J"
                   ]
                 }
               ],
@@ -391,7 +428,11 @@
                     "nominal",
                     "ordinal",
                     "interval and ratio Total information awareness",
-                    "Bonferroni\u2019s Principle"
+                    "Bonferroni\u2019s Principle",
+                    "Rhine\u2019s paradox",
+                    "The Data Science Process",
+                    "Overview",
+                    "Defining research goals"
                   ]
                 },
                 {
@@ -409,7 +450,11 @@
                     "Confidence intervals",
                     "Hypothesis Tests",
                     "Conducting a hypothesis test",
-                    "One sample t-tests"
+                    "One sample t-tests",
+                    "Type I and type II errors",
+                    "Probability Theory",
+                    "Probability Types",
+                    "Probability Distribution Functions"
                   ]
                 },
                 {
@@ -444,7 +489,11 @@
                     "Fellegi-Sunter Model Dimensionality Reduction",
                     "Eigenvalues and Eigenvectors of Symmetric Matrices:Definitions",
                     "Computing Eigenvalues and Eigenvectors",
-                    "Finding Eigenpairs by Power Iteration"
+                    "Finding Eigenpairs by Power Iteration",
+                    "Eigenvector matrix Principal-Component Analysis:Example",
+                    "Using Eigenvectors for Dimensionality Reduction",
+                    "The matrix of distances Singular-Value Decomposition",
+                    "Definition"
                   ]
                 },
                 {
@@ -462,7 +511,11 @@
                     "NLP",
                     "Major components of NLP",
                     "stages of NLP",
-                    "and NLP applications"
+                    "and NLP applications",
+                    "B.M.S",
+                    "COLLEGE OF ENGINEERING",
+                    "BENGALURU-19 Autonomous Institute",
+                    "No Course name Course Offered By Year URL 1"
                   ]
                 }
               ],
@@ -487,7 +540,11 @@
                     "Students can form a group with minimum of two and maximum of four",
                     "React",
                     "etc",
-                    "during Class/Lab hours as per the allotment"
+                    "during Class/Lab hours as per the allotment",
+                    "COLLEGE OF ENGINEERING",
+                    "BENGALURU-19 Autonomous Institute",
+                    "innovative solutions",
+                    "(7 Marks) Recognizes a pertinent issue and offers practical solutions"
                   ]
                 }
               ],
@@ -574,7 +631,11 @@
                     "A Language That Is Not Recursively Enumerable",
                     "An Undecidable Problem That is RE",
                     "Other Undecidable Problems Prescribed Text Book Sl",
-                    "Book Title Authors Edition Publisher Year 1"
+                    "Book Title Authors Edition Publisher Year 1",
+                    "Introduction to Automata Theory",
+                    "Languages and Computation John E",
+                    "Hop croft",
+                    "Rajeev Motwani"
                   ]
                 }
               ],
@@ -617,7 +678,11 @@
                     "Multithreading Models",
                     "Implicit Threading",
                     "Threading Issues",
-                    "Process Synchronization-Background"
+                    "Process Synchronization-Background",
+                    "The Critical section problem",
+                    "Synchronization hardware",
+                    "Mutex Locks",
+                    "Semaphores"
                   ]
                 },
                 {
@@ -669,7 +734,11 @@
                     "Book Title Authors Edition Publisher Year 1",
                     "Operating System Concepts Abraham Silberschatz",
                     "Peter Baer 9th Edition John Wiley & Sons 2018 B.M.S",
-                    "COLLEGE OF ENGINEERING"
+                    "COLLEGE OF ENGINEERING",
+                    "BENGALURU-19 Autonomous Institute",
+                    "Greg Gagne 2",
+                    "Book Title Authors Edition Publisher Year 1",
+                    "Operating System"
                   ]
                 }
               ],
@@ -694,7 +763,11 @@
                     "The TCP/IP Reference Model",
                     "Physical Layer",
                     "Data and signals Digital Transmission",
-                    "(D-D Conversion) Bandwidth Utilization"
+                    "(D-D Conversion) Bandwidth Utilization",
+                    "Multiplexing",
+                    "Switching",
+                    "Circuit Switched Networks",
+                    "Packet Switching"
                   ]
                 },
                 {
@@ -728,7 +801,11 @@
                     "Unicast Routing",
                     "Routing algorithms",
                     "Unicast routing protocols",
-                    "Internet Structure"
+                    "Internet Structure",
+                    "Routing Information Protocol (RIP)",
+                    "Next Generation IP",
+                    "IPV6 Addressing",
+                    "IPV6 Protocol"
                   ]
                 },
                 {
@@ -756,7 +833,11 @@
                     "Computer Networks Andrew S",
                     "Tanenbaum",
                     "David J",
-                    "Wetherall 5th Edition Pearson 2011 Reference Text Book Sl"
+                    "Wetherall 5th Edition Pearson 2011 Reference Text Book Sl",
+                    "No Book Title Authors Edition Publisher Year 1",
+                    "Computer Networks \u2013 A Systems Approach Larry L",
+                    "Peterson and Bruce S",
+                    "Davie 4th Edition Elsevier 2007 E-Book Sl"
                   ]
                 }
               ],
@@ -840,7 +921,11 @@
                     "Learning Task",
                     "Q Learning Prescribed Text Book Sl",
                     "Book Title Authors Edition Publisher Year 1",
-                    "Machine Learning Tom M"
+                    "Machine Learning Tom M",
+                    "Book Title Authors Edition Publisher Year 1",
+                    "COLLEGE OF ENGINEERING",
+                    "BENGALURU-19 Autonomous Institute",
+                    "Book Title Authors Edition Publisher Year URL 1"
                   ]
                 }
               ],
@@ -878,7 +963,11 @@
                     "Topological Sorting",
                     "Algorithms for Generating Combinatorial Objects",
                     "Generating Permutations",
-                    "Decrease by-a- Constant-Factor Algorithms"
+                    "Decrease by-a- Constant-Factor Algorithms",
+                    "Binary Search",
+                    "Russian Peasant Multiplication",
+                    "Variable Size-Decrease Algorithms",
+                    "Computing Median and the Selection Problem"
                   ]
                 },
                 {
@@ -928,7 +1017,11 @@
                     "Polynomial-time verification",
                     "NP- completeness and reducibility",
                     "NP-Complete Problems",
-                    "The Clique problem"
+                    "The Clique problem",
+                    "The Vertex Cover problem",
+                    "Approximation Algorithms",
+                    "The Vertex-Cover problem",
+                    "Prescribed Text Book Sl"
                   ]
                 }
               ],
@@ -953,7 +1046,11 @@
                     "Pro Tableau",
                     "A Step by Step Guide Seema Acharya",
                     "Book Title Authors Edition Publisher Year 1",
-                    "Data Analysis and Visualization Using Python"
+                    "Data Analysis and Visualization Using Python",
+                    "Analyze Data to Create Visualizations for BI Systems",
+                    "Sossama Embarak Apress 2018 2",
+                    "Python Data Visualization Cookbook Igor Milovanovi\u0107",
+                    "Dimitry Foures"
                   ]
                 }
               ],

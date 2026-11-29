@@ -26,6 +26,30 @@
       <data key="d2">23DC3ESCOA-M1</data>
       <data key="d3" />
     </node>
+    <node id="23dc3escoa-memory-locations-and-addresses">
+      <data key="d0">Memory Locations and Addresses</data>
+      <data key="d1">23DC3ESCOA</data>
+      <data key="d2">23DC3ESCOA-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3escoa-memory-operations">
+      <data key="d0">Memory Operations</data>
+      <data key="d1">23DC3ESCOA</data>
+      <data key="d2">23DC3ESCOA-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3escoa-addressing-modes">
+      <data key="d0">Addressing Modes</data>
+      <data key="d1">23DC3ESCOA</data>
+      <data key="d2">23DC3ESCOA-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3escoa-stored-program-concept">
+      <data key="d0">Stored program concept</data>
+      <data key="d1">23DC3ESCOA</data>
+      <data key="d2">23DC3ESCOA-M1</data>
+      <data key="d3" />
+    </node>
     <node id="23dc3escoa-introduction-to-assembly-language-con">
       <data key="d0">Introduction to Assembly Language Concepts</data>
       <data key="d1">23DC3ESCOA</data>
@@ -44,22 +68,70 @@
       <data key="d2">23DC3ESCOA-M2</data>
       <data key="d3" />
     </node>
-    <node id="23dc3escoa-memory-system">
-      <data key="d0">Memory System</data>
+    <node id="23dc3escoa-accessing-i-o-devices">
+      <data key="d0">Accessing I/O Devices</data>
       <data key="d1">23DC3ESCOA</data>
-      <data key="d2">23DC3ESCOA-M3</data>
+      <data key="d2">23DC3ESCOA-M2</data>
       <data key="d3" />
     </node>
-    <node id="23dc3escoa-basic-concepts">
-      <data key="d0">Basic Concepts</data>
+    <node id="23dc3escoa-bus-structure">
+      <data key="d0">Bus Structure</data>
       <data key="d1">23DC3ESCOA</data>
-      <data key="d2">23DC3ESCOA-M3</data>
+      <data key="d2">23DC3ESCOA-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3escoa-bus-operation">
+      <data key="d0">Bus Operation</data>
+      <data key="d1">23DC3ESCOA</data>
+      <data key="d2">23DC3ESCOA-M2</data>
       <data key="d3" />
     </node>
     <node id="23dc3escoa-semiconductor-ram-memories">
       <data key="d0">Semiconductor RAM Memories</data>
       <data key="d1">23DC3ESCOA</data>
       <data key="d2">23DC3ESCOA-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3escoa-read-only-memories">
+      <data key="d0">Read- only Memories</data>
+      <data key="d1">23DC3ESCOA</data>
+      <data key="d2">23DC3ESCOA-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3escoa-direct-memory-access">
+      <data key="d0">Direct Memory Access</data>
+      <data key="d1">23DC3ESCOA</data>
+      <data key="d2">23DC3ESCOA-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3escoa-memory-hierarchy">
+      <data key="d0">Memory Hierarchy</data>
+      <data key="d1">23DC3ESCOA</data>
+      <data key="d2">23DC3ESCOA-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3escoa-cache-memories">
+      <data key="d0">Cache Memories</data>
+      <data key="d1">23DC3ESCOA</data>
+      <data key="d2">23DC3ESCOA-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3escoa-mapping-functions">
+      <data key="d0">Mapping Functions</data>
+      <data key="d1">23DC3ESCOA</data>
+      <data key="d2">23DC3ESCOA-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3escoa-virtual-memory">
+      <data key="d0">Virtual Memory</data>
+      <data key="d1">23DC3ESCOA</data>
+      <data key="d2">23DC3ESCOA-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3escoa-addition-and-subtraction-of-signed-nu">
+      <data key="d0">Addition and Subtraction of Signed Numbers</data>
+      <data key="d1">23DC3ESCOA</data>
+      <data key="d2">23DC3ESCOA-M4</data>
       <data key="d3" />
     </node>
     <node id="23dc3escoa-design-of-fast-adders">
@@ -74,22 +146,46 @@
       <data key="d2">23DC3ESCOA-M4</data>
       <data key="d3" />
     </node>
+    <node id="23dc3escoa-multiplication-of-signed-numbers-fast">
+      <data key="d0">Multiplication of Signed Numbers Fast Multiplication</data>
+      <data key="d1">23DC3ESCOA</data>
+      <data key="d2">23DC3ESCOA-M4</data>
+      <data key="d3" />
+    </node>
     <node id="23dc3escoa-bit-pair-recoding-of-multipliers">
       <data key="d0">Bit-Pair Recoding of Multipliers</data>
       <data key="d1">23DC3ESCOA</data>
       <data key="d2">23DC3ESCOA-M4</data>
       <data key="d3" />
     </node>
-    <node id="23dc3escoa-basic-processing-unit">
-      <data key="d0">Basic Processing Unit</data>
+    <node id="23dc3escoa-carry-save-addition-of-summands">
+      <data key="d0">Carry-Save Addition of Summands</data>
       <data key="d1">23DC3ESCOA</data>
-      <data key="d2">23DC3ESCOA-M5</data>
+      <data key="d2">23DC3ESCOA-M4</data>
       <data key="d3" />
     </node>
-    <node id="23dc3escoa-some-fundamental-concepts">
-      <data key="d0">Some Fundamental Concepts</data>
+    <node id="23dc3escoa-summand-addition-tree-using-3-2-reduc">
+      <data key="d0">Summand Addition Tree using 3-2 Reducers</data>
       <data key="d1">23DC3ESCOA</data>
-      <data key="d2">23DC3ESCOA-M5</data>
+      <data key="d2">23DC3ESCOA-M4</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3escoa-integer-division">
+      <data key="d0">Integer Division</data>
+      <data key="d1">23DC3ESCOA</data>
+      <data key="d2">23DC3ESCOA-M4</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3escoa-floating-point-numbers-and-operations">
+      <data key="d0">Floating- Point Numbers and Operations</data>
+      <data key="d1">23DC3ESCOA</data>
+      <data key="d2">23DC3ESCOA-M4</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3escoa-arithmetic-operations-on-floating-poi">
+      <data key="d0">Arithmetic Operations on Floating- Point Numbers</data>
+      <data key="d1">23DC3ESCOA</data>
+      <data key="d2">23DC3ESCOA-M4</data>
       <data key="d3" />
     </node>
     <node id="23dc3escoa-instruction-execution">
@@ -98,14 +194,74 @@
       <data key="d2">23DC3ESCOA-M5</data>
       <data key="d3" />
     </node>
-    <node id="23dc3pcdsc-introduction-to-data-structure">
-      <data key="d0">Introduction To Data Structure</data>
-      <data key="d1">23DC3PCDSC</data>
-      <data key="d2">23DC3PCDSC-M1</data>
+    <node id="23dc3escoa-hardware-components">
+      <data key="d0">Hardware Components</data>
+      <data key="d1">23DC3ESCOA</data>
+      <data key="d2">23DC3ESCOA-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3escoa-instruction-fetch-and-execution-steps">
+      <data key="d0">Instruction Fetch and Execution Steps</data>
+      <data key="d1">23DC3ESCOA</data>
+      <data key="d2">23DC3ESCOA-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3escoa-hardwired-control-parallel-computer-a">
+      <data key="d0">Hardwired Control Parallel Computer Architecture</data>
+      <data key="d1">23DC3ESCOA</data>
+      <data key="d2">23DC3ESCOA-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3escoa-processor-architecture-and-technology">
+      <data key="d0">Processor Architecture and Technology Trends</data>
+      <data key="d1">23DC3ESCOA</data>
+      <data key="d2">23DC3ESCOA-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3escoa-flynn-s-taxonomy-of-parallel-architec">
+      <data key="d0">Flynn’s Taxonomy of Parallel Architectures</data>
+      <data key="d1">23DC3ESCOA</data>
+      <data key="d2">23DC3ESCOA-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3escoa-memory-organization-of-parallel-compu">
+      <data key="d0">Memory Organization of Parallel Computers</data>
+      <data key="d1">23DC3ESCOA</data>
+      <data key="d2">23DC3ESCOA-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3escoa-computers-with-distributed-memory-org">
+      <data key="d0">Computers with Distributed Memory Organization</data>
+      <data key="d1">23DC3ESCOA</data>
+      <data key="d2">23DC3ESCOA-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3escoa-computers-with-shared-memory-organiza">
+      <data key="d0">Computers with Shared Memory Organization</data>
+      <data key="d1">23DC3ESCOA</data>
+      <data key="d2">23DC3ESCOA-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3escoa-thread-level-parallelism">
+      <data key="d0">Thread-Level Parallelism</data>
+      <data key="d1">23DC3ESCOA</data>
+      <data key="d2">23DC3ESCOA-M5</data>
       <data key="d3" />
     </node>
     <node id="23dc3pcdsc-data-management-concepts">
       <data key="d0">Data Management concepts</data>
+      <data key="d1">23DC3PCDSC</data>
+      <data key="d2">23DC3PCDSC-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdsc-data-types-primitive-and-non-primitiv">
+      <data key="d0">Data types – primitive and non-primitive</data>
+      <data key="d1">23DC3PCDSC</data>
+      <data key="d2">23DC3PCDSC-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdsc-structures-and-pointers-dynamic-memor">
+      <data key="d0">Structures and pointers Dynamic memory allocation</data>
       <data key="d1">23DC3PCDSC</data>
       <data key="d2">23DC3PCDSC-M1</data>
       <data key="d3" />
@@ -116,14 +272,32 @@
       <data key="d2">23DC3PCDSC-M1</data>
       <data key="d3" />
     </node>
-    <node id="23dc3pcdsc-linear-list">
-      <data key="d0">Linear list</data>
+    <node id="23dc3pcdsc-allocating-multiple-blocks-of-memory">
+      <data key="d0">allocating multiple blocks of memory</data>
       <data key="d1">23DC3PCDSC</data>
-      <data key="d2">23DC3PCDSC-M2</data>
+      <data key="d2">23DC3PCDSC-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdsc-releasing-the-used-space">
+      <data key="d0">Releasing the used space</data>
+      <data key="d1">23DC3PCDSC</data>
+      <data key="d2">23DC3PCDSC-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdsc-free-altering-the-size-of-memory">
+      <data key="d0">Free Altering the size of memory</data>
+      <data key="d1">23DC3PCDSC</data>
+      <data key="d2">23DC3PCDSC-M1</data>
       <data key="d3" />
     </node>
     <node id="23dc3pcdsc-singly-linked-list-implementation">
       <data key="d0">Singly linked list implementation</data>
+      <data key="d1">23DC3PCDSC</data>
+      <data key="d2">23DC3PCDSC-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdsc-deletion-and-searching-operations-on-">
+      <data key="d0">deletion and searching operations on linear list</data>
       <data key="d1">23DC3PCDSC</data>
       <data key="d2">23DC3PCDSC-M2</data>
       <data key="d3" />
@@ -134,8 +308,44 @@
       <data key="d2">23DC3PCDSC-M2</data>
       <data key="d3" />
     </node>
+    <node id="23dc3pcdsc-doubly-linked-list-implementation">
+      <data key="d0">doubly linked list implementation</data>
+      <data key="d1">23DC3PCDSC</data>
+      <data key="d2">23DC3PCDSC-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdsc-deletion-and-searching-operations">
+      <data key="d0">deletion and searching operations</data>
+      <data key="d1">23DC3PCDSC</data>
+      <data key="d2">23DC3PCDSC-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdsc-maintaining-directory-of-names">
+      <data key="d0">maintaining directory of names</data>
+      <data key="d1">23DC3PCDSC</data>
+      <data key="d2">23DC3PCDSC-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdsc-manipulation-of-polynomials-addition">
+      <data key="d0">Manipulation of polynomials (addition)</data>
+      <data key="d1">23DC3PCDSC</data>
+      <data key="d2">23DC3PCDSC-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdsc-representing-sparse-matrices">
+      <data key="d0">representing sparse matrices</data>
+      <data key="d1">23DC3PCDSC</data>
+      <data key="d2">23DC3PCDSC-M2</data>
+      <data key="d3" />
+    </node>
     <node id="23dc3pcdsc-array-representations-of-stacks">
       <data key="d0">array representations of stacks</data>
+      <data key="d1">23DC3PCDSC</data>
+      <data key="d2">23DC3PCDSC-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdsc-stack-applications-infix-to-postfix-c">
+      <data key="d0">stack applications - infix to postfix conversion</data>
       <data key="d1">23DC3PCDSC</data>
       <data key="d2">23DC3PCDSC-M3</data>
       <data key="d3" />
@@ -146,8 +356,38 @@
       <data key="d2">23DC3PCDSC-M3</data>
       <data key="d3" />
     </node>
-    <node id="23dc3pcdsc-and-function-call-tracing">
-      <data key="d0">and function call tracing</data>
+    <node id="23dc3pcdsc-linear-queue-operations">
+      <data key="d0">linear queue operations</data>
+      <data key="d1">23DC3PCDSC</data>
+      <data key="d2">23DC3PCDSC-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdsc-circular-queue">
+      <data key="d0">circular queue</data>
+      <data key="d1">23DC3PCDSC</data>
+      <data key="d2">23DC3PCDSC-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdsc-priority-queues">
+      <data key="d0">priority queues</data>
+      <data key="d1">23DC3PCDSC</data>
+      <data key="d2">23DC3PCDSC-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdsc-double-ended-queues">
+      <data key="d0">double ended queues</data>
+      <data key="d1">23DC3PCDSC</data>
+      <data key="d2">23DC3PCDSC-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdsc-applications-of-queues">
+      <data key="d0">Applications of Queues</data>
+      <data key="d1">23DC3PCDSC</data>
+      <data key="d2">23DC3PCDSC-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdsc-stack-and-queue-implementation-using-">
+      <data key="d0">Stack and queue implementation using linked lists</data>
       <data key="d1">23DC3PCDSC</data>
       <data key="d2">23DC3PCDSC-M3</data>
       <data key="d3" />
@@ -170,10 +410,40 @@
       <data key="d2">23DC3PCDSC-M4</data>
       <data key="d3" />
     </node>
-    <node id="23dc3pcdsc-balanced-trees">
-      <data key="d0">Balanced Trees</data>
+    <node id="23dc3pcdsc-binary-tree-representation">
+      <data key="d0">Binary tree representation</data>
       <data key="d1">23DC3PCDSC</data>
-      <data key="d2">23DC3PCDSC-M5</data>
+      <data key="d2">23DC3PCDSC-M4</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdsc-binary-tree-properties">
+      <data key="d0">binary tree properties</data>
+      <data key="d1">23DC3PCDSC</data>
+      <data key="d2">23DC3PCDSC-M4</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdsc-binary-tree-traversals">
+      <data key="d0">binary tree traversals</data>
+      <data key="d1">23DC3PCDSC</data>
+      <data key="d2">23DC3PCDSC-M4</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdsc-binary-tree-implementation">
+      <data key="d0">binary tree implementation</data>
+      <data key="d1">23DC3PCDSC</data>
+      <data key="d2">23DC3PCDSC-M4</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdsc-binary-search-tree-operations-and-its">
+      <data key="d0">Binary Search Tree operations and its implementation</data>
+      <data key="d1">23DC3PCDSC</data>
+      <data key="d2">23DC3PCDSC-M4</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdsc-applications-of-trees">
+      <data key="d0">applications of trees</data>
+      <data key="d1">23DC3PCDSC</data>
+      <data key="d2">23DC3PCDSC-M4</data>
       <data key="d3" />
     </node>
     <node id="23dc3pcdsc-avl-trees">
@@ -188,16 +458,28 @@
       <data key="d2">23DC3PCDSC-M5</data>
       <data key="d3" />
     </node>
-    <node id="23dc3pcdbm-introduction-to-database-systems">
-      <data key="d0">Introduction to Database Systems</data>
-      <data key="d1">23DC3PCDBM</data>
-      <data key="d2">23DC3PCDBM-M1</data>
+    <node id="23dc3pcdsc-red-black-trees-definitions">
+      <data key="d0">Red- Black Trees – Definitions</data>
+      <data key="d1">23DC3PCDSC</data>
+      <data key="d2">23DC3PCDSC-M5</data>
       <data key="d3" />
     </node>
-    <node id="23dc3pcdbm-an-example">
-      <data key="d0">An Example</data>
-      <data key="d1">23DC3PCDBM</data>
-      <data key="d2">23DC3PCDBM-M1</data>
+    <node id="23dc3pcdsc-rotation-and-other-basic-operations">
+      <data key="d0">Rotation and other basic operations</data>
+      <data key="d1">23DC3PCDSC</data>
+      <data key="d2">23DC3PCDSC-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdsc-bengaluru-19-autonomous-institute">
+      <data key="d0">BENGALURU-19 Autonomous Institute</data>
+      <data key="d1">23DC3PCDSC</data>
+      <data key="d2">23DC3PCDSC-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdsc-fundamentals-of-data-structures-in-c-">
+      <data key="d0">Fundamentals of Data Structures in C Horowitz</data>
+      <data key="d1">23DC3PCDSC</data>
+      <data key="d2">23DC3PCDSC-M5</data>
       <data key="d3" />
     </node>
     <node id="23dc3pcdbm-characteristics-of-database-approach">
@@ -206,16 +488,52 @@
       <data key="d2">23DC3PCDBM-M1</data>
       <data key="d3" />
     </node>
-    <node id="23dc3pcdbm-entity-relation-model">
-      <data key="d0">Entity Relation Model</data>
+    <node id="23dc3pcdbm-advantages-of-using-dbms-approach">
+      <data key="d0">Advantages of using DBMS approach</data>
       <data key="d1">23DC3PCDBM</data>
-      <data key="d2">23DC3PCDBM-M2</data>
+      <data key="d2">23DC3PCDBM-M1</data>
       <data key="d3" />
     </node>
-    <node id="23dc3pcdbm-a-sample-database-application">
-      <data key="d0">a sample Database Application</data>
+    <node id="23dc3pcdbm-database-system-concepts-and-architec">
+      <data key="d0">Database System Concepts and Architecture</data>
       <data key="d1">23DC3PCDBM</data>
-      <data key="d2">23DC3PCDBM-M2</data>
+      <data key="d2">23DC3PCDBM-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdbm-data-models">
+      <data key="d0">Data models</data>
+      <data key="d1">23DC3PCDBM</data>
+      <data key="d2">23DC3PCDBM-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdbm-schemas-and-instances">
+      <data key="d0">Schemas and instances</data>
+      <data key="d1">23DC3PCDBM</data>
+      <data key="d2">23DC3PCDBM-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdbm-three-schema-architecture">
+      <data key="d0">Three schema architecture</data>
+      <data key="d1">23DC3PCDBM</data>
+      <data key="d2">23DC3PCDBM-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdbm-basic-retrieval-queries-in-sql">
+      <data key="d0">Basic retrieval queries in SQL</data>
+      <data key="d1">23DC3PCDBM</data>
+      <data key="d2">23DC3PCDBM-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdbm-delete-and-update-statements-in-sql">
+      <data key="d0">Delete and Update statements in SQL</data>
+      <data key="d1">23DC3PCDBM</data>
+      <data key="d2">23DC3PCDBM-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdbm-additional-features-of-sql">
+      <data key="d0">Additional features of SQL</data>
+      <data key="d1">23DC3PCDBM</data>
+      <data key="d2">23DC3PCDBM-M1</data>
       <data key="d3" />
     </node>
     <node id="23dc3pcdbm-entity-types">
@@ -224,10 +542,58 @@
       <data key="d2">23DC3PCDBM-M2</data>
       <data key="d3" />
     </node>
-    <node id="23dc3pcdbm-relation-algebra">
-      <data key="d0">Relation Algebra</data>
+    <node id="23dc3pcdbm-entity-sets">
+      <data key="d0">Entity Sets</data>
       <data key="d1">23DC3PCDBM</data>
-      <data key="d2">23DC3PCDBM-M3</data>
+      <data key="d2">23DC3PCDBM-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdbm-attributes-and-keys">
+      <data key="d0">Attributes and Keys</data>
+      <data key="d1">23DC3PCDBM</data>
+      <data key="d2">23DC3PCDBM-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdbm-relationship-types">
+      <data key="d0">Relationship Types</data>
+      <data key="d1">23DC3PCDBM</data>
+      <data key="d2">23DC3PCDBM-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdbm-relationship-sets">
+      <data key="d0">Relationship Sets</data>
+      <data key="d1">23DC3PCDBM</data>
+      <data key="d2">23DC3PCDBM-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdbm-roles-and-structural-constraints">
+      <data key="d0">Roles and Structural Constraints</data>
+      <data key="d1">23DC3PCDBM</data>
+      <data key="d2">23DC3PCDBM-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdbm-weak-entity-types">
+      <data key="d0">Weak Entity types</data>
+      <data key="d1">23DC3PCDBM</data>
+      <data key="d2">23DC3PCDBM-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdbm-refining-the-er-design">
+      <data key="d0">Refining the ER Design</data>
+      <data key="d1">23DC3PCDBM</data>
+      <data key="d2">23DC3PCDBM-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdbm-er-diagrams">
+      <data key="d0">ER Diagrams</data>
+      <data key="d1">23DC3PCDBM</data>
+      <data key="d2">23DC3PCDBM-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdbm-relationship-types-of-degree-higher-t">
+      <data key="d0">Relationship Types of Degree Higher than two</data>
+      <data key="d1">23DC3PCDBM</data>
+      <data key="d2">23DC3PCDBM-M2</data>
       <data key="d3" />
     </node>
     <node id="23dc3pcdbm-unary-relational-operations">
@@ -242,10 +608,52 @@
       <data key="d2">23DC3PCDBM-M3</data>
       <data key="d3" />
     </node>
-    <node id="23dc3pcdbm-transaction-processing-concepts">
-      <data key="d0">Transaction Processing Concepts</data>
+    <node id="23dc3pcdbm-relational-algebra-operations-from-se">
+      <data key="d0">Relational Algebra Operations from Set Theory</data>
       <data key="d1">23DC3PCDBM</data>
-      <data key="d2">23DC3PCDBM-M4</data>
+      <data key="d2">23DC3PCDBM-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdbm-binary-relational-operations">
+      <data key="d0">Binary Relational Operations</data>
+      <data key="d1">23DC3PCDBM</data>
+      <data key="d2">23DC3PCDBM-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdbm-join-and-division">
+      <data key="d0">JOIN and DIVISION</data>
+      <data key="d1">23DC3PCDBM</data>
+      <data key="d2">23DC3PCDBM-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdbm-additional-relational-operations">
+      <data key="d0">Additional Relational Operations</data>
+      <data key="d1">23DC3PCDBM</data>
+      <data key="d2">23DC3PCDBM-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdbm-examples-of-queries-in-relational-alg">
+      <data key="d0">Examples of Queries in Relational Algebra</data>
+      <data key="d1">23DC3PCDBM</data>
+      <data key="d2">23DC3PCDBM-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdbm-informal-design-guidelines-for-relati">
+      <data key="d0">Informal Design Guidelines for Relation Schemas</data>
+      <data key="d1">23DC3PCDBM</data>
+      <data key="d2">23DC3PCDBM-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdbm-functional-dependencies">
+      <data key="d0">Functional Dependencies</data>
+      <data key="d1">23DC3PCDBM</data>
+      <data key="d2">23DC3PCDBM-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdbm-normal-forms-based-on-primary-keys">
+      <data key="d0">Normal Forms Based on Primary Keys</data>
+      <data key="d1">23DC3PCDBM</data>
+      <data key="d2">23DC3PCDBM-M3</data>
       <data key="d3" />
     </node>
     <node id="23dc3pcdbm-introduction-to-transaction-processin">
@@ -260,10 +668,34 @@
       <data key="d2">23DC3PCDBM-M4</data>
       <data key="d3" />
     </node>
-    <node id="23dc3pcdbm-storage-systems">
-      <data key="d0">Storage Systems</data>
+    <node id="23dc3pcdbm-desirable-properties-of-transactions">
+      <data key="d0">Desirable Properties of Transactions</data>
       <data key="d1">23DC3PCDBM</data>
-      <data key="d2">23DC3PCDBM-M5</data>
+      <data key="d2">23DC3PCDBM-M4</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdbm-characterizing-schedules-based-on-rec">
+      <data key="d0">Characterizing Schedules Based on Recoverability</data>
+      <data key="d1">23DC3PCDBM</data>
+      <data key="d2">23DC3PCDBM-M4</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdbm-characterizing-schedules-based-on-ser">
+      <data key="d0">Characterizing Schedules Based on Serializability</data>
+      <data key="d1">23DC3PCDBM</data>
+      <data key="d2">23DC3PCDBM-M4</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdbm-transaction-support-in-sql">
+      <data key="d0">Transaction Support in SQL</data>
+      <data key="d1">23DC3PCDBM</data>
+      <data key="d2">23DC3PCDBM-M4</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdbm-two-phase-locking-techniques-for-conc">
+      <data key="d0">Two-Phase Locking Techniques for Concurrency Control</data>
+      <data key="d1">23DC3PCDBM</data>
+      <data key="d2">23DC3PCDBM-M4</data>
       <data key="d3" />
     </node>
     <node id="23dc3pcdbm-overview-of-physical-storage-media">
@@ -278,10 +710,52 @@
       <data key="d2">23DC3PCDBM-M5</data>
       <data key="d3" />
     </node>
-    <node id="23ai3pciai-introduction-to-ai">
-      <data key="d0">Introduction to AI</data>
-      <data key="d1">23AI3PCIAI</data>
-      <data key="d2">23AI3PCIAI-M1</data>
+    <node id="23dc3pcdbm-magnetic-disks">
+      <data key="d0">Magnetic Disks</data>
+      <data key="d1">23DC3PCDBM</data>
+      <data key="d2">23DC3PCDBM-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdbm-flash-memory">
+      <data key="d0">Flash Memory</data>
+      <data key="d1">23DC3PCDBM</data>
+      <data key="d2">23DC3PCDBM-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdbm-disk-block-access">
+      <data key="d0">Disk-Block Access</data>
+      <data key="d1">23DC3PCDBM</data>
+      <data key="d2">23DC3PCDBM-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdbm-ordered-indices">
+      <data key="d0">Ordered Indices</data>
+      <data key="d1">23DC3PCDBM</data>
+      <data key="d2">23DC3PCDBM-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdbm-b-tree-index-files">
+      <data key="d0">B+-Tree Index Files</data>
+      <data key="d1">23DC3PCDBM</data>
+      <data key="d2">23DC3PCDBM-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdbm-b-tree-extensions">
+      <data key="d0">B+-Tree Extensions</data>
+      <data key="d1">23DC3PCDBM</data>
+      <data key="d2">23DC3PCDBM-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdbm-hash-indices">
+      <data key="d0">Hash Indices</data>
+      <data key="d1">23DC3PCDBM</data>
+      <data key="d2">23DC3PCDBM-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc3pcdbm-multiple-key-access">
+      <data key="d0">Multiple-Key Access</data>
+      <data key="d1">23DC3PCDBM</data>
+      <data key="d2">23DC3PCDBM-M5</data>
       <data key="d3" />
     </node>
     <node id="23ai3pciai-foundations-of-artificial-intelligenc">
@@ -296,10 +770,52 @@
       <data key="d2">23AI3PCIAI-M1</data>
       <data key="d3" />
     </node>
-    <node id="23ai3pciai-heuristic-search-strategies">
-      <data key="d0">Heuristic Search Strategies</data>
+    <node id="23ai3pciai-intelligent-agents-agents-and-environ">
+      <data key="d0">Intelligent Agents – Agents and Environments</data>
       <data key="d1">23AI3PCIAI</data>
-      <data key="d2">23AI3PCIAI-M2</data>
+      <data key="d2">23AI3PCIAI-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23ai3pciai-concept-of-rationality">
+      <data key="d0">Concept of rationality</data>
+      <data key="d1">23AI3PCIAI</data>
+      <data key="d2">23AI3PCIAI-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23ai3pciai-problems-solving-agents">
+      <data key="d0">Problems solving Agents</data>
+      <data key="d1">23AI3PCIAI</data>
+      <data key="d2">23AI3PCIAI-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23ai3pciai-example-problems">
+      <data key="d0">Example problems</data>
+      <data key="d1">23AI3PCIAI</data>
+      <data key="d2">23AI3PCIAI-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23ai3pciai-searching-for-solutions">
+      <data key="d0">Searching for solutions</data>
+      <data key="d1">23AI3PCIAI</data>
+      <data key="d2">23AI3PCIAI-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23ai3pciai-uniformed-search-strategies-uniform-c">
+      <data key="d0">Uniformed Search strategies – Uniform cost search</data>
+      <data key="d1">23AI3PCIAI</data>
+      <data key="d2">23AI3PCIAI-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23ai3pciai-breadth-first-search">
+      <data key="d0">Breadth First Search</data>
+      <data key="d1">23AI3PCIAI</data>
+      <data key="d2">23AI3PCIAI-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23ai3pciai-depth-first-search">
+      <data key="d0">Depth First Search</data>
+      <data key="d1">23AI3PCIAI</data>
+      <data key="d2">23AI3PCIAI-M1</data>
       <data key="d3" />
     </node>
     <node id="23ai3pciai-best-first-search">
@@ -308,8 +824,20 @@
       <data key="d2">23AI3PCIAI-M2</data>
       <data key="d3" />
     </node>
-    <node id="23ai3pciai-a-algorithm">
-      <data key="d0">A* algorithm</data>
+    <node id="23ai3pciai-heuristic-functions-local-search-opti">
+      <data key="d0">Heuristic Functions Local Search &amp; Optimization</data>
+      <data key="d1">23AI3PCIAI</data>
+      <data key="d2">23AI3PCIAI-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23ai3pciai-hill-climbing">
+      <data key="d0">Hill Climbing</data>
+      <data key="d1">23AI3PCIAI</data>
+      <data key="d2">23AI3PCIAI-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23ai3pciai-genetic-algorithms">
+      <data key="d0">Genetic Algorithms</data>
       <data key="d1">23AI3PCIAI</data>
       <data key="d2">23AI3PCIAI-M2</data>
       <data key="d3" />
@@ -332,14 +860,20 @@
       <data key="d2">23AI3PCIAI-M3</data>
       <data key="d3" />
     </node>
-    <node id="23ai3pciai-logical-agents-knowledge-based-agents">
-      <data key="d0">Logical Agents - Knowledge–based agents</data>
+    <node id="23ai3pciai-stochastic-games">
+      <data key="d0">Stochastic games</data>
       <data key="d1">23AI3PCIAI</data>
-      <data key="d2">23AI3PCIAI-M4</data>
+      <data key="d2">23AI3PCIAI-M3</data>
       <data key="d3" />
     </node>
-    <node id="23ai3pciai-the-wumpus-world">
-      <data key="d0">The Wumpus world</data>
+    <node id="23ai3pciai-partially-observable-games">
+      <data key="d0">Partially observable games</data>
+      <data key="d1">23AI3PCIAI</data>
+      <data key="d2">23AI3PCIAI-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23ai3pciai-logical-agents-knowledge-based-agents">
+      <data key="d0">Logical Agents - Knowledge–based agents</data>
       <data key="d1">23AI3PCIAI</data>
       <data key="d2">23AI3PCIAI-M4</data>
       <data key="d3" />
@@ -348,6 +882,48 @@
       <data key="d0">Propositional logic</data>
       <data key="d1">23AI3PCIAI</data>
       <data key="d2">23AI3PCIAI-M4</data>
+      <data key="d3" />
+    </node>
+    <node id="23ai3pciai-reasoning-patterns-in-propositional-l">
+      <data key="d0">Reasoning patterns in Propositional Logic</data>
+      <data key="d1">23AI3PCIAI</data>
+      <data key="d2">23AI3PCIAI-M4</data>
+      <data key="d3" />
+    </node>
+    <node id="23ai3pciai-first-order-logic-representation-revi">
+      <data key="d0">First Order Logic - Representation Revisited</data>
+      <data key="d1">23AI3PCIAI</data>
+      <data key="d2">23AI3PCIAI-M4</data>
+      <data key="d3" />
+    </node>
+    <node id="23ai3pciai-syntax-and-semantics-of-first-order-l">
+      <data key="d0">Syntax and Semantics of First Order logic</data>
+      <data key="d1">23AI3PCIAI</data>
+      <data key="d2">23AI3PCIAI-M4</data>
+      <data key="d3" />
+    </node>
+    <node id="23ai3pciai-using-first-order-logic">
+      <data key="d0">Using First Order logic</data>
+      <data key="d1">23AI3PCIAI</data>
+      <data key="d2">23AI3PCIAI-M4</data>
+      <data key="d3" />
+    </node>
+    <node id="23ai3pciai-forward-chaining">
+      <data key="d0">Forward Chaining</data>
+      <data key="d1">23AI3PCIAI</data>
+      <data key="d2">23AI3PCIAI-M4</data>
+      <data key="d3" />
+    </node>
+    <node id="23ai3pciai-backward-chaining">
+      <data key="d0">Backward Chaining</data>
+      <data key="d1">23AI3PCIAI</data>
+      <data key="d2">23AI3PCIAI-M4</data>
+      <data key="d3" />
+    </node>
+    <node id="23ai3pciai-quantifying-uncertainty-acting-under-">
+      <data key="d0">Quantifying Uncertainty - Acting under Uncertainty</data>
+      <data key="d1">23AI3PCIAI</data>
+      <data key="d2">23AI3PCIAI-M5</data>
       <data key="d3" />
     </node>
     <node id="23ai3pciai-basic-probability-notation">
@@ -368,10 +944,22 @@
       <data key="d2">23AI3PCIAI-M5</data>
       <data key="d3" />
     </node>
-    <node id="23ds3pcfds-introduction-to-data-science">
-      <data key="d0">Introduction to Data Science</data>
-      <data key="d1">23DS3PCFDS</data>
-      <data key="d2">23DS3PCFDS-M1</data>
+    <node id="23ai3pciai-wumpus-world-revisited">
+      <data key="d0">Wumpus World Revisited</data>
+      <data key="d1">23AI3PCIAI</data>
+      <data key="d2">23AI3PCIAI-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23ai3pciai-bengaluru-19-autonomous-institute">
+      <data key="d0">BENGALURU-19 Autonomous Institute</data>
+      <data key="d1">23AI3PCIAI</data>
+      <data key="d2">23AI3PCIAI-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23ai3pciai-artificial-intelligence-stuart-j">
+      <data key="d0">Artificial Intelligence Stuart J</data>
+      <data key="d1">23AI3PCIAI</data>
+      <data key="d2">23AI3PCIAI-M5</data>
       <data key="d3" />
     </node>
     <node id="23ds3pcfds-describing-data-science">
@@ -380,16 +968,52 @@
       <data key="d2">23DS3PCFDS-M1</data>
       <data key="d3" />
     </node>
-    <node id="23ds3pcfds-the-data-science-venn-diagram">
-      <data key="d0">The data science Venn diagram</data>
+    <node id="23ds3pcfds-python-for-data-science">
+      <data key="d0">Python for Data Science</data>
       <data key="d1">23DS3PCFDS</data>
       <data key="d2">23DS3PCFDS-M1</data>
       <data key="d3" />
     </node>
-    <node id="23ds3pcfds-statistics-probability">
-      <data key="d0">Statistics &amp; Probability</data>
+    <node id="23ds3pcfds-data-science-case-studies-types-of-da">
+      <data key="d0">Data science case studies Types of Data</data>
       <data key="d1">23DS3PCFDS</data>
-      <data key="d2">23DS3PCFDS-M2</data>
+      <data key="d2">23DS3PCFDS-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds3pcfds-structured-versus-unstructured-data">
+      <data key="d0">structured versus unstructured data</data>
+      <data key="d1">23DS3PCFDS</data>
+      <data key="d2">23DS3PCFDS-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds3pcfds-quantitative-versus-qualitative-data">
+      <data key="d0">quantitative versus qualitative data</data>
+      <data key="d1">23DS3PCFDS</data>
+      <data key="d2">23DS3PCFDS-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds3pcfds-interval-and-ratio-total-information-">
+      <data key="d0">interval and ratio Total information awareness</data>
+      <data key="d1">23DS3PCFDS</data>
+      <data key="d2">23DS3PCFDS-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds3pcfds-bonferroni-s-principle">
+      <data key="d0">Bonferroni’s Principle</data>
+      <data key="d1">23DS3PCFDS</data>
+      <data key="d2">23DS3PCFDS-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds3pcfds-rhine-s-paradox">
+      <data key="d0">Rhine’s paradox</data>
+      <data key="d1">23DS3PCFDS</data>
+      <data key="d2">23DS3PCFDS-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds3pcfds-defining-research-goals">
+      <data key="d0">Defining research goals</data>
+      <data key="d1">23DS3PCFDS</data>
+      <data key="d2">23DS3PCFDS-M1</data>
       <data key="d3" />
     </node>
     <node id="23ds3pcfds-obtaining-data">
@@ -404,10 +1028,52 @@
       <data key="d2">23DS3PCFDS-M2</data>
       <data key="d3" />
     </node>
-    <node id="23ds3pcfds-correlation-analysis">
-      <data key="d0">Correlation Analysis</data>
+    <node id="23ds3pcfds-statistical-measures">
+      <data key="d0">Statistical measures</data>
       <data key="d1">23DS3PCFDS</data>
-      <data key="d2">23DS3PCFDS-M3</data>
+      <data key="d2">23DS3PCFDS-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds3pcfds-empirical-rule">
+      <data key="d0">empirical rule</data>
+      <data key="d1">23DS3PCFDS</data>
+      <data key="d2">23DS3PCFDS-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds3pcfds-points-estimates">
+      <data key="d0">Points estimates</data>
+      <data key="d1">23DS3PCFDS</data>
+      <data key="d2">23DS3PCFDS-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds3pcfds-sampling-distributions">
+      <data key="d0">Sampling distributions</data>
+      <data key="d1">23DS3PCFDS</data>
+      <data key="d2">23DS3PCFDS-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds3pcfds-confidence-intervals">
+      <data key="d0">Confidence intervals</data>
+      <data key="d1">23DS3PCFDS</data>
+      <data key="d2">23DS3PCFDS-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds3pcfds-hypothesis-tests">
+      <data key="d0">Hypothesis Tests</data>
+      <data key="d1">23DS3PCFDS</data>
+      <data key="d2">23DS3PCFDS-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds3pcfds-conducting-a-hypothesis-test">
+      <data key="d0">Conducting a hypothesis test</data>
+      <data key="d1">23DS3PCFDS</data>
+      <data key="d2">23DS3PCFDS-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds3pcfds-one-sample-t-tests">
+      <data key="d0">One sample t-tests</data>
+      <data key="d1">23DS3PCFDS</data>
+      <data key="d2">23DS3PCFDS-M2</data>
       <data key="d3" />
     </node>
     <node id="23ds3pcfds-types-of-correlation">
@@ -422,10 +1088,52 @@
       <data key="d2">23DS3PCFDS-M3</data>
       <data key="d3" />
     </node>
-    <node id="23ds3pcfds-dealing-with-missing-data">
-      <data key="d0">Dealing with missing data</data>
+    <node id="23ds3pcfds-regression-analysis">
+      <data key="d0">Regression Analysis</data>
       <data key="d1">23DS3PCFDS</data>
-      <data key="d2">23DS3PCFDS-M4</data>
+      <data key="d2">23DS3PCFDS-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds3pcfds-linear-regression">
+      <data key="d0">Linear Regression</data>
+      <data key="d1">23DS3PCFDS</data>
+      <data key="d2">23DS3PCFDS-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds3pcfds-simple-linear-regression">
+      <data key="d0">Simple Linear Regression</data>
+      <data key="d1">23DS3PCFDS</data>
+      <data key="d2">23DS3PCFDS-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds3pcfds-multilinear-regression-p-values">
+      <data key="d0">Multilinear Regression,p-values</data>
+      <data key="d1">23DS3PCFDS</data>
+      <data key="d2">23DS3PCFDS-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds3pcfds-logistic-regression">
+      <data key="d0">Logistic Regression</data>
+      <data key="d1">23DS3PCFDS</data>
+      <data key="d2">23DS3PCFDS-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds3pcfds-multinomial-logistic-regression">
+      <data key="d0">Multinomial logistic regression</data>
+      <data key="d1">23DS3PCFDS</data>
+      <data key="d2">23DS3PCFDS-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds3pcfds-time-series-model">
+      <data key="d0">Time-Series Model</data>
+      <data key="d1">23DS3PCFDS</data>
+      <data key="d2">23DS3PCFDS-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds3pcfds-receiver-operating-characteristic">
+      <data key="d0">Receiver Operating Characteristic</data>
+      <data key="d1">23DS3PCFDS</data>
+      <data key="d2">23DS3PCFDS-M3</data>
       <data key="d3" />
     </node>
     <node id="23ds3pcfds-single-and-multiple-data-imputation">
@@ -440,10 +1148,52 @@
       <data key="d2">23DS3PCFDS-M4</data>
       <data key="d3" />
     </node>
-    <node id="23ds3pcfds-data-analytics-on-text">
-      <data key="d0">Data Analytics on Text</data>
+    <node id="23ds3pcfds-monte-carlo-and-mcmc-simulations">
+      <data key="d0">Monte Carlo and MCMC simulations</data>
       <data key="d1">23DS3PCFDS</data>
-      <data key="d2">23DS3PCFDS-M5</data>
+      <data key="d2">23DS3PCFDS-M4</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds3pcfds-correcting-inconsistent-data">
+      <data key="d0">Correcting inconsistent data</data>
+      <data key="d1">23DS3PCFDS</data>
+      <data key="d2">23DS3PCFDS-M4</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds3pcfds-entity-resolution">
+      <data key="d0">Entity resolution</data>
+      <data key="d1">23DS3PCFDS</data>
+      <data key="d2">23DS3PCFDS-M4</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds3pcfds-pairwise-matching">
+      <data key="d0">Pairwise Matching</data>
+      <data key="d1">23DS3PCFDS</data>
+      <data key="d2">23DS3PCFDS-M4</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds3pcfds-fellegi-sunter-model-dimensionality-r">
+      <data key="d0">Fellegi-Sunter Model Dimensionality Reduction</data>
+      <data key="d1">23DS3PCFDS</data>
+      <data key="d2">23DS3PCFDS-M4</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds3pcfds-eigenvalues-and-eigenvectors-of-symme">
+      <data key="d0">Eigenvalues and Eigenvectors of Symmetric Matrices:Definitions</data>
+      <data key="d1">23DS3PCFDS</data>
+      <data key="d2">23DS3PCFDS-M4</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds3pcfds-computing-eigenvalues-and-eigenvector">
+      <data key="d0">Computing Eigenvalues and Eigenvectors</data>
+      <data key="d1">23DS3PCFDS</data>
+      <data key="d2">23DS3PCFDS-M4</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds3pcfds-finding-eigenpairs-by-power-iteration">
+      <data key="d0">Finding Eigenpairs by Power Iteration</data>
+      <data key="d1">23DS3PCFDS</data>
+      <data key="d2">23DS3PCFDS-M4</data>
       <data key="d3" />
     </node>
     <node id="23ds3pcfds-cleaning-and-parsing">
@@ -458,8 +1208,38 @@
       <data key="d2">23DS3PCFDS-M5</data>
       <data key="d3" />
     </node>
-    <node id="22cs3aefwd-a-introduction">
-      <data key="d0">A Introduction</data>
+    <node id="23ds3pcfds-part-of-speech-tagging">
+      <data key="d0">Part-of-Speech Tagging</data>
+      <data key="d1">23DS3PCFDS</data>
+      <data key="d2">23DS3PCFDS-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds3pcfds-text-analytics-pipeline">
+      <data key="d0">Text Analytics Pipeline</data>
+      <data key="d1">23DS3PCFDS</data>
+      <data key="d2">23DS3PCFDS-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds3pcfds-major-components-of-nlp">
+      <data key="d0">Major components of NLP</data>
+      <data key="d1">23DS3PCFDS</data>
+      <data key="d2">23DS3PCFDS-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds3pcfds-stages-of-nlp">
+      <data key="d0">stages of NLP</data>
+      <data key="d1">23DS3PCFDS</data>
+      <data key="d2">23DS3PCFDS-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds3pcfds-bengaluru-19-autonomous-institute">
+      <data key="d0">BENGALURU-19 Autonomous Institute</data>
+      <data key="d1">23DS3PCFDS</data>
+      <data key="d2">23DS3PCFDS-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="22cs3aefwd-integrate-with-databases-and-external">
+      <data key="d0">integrate with databases and external services</data>
       <data key="d1">22CS3AEFWD</data>
       <data key="d2">22CS3AEFWD-M1</data>
       <data key="d3" />
@@ -476,10 +1256,22 @@
       <data key="d2">22CS3AEFWD-M1</data>
       <data key="d3" />
     </node>
-    <node id="23dc4estoc-introduction-to-finite-automata">
-      <data key="d0">Introduction to Finite Automata</data>
-      <data key="d1">23DC4ESTOC</data>
-      <data key="d2">23DC4ESTOC-M1</data>
+    <node id="22cs3aefwd-during-class-lab-hours-as-per-the-all">
+      <data key="d0">during Class/Lab hours as per the allotment</data>
+      <data key="d1">22CS3AEFWD</data>
+      <data key="d2">22CS3AEFWD-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="22cs3aefwd-bengaluru-19-autonomous-institute">
+      <data key="d0">BENGALURU-19 Autonomous Institute</data>
+      <data key="d1">22CS3AEFWD</data>
+      <data key="d2">22CS3AEFWD-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="22cs3aefwd-innovative-solutions">
+      <data key="d0">innovative solutions</data>
+      <data key="d1">22CS3AEFWD</data>
+      <data key="d2">22CS3AEFWD-M1</data>
       <data key="d3" />
     </node>
     <node id="23dc4estoc-central-concepts-of-automata-theory">
@@ -494,10 +1286,28 @@
       <data key="d2">23DC4ESTOC-M1</data>
       <data key="d3" />
     </node>
-    <node id="23dc4estoc-regular-expressions-and-languages">
-      <data key="d0">Regular Expressions and Languages</data>
+    <node id="23dc4estoc-nondeterministic-finite-automata-nfa">
+      <data key="d0">Nondeterministic Finite Automata (NFA)</data>
       <data key="d1">23DC4ESTOC</data>
-      <data key="d2">23DC4ESTOC-M2</data>
+      <data key="d2">23DC4ESTOC-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4estoc-finite-automata-with-epsilon-transiti">
+      <data key="d0">Finite Automata with Epsilon Transition</data>
+      <data key="d1">23DC4ESTOC</data>
+      <data key="d2">23DC4ESTOC-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4estoc-np-problems-solvable-in-polynomial-ti">
+      <data key="d0">NP Problems solvable in Polynomial Time</data>
+      <data key="d1">23DC4ESTOC</data>
+      <data key="d2">23DC4ESTOC-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4estoc-satisfiability-problem">
+      <data key="d0">Satisfiability Problem</data>
+      <data key="d1">23DC4ESTOC</data>
+      <data key="d2">23DC4ESTOC-M1</data>
       <data key="d3" />
     </node>
     <node id="23dc4estoc-regular-expressions">
@@ -508,6 +1318,30 @@
     </node>
     <node id="23dc4estoc-finite-automata-and-regular-expressio">
       <data key="d0">Finite Automata and Regular Expressions</data>
+      <data key="d1">23DC4ESTOC</data>
+      <data key="d2">23DC4ESTOC-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4estoc-applications-of-regular-expressions">
+      <data key="d0">Applications of Regular Expressions</data>
+      <data key="d1">23DC4ESTOC</data>
+      <data key="d2">23DC4ESTOC-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4estoc-proving-languages-not-to-be-regular">
+      <data key="d0">Proving Languages Not to Be Regular</data>
+      <data key="d1">23DC4ESTOC</data>
+      <data key="d2">23DC4ESTOC-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4estoc-closure-properties-of-regular-languag">
+      <data key="d0">Closure Properties of Regular Languages</data>
+      <data key="d1">23DC4ESTOC</data>
+      <data key="d2">23DC4ESTOC-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4estoc-equivalence-and-minimization-of-autom">
+      <data key="d0">Equivalence and Minimization of Automata</data>
       <data key="d1">23DC4ESTOC</data>
       <data key="d2">23DC4ESTOC-M2</data>
       <data key="d3" />
@@ -530,10 +1364,46 @@
       <data key="d2">23DC4ESTOC-M3</data>
       <data key="d3" />
     </node>
-    <node id="23dc4estoc-pushdown-automata">
-      <data key="d0">Pushdown Automata</data>
+    <node id="23dc4estoc-ambiguity-in-grammars-and-languages">
+      <data key="d0">Ambiguity in Grammars and Languages</data>
       <data key="d1">23DC4ESTOC</data>
-      <data key="d2">23DC4ESTOC-M4</data>
+      <data key="d2">23DC4ESTOC-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4estoc-eliminating-useless-symbols">
+      <data key="d0">Eliminating Useless Symbols</data>
+      <data key="d1">23DC4ESTOC</data>
+      <data key="d2">23DC4ESTOC-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4estoc-computing-the-generating-and-reachabl">
+      <data key="d0">Computing the Generating and Reachable Symbols</data>
+      <data key="d1">23DC4ESTOC</data>
+      <data key="d2">23DC4ESTOC-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4estoc-eliminating-epsilon-productions">
+      <data key="d0">Eliminating Epsilon Productions</data>
+      <data key="d1">23DC4ESTOC</data>
+      <data key="d2">23DC4ESTOC-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4estoc-eliminating-unit-productions">
+      <data key="d0">Eliminating Unit Productions</data>
+      <data key="d1">23DC4ESTOC</data>
+      <data key="d2">23DC4ESTOC-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4estoc-chomsky-normal-form">
+      <data key="d0">Chomsky Normal Form</data>
+      <data key="d1">23DC4ESTOC</data>
+      <data key="d2">23DC4ESTOC-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4estoc-greibach-normal-form">
+      <data key="d0">Greibach Normal form</data>
+      <data key="d1">23DC4ESTOC</data>
+      <data key="d2">23DC4ESTOC-M3</data>
       <data key="d3" />
     </node>
     <node id="23dc4estoc-definition-of-the-pushdown-automaton">
@@ -542,16 +1412,22 @@
       <data key="d2">23DC4ESTOC-M4</data>
       <data key="d3" />
     </node>
-    <node id="23dc4estoc-the-languages-of-a-pda">
-      <data key="d0">The Languages of a PDA</data>
+    <node id="23dc4estoc-equivalence-of-pda-s-and-cfg-s">
+      <data key="d0">Equivalence of PDA’s and CFG’s</data>
       <data key="d1">23DC4ESTOC</data>
       <data key="d2">23DC4ESTOC-M4</data>
       <data key="d3" />
     </node>
-    <node id="23dc4estoc-introduction-to-turing-machine">
-      <data key="d0">Introduction to Turing Machine</data>
+    <node id="23dc4estoc-deterministic-pushdown-automata">
+      <data key="d0">Deterministic Pushdown Automata</data>
       <data key="d1">23DC4ESTOC</data>
-      <data key="d2">23DC4ESTOC-M5</data>
+      <data key="d2">23DC4ESTOC-M4</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4estoc-closure-properties-of-context-free-la">
+      <data key="d0">Closure Properties of Context Free Languages</data>
+      <data key="d1">23DC4ESTOC</data>
+      <data key="d2">23DC4ESTOC-M4</data>
       <data key="d3" />
     </node>
     <node id="23dc4estoc-problems-that-computers-cannot-solve">
@@ -560,16 +1436,58 @@
       <data key="d2">23DC4ESTOC-M5</data>
       <data key="d3" />
     </node>
-    <node id="23dc4estoc-the-turing-machine">
-      <data key="d0">The Turing Machine</data>
+    <node id="23dc4estoc-programming-techniques-for-turing-mac">
+      <data key="d0">Programming Techniques for Turing Machines</data>
       <data key="d1">23DC4ESTOC</data>
       <data key="d2">23DC4ESTOC-M5</data>
       <data key="d3" />
     </node>
-    <node id="23dc4pcops-introduction-to-operating-systems">
-      <data key="d0">Introduction to Operating Systems</data>
-      <data key="d1">23DC4PCOPS</data>
-      <data key="d2">23DC4PCOPS-M1</data>
+    <node id="23dc4estoc-extensions-to-the-basic-turing-machin">
+      <data key="d0">Extensions to the Basic Turing Machine</data>
+      <data key="d1">23DC4ESTOC</data>
+      <data key="d2">23DC4ESTOC-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4estoc-restricted-turing-machines">
+      <data key="d0">Restricted Turing Machines</data>
+      <data key="d1">23DC4ESTOC</data>
+      <data key="d2">23DC4ESTOC-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4estoc-turing-machines-and-computers">
+      <data key="d0">Turing Machines and Computers</data>
+      <data key="d1">23DC4ESTOC</data>
+      <data key="d2">23DC4ESTOC-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4estoc-definition-of-post-correspondence-pro">
+      <data key="d0">Definition of Post Correspondence Problem</data>
+      <data key="d1">23DC4ESTOC</data>
+      <data key="d2">23DC4ESTOC-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4estoc-introduction-to-automata-theory">
+      <data key="d0">Introduction to Automata Theory</data>
+      <data key="d1">23DC4ESTOC</data>
+      <data key="d2">23DC4ESTOC-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4estoc-languages-and-computation-john-e">
+      <data key="d0">Languages and Computation John E</data>
+      <data key="d1">23DC4ESTOC</data>
+      <data key="d2">23DC4ESTOC-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4estoc-hop-croft">
+      <data key="d0">Hop croft</data>
+      <data key="d1">23DC4ESTOC</data>
+      <data key="d2">23DC4ESTOC-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4estoc-rajeev-motwani">
+      <data key="d0">Rajeev Motwani</data>
+      <data key="d1">23DC4ESTOC</data>
+      <data key="d2">23DC4ESTOC-M5</data>
       <data key="d3" />
     </node>
     <node id="23dc4pcops-what-operating-systems-do">
@@ -580,6 +1498,54 @@
     </node>
     <node id="23dc4pcops-operating-system-operations">
       <data key="d0">Operating System operations</data>
+      <data key="d1">23DC4PCOPS</data>
+      <data key="d2">23DC4PCOPS-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcops-process-management">
+      <data key="d0">Process management</data>
+      <data key="d1">23DC4PCOPS</data>
+      <data key="d2">23DC4PCOPS-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcops-memory-management">
+      <data key="d0">Memory management</data>
+      <data key="d1">23DC4PCOPS</data>
+      <data key="d2">23DC4PCOPS-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcops-storage-management">
+      <data key="d0">Storage management</data>
+      <data key="d1">23DC4PCOPS</data>
+      <data key="d2">23DC4PCOPS-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcops-protection-and-security-system-struct">
+      <data key="d0">Protection and security System Structures</data>
+      <data key="d1">23DC4PCOPS</data>
+      <data key="d2">23DC4PCOPS-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcops-operating-system-services">
+      <data key="d0">Operating System Services</data>
+      <data key="d1">23DC4PCOPS</data>
+      <data key="d2">23DC4PCOPS-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcops-system-calls">
+      <data key="d0">System calls</data>
+      <data key="d1">23DC4PCOPS</data>
+      <data key="d2">23DC4PCOPS-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcops-operating-system-design-and-implement">
+      <data key="d0">Operating System design and implementation</data>
+      <data key="d1">23DC4PCOPS</data>
+      <data key="d2">23DC4PCOPS-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcops-operating-system-structure">
+      <data key="d0">Operating System structure</data>
       <data key="d1">23DC4PCOPS</data>
       <data key="d2">23DC4PCOPS-M1</data>
       <data key="d3" />
@@ -602,6 +1568,48 @@
       <data key="d2">23DC4PCOPS-M2</data>
       <data key="d3" />
     </node>
+    <node id="23dc4pcops-inter-process-communication">
+      <data key="d0">Inter-process Communication</data>
+      <data key="d1">23DC4PCOPS</data>
+      <data key="d2">23DC4PCOPS-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcops-multi-core-programming">
+      <data key="d0">Multi-core Programming</data>
+      <data key="d1">23DC4PCOPS</data>
+      <data key="d2">23DC4PCOPS-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcops-multithreading-models">
+      <data key="d0">Multithreading Models</data>
+      <data key="d1">23DC4PCOPS</data>
+      <data key="d2">23DC4PCOPS-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcops-implicit-threading">
+      <data key="d0">Implicit Threading</data>
+      <data key="d1">23DC4PCOPS</data>
+      <data key="d2">23DC4PCOPS-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcops-threading-issues">
+      <data key="d0">Threading Issues</data>
+      <data key="d1">23DC4PCOPS</data>
+      <data key="d2">23DC4PCOPS-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcops-process-synchronization-background">
+      <data key="d0">Process Synchronization-Background</data>
+      <data key="d1">23DC4PCOPS</data>
+      <data key="d2">23DC4PCOPS-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcops-synchronization-hardware">
+      <data key="d0">Synchronization hardware</data>
+      <data key="d1">23DC4PCOPS</data>
+      <data key="d2">23DC4PCOPS-M2</data>
+      <data key="d3" />
+    </node>
     <node id="23dc4pcops-cpu-scheduling-basic-concepts">
       <data key="d0">CPU Scheduling- Basic concepts</data>
       <data key="d1">23DC4PCOPS</data>
@@ -620,10 +1628,46 @@
       <data key="d2">23DC4PCOPS-M3</data>
       <data key="d3" />
     </node>
-    <node id="23dc4pcops-memory-management-strategies">
-      <data key="d0">Memory Management Strategies</data>
+    <node id="23dc4pcops-multiple-processor-scheduling">
+      <data key="d0">Multiple-Processor scheduling</data>
       <data key="d1">23DC4PCOPS</data>
-      <data key="d2">23DC4PCOPS-M4</data>
+      <data key="d2">23DC4PCOPS-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcops-system-model">
+      <data key="d0">System Model</data>
+      <data key="d1">23DC4PCOPS</data>
+      <data key="d2">23DC4PCOPS-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcops-deadlock-characterization">
+      <data key="d0">Deadlock characterization</data>
+      <data key="d1">23DC4PCOPS</data>
+      <data key="d2">23DC4PCOPS-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcops-methods-for-handling-deadlocks">
+      <data key="d0">Methods for handling deadlocks</data>
+      <data key="d1">23DC4PCOPS</data>
+      <data key="d2">23DC4PCOPS-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcops-deadlock-prevention">
+      <data key="d0">Deadlock prevention</data>
+      <data key="d1">23DC4PCOPS</data>
+      <data key="d2">23DC4PCOPS-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcops-deadlock-avoidance">
+      <data key="d0">Deadlock avoidance</data>
+      <data key="d1">23DC4PCOPS</data>
+      <data key="d2">23DC4PCOPS-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcops-deadlock-detection-and-recovery-from-">
+      <data key="d0">Deadlock detection and recovery from deadlock</data>
+      <data key="d1">23DC4PCOPS</data>
+      <data key="d2">23DC4PCOPS-M3</data>
       <data key="d3" />
     </node>
     <node id="23dc4pcops-contiguous-memory-allocation">
@@ -638,10 +1682,22 @@
       <data key="d2">23DC4PCOPS-M4</data>
       <data key="d3" />
     </node>
-    <node id="23dc4pcops-virtual-machines">
-      <data key="d0">Virtual Machines</data>
+    <node id="23dc4pcops-virtual-memory-management-background">
+      <data key="d0">Virtual Memory Management- Background</data>
       <data key="d1">23DC4PCOPS</data>
-      <data key="d2">23DC4PCOPS-M5</data>
+      <data key="d2">23DC4PCOPS-M4</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcops-demand-paging">
+      <data key="d0">Demand paging</data>
+      <data key="d1">23DC4PCOPS</data>
+      <data key="d2">23DC4PCOPS-M4</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcops-page-replacement">
+      <data key="d0">Page replacement</data>
+      <data key="d1">23DC4PCOPS</data>
+      <data key="d2">23DC4PCOPS-M4</data>
       <data key="d3" />
     </node>
     <node id="23dc4pcops-benefits-and-features">
@@ -652,6 +1708,48 @@
     </node>
     <node id="23dc4pcops-building-blocks">
       <data key="d0">Building Blocks</data>
+      <data key="d1">23DC4PCOPS</data>
+      <data key="d2">23DC4PCOPS-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcops-types-of-virtual-machines-and-their-i">
+      <data key="d0">Types of Virtual Machines and their implementations</data>
+      <data key="d1">23DC4PCOPS</data>
+      <data key="d2">23DC4PCOPS-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcops-virtualization-and-operating-system-c">
+      <data key="d0">Virtualization and Operating System Components</data>
+      <data key="d1">23DC4PCOPS</data>
+      <data key="d2">23DC4PCOPS-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcops-protection-rings-case-study">
+      <data key="d0">Protection Rings Case Study</data>
+      <data key="d1">23DC4PCOPS</data>
+      <data key="d2">23DC4PCOPS-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcops-operating-system-concepts-abraham-sil">
+      <data key="d0">Operating System Concepts Abraham Silberschatz</data>
+      <data key="d1">23DC4PCOPS</data>
+      <data key="d2">23DC4PCOPS-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcops-bengaluru-19-autonomous-institute">
+      <data key="d0">BENGALURU-19 Autonomous Institute</data>
+      <data key="d1">23DC4PCOPS</data>
+      <data key="d2">23DC4PCOPS-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcops-greg-gagne-2">
+      <data key="d0">Greg Gagne 2</data>
+      <data key="d1">23DC4PCOPS</data>
+      <data key="d2">23DC4PCOPS-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcops-operating-system">
+      <data key="d0">Operating System</data>
       <data key="d1">23DC4PCOPS</data>
       <data key="d2">23DC4PCOPS-M5</data>
       <data key="d3" />
@@ -674,10 +1772,40 @@
       <data key="d2">23DS4PCCON-M1</data>
       <data key="d3" />
     </node>
-    <node id="23ds4pccon-data-link-layer">
-      <data key="d0">Data Link Layer</data>
+    <node id="23ds4pccon-protocol-layering">
+      <data key="d0">Protocol Layering</data>
       <data key="d1">23DS4PCCON</data>
-      <data key="d2">23DS4PCCON-M2</data>
+      <data key="d2">23DS4PCCON-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4pccon-reference-models">
+      <data key="d0">Reference Models</data>
+      <data key="d1">23DS4PCCON</data>
+      <data key="d2">23DS4PCCON-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4pccon-physical-layer">
+      <data key="d0">Physical Layer</data>
+      <data key="d1">23DS4PCCON</data>
+      <data key="d2">23DS4PCCON-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4pccon-data-and-signals-digital-transmission">
+      <data key="d0">Data and signals Digital Transmission</data>
+      <data key="d1">23DS4PCCON</data>
+      <data key="d2">23DS4PCCON-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4pccon-circuit-switched-networks">
+      <data key="d0">Circuit Switched Networks</data>
+      <data key="d1">23DS4PCCON</data>
+      <data key="d2">23DS4PCCON-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4pccon-packet-switching">
+      <data key="d0">Packet Switching</data>
+      <data key="d1">23DS4PCCON</data>
+      <data key="d2">23DS4PCCON-M1</data>
       <data key="d3" />
     </node>
     <node id="23ds4pccon-link-layer-addressing">
@@ -692,10 +1820,40 @@
       <data key="d2">23DS4PCCON-M2</data>
       <data key="d3" />
     </node>
-    <node id="23ds4pccon-network-layer">
-      <data key="d0">Network Layer</data>
+    <node id="23ds4pccon-block-coding">
+      <data key="d0">Block Coding</data>
       <data key="d1">23DS4PCCON</data>
-      <data key="d2">23DS4PCCON-M3</data>
+      <data key="d2">23DS4PCCON-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4pccon-cyclic-codes">
+      <data key="d0">Cyclic Codes</data>
+      <data key="d1">23DS4PCCON</data>
+      <data key="d2">23DS4PCCON-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4pccon-data-link-control">
+      <data key="d0">Data Link Control</data>
+      <data key="d1">23DS4PCCON</data>
+      <data key="d2">23DS4PCCON-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4pccon-dlc-services">
+      <data key="d0">DLC Services</data>
+      <data key="d1">23DS4PCCON</data>
+      <data key="d2">23DS4PCCON-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4pccon-data-link-layer-protocols">
+      <data key="d0">Data-Link Layer Protocols</data>
+      <data key="d1">23DS4PCCON</data>
+      <data key="d2">23DS4PCCON-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4pccon-media-access-control">
+      <data key="d0">Media Access Control</data>
+      <data key="d1">23DS4PCCON</data>
+      <data key="d2">23DS4PCCON-M2</data>
       <data key="d3" />
     </node>
     <node id="23ds4pccon-network-layer-services">
@@ -704,16 +1862,52 @@
       <data key="d2">23DS4PCCON-M3</data>
       <data key="d3" />
     </node>
-    <node id="23ds4pccon-packet-switching">
-      <data key="d0">Packet Switching</data>
+    <node id="23ds4pccon-network-layer-performance">
+      <data key="d0">Network Layer Performance</data>
       <data key="d1">23DS4PCCON</data>
       <data key="d2">23DS4PCCON-M3</data>
       <data key="d3" />
     </node>
-    <node id="23ds4pccon-transport-layer">
-      <data key="d0">Transport Layer</data>
+    <node id="23ds4pccon-ipv4-addresses">
+      <data key="d0">IPV4 Addresses</data>
       <data key="d1">23DS4PCCON</data>
-      <data key="d2">23DS4PCCON-M4</data>
+      <data key="d2">23DS4PCCON-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4pccon-network-layer-protocols">
+      <data key="d0">Network Layer Protocols</data>
+      <data key="d1">23DS4PCCON</data>
+      <data key="d2">23DS4PCCON-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4pccon-internet-protocol">
+      <data key="d0">Internet Protocol</data>
+      <data key="d1">23DS4PCCON</data>
+      <data key="d2">23DS4PCCON-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4pccon-unicast-routing">
+      <data key="d0">Unicast Routing</data>
+      <data key="d1">23DS4PCCON</data>
+      <data key="d2">23DS4PCCON-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4pccon-routing-algorithms">
+      <data key="d0">Routing algorithms</data>
+      <data key="d1">23DS4PCCON</data>
+      <data key="d2">23DS4PCCON-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4pccon-unicast-routing-protocols">
+      <data key="d0">Unicast routing protocols</data>
+      <data key="d1">23DS4PCCON</data>
+      <data key="d2">23DS4PCCON-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4pccon-internet-structure">
+      <data key="d0">Internet Structure</data>
+      <data key="d1">23DS4PCCON</data>
+      <data key="d2">23DS4PCCON-M3</data>
       <data key="d3" />
     </node>
     <node id="23ds4pccon-transport-layer-protocols">
@@ -728,10 +1922,10 @@
       <data key="d2">23DS4PCCON-M4</data>
       <data key="d3" />
     </node>
-    <node id="23ds4pccon-application-layer">
-      <data key="d0">Application Layer</data>
+    <node id="23ds4pccon-transmission-control-protocol">
+      <data key="d0">Transmission Control Protocol</data>
       <data key="d1">23DS4PCCON</data>
-      <data key="d2">23DS4PCCON-M5</data>
+      <data key="d2">23DS4PCCON-M4</data>
       <data key="d3" />
     </node>
     <node id="23ds4pccon-standard-client-server-protocols">
@@ -746,10 +1940,22 @@
       <data key="d2">23DS4PCCON-M5</data>
       <data key="d3" />
     </node>
-    <node id="23ds4pcmlg-machine-learning-landscape">
-      <data key="d0">Machine Learning Landscape</data>
-      <data key="d1">23DS4PCMLG</data>
-      <data key="d2">23DS4PCMLG-M1</data>
+    <node id="23ds4pccon-computer-networks-andrew-s">
+      <data key="d0">Computer Networks Andrew S</data>
+      <data key="d1">23DS4PCCON</data>
+      <data key="d2">23DS4PCCON-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4pccon-david-j">
+      <data key="d0">David J</data>
+      <data key="d1">23DS4PCCON</data>
+      <data key="d2">23DS4PCCON-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4pccon-peterson-and-bruce-s">
+      <data key="d0">Peterson and Bruce S</data>
+      <data key="d1">23DS4PCCON</data>
+      <data key="d2">23DS4PCCON-M5</data>
       <data key="d3" />
     </node>
     <node id="23ds4pcmlg-types-of-machine-learning">
@@ -764,10 +1970,46 @@
       <data key="d2">23DS4PCMLG-M1</data>
       <data key="d3" />
     </node>
-    <node id="23ds4pcmlg-support-vector-machines">
-      <data key="d0">Support Vector Machines</data>
+    <node id="23ds4pcmlg-testing-and-validating">
+      <data key="d0">Testing and Validating</data>
       <data key="d1">23DS4PCMLG</data>
-      <data key="d2">23DS4PCMLG-M2</data>
+      <data key="d2">23DS4PCMLG-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4pcmlg-supervised-learning-decision-tree-lea">
+      <data key="d0">Supervised Learning Decision Tree Learning</data>
+      <data key="d1">23DS4PCMLG</data>
+      <data key="d2">23DS4PCMLG-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4pcmlg-decision-tree-representation">
+      <data key="d0">Decision tree representation</data>
+      <data key="d1">23DS4PCMLG</data>
+      <data key="d2">23DS4PCMLG-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4pcmlg-appropriate-problems-for-decision-tre">
+      <data key="d0">Appropriate problems for decision tree learning</data>
+      <data key="d1">23DS4PCMLG</data>
+      <data key="d2">23DS4PCMLG-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4pcmlg-basic-decision-tree-learning-algorith">
+      <data key="d0">Basic decision tree learning algorithm</data>
+      <data key="d1">23DS4PCMLG</data>
+      <data key="d2">23DS4PCMLG-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4pcmlg-issues-in-decision-tree-learning">
+      <data key="d0">Issues in Decision tree learning</data>
+      <data key="d1">23DS4PCMLG</data>
+      <data key="d2">23DS4PCMLG-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4pcmlg-cart-training-algorithm">
+      <data key="d0">CART Training algorithm</data>
+      <data key="d1">23DS4PCMLG</data>
+      <data key="d2">23DS4PCMLG-M1</data>
       <data key="d3" />
     </node>
     <node id="23ds4pcmlg-linear-svm">
@@ -782,10 +2024,28 @@
       <data key="d2">23DS4PCMLG-M2</data>
       <data key="d3" />
     </node>
-    <node id="23ds4pcmlg-probabilistic-learning-bayesian-learn">
-      <data key="d0">Probabilistic Learning Bayesian Learning</data>
+    <node id="23ds4pcmlg-svm-regression">
+      <data key="d0">SVM Regression</data>
       <data key="d1">23DS4PCMLG</data>
-      <data key="d2">23DS4PCMLG-M3</data>
+      <data key="d2">23DS4PCMLG-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4pcmlg-under-the-hood">
+      <data key="d0">Under the Hood</data>
+      <data key="d1">23DS4PCMLG</data>
+      <data key="d2">23DS4PCMLG-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4pcmlg-instance-based-learning">
+      <data key="d0">Instance Based Learning</data>
+      <data key="d1">23DS4PCMLG</data>
+      <data key="d2">23DS4PCMLG-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4pcmlg-k-nearest-neighbor-learning">
+      <data key="d0">k-Nearest Neighbor learning</data>
+      <data key="d1">23DS4PCMLG</data>
+      <data key="d2">23DS4PCMLG-M2</data>
       <data key="d3" />
     </node>
     <node id="23ds4pcmlg-bayes-theorem-and-concept-learning">
@@ -800,10 +2060,40 @@
       <data key="d2">23DS4PCMLG-M3</data>
       <data key="d3" />
     </node>
-    <node id="23ds4pcmlg-ensemble-learning-and-random-forests">
-      <data key="d0">Ensemble Learning and Random Forests</data>
+    <node id="23ds4pcmlg-minimum-description-length-principle">
+      <data key="d0">Minimum Description Length Principle</data>
       <data key="d1">23DS4PCMLG</data>
-      <data key="d2">23DS4PCMLG-M4</data>
+      <data key="d2">23DS4PCMLG-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4pcmlg-bayes-optimal-classifier">
+      <data key="d0">Bayes Optimal Classifier</data>
+      <data key="d1">23DS4PCMLG</data>
+      <data key="d2">23DS4PCMLG-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4pcmlg-gibbs-algorithm">
+      <data key="d0">Gibbs Algorithm</data>
+      <data key="d1">23DS4PCMLG</data>
+      <data key="d2">23DS4PCMLG-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4pcmlg-na-ve-bayes-classifier">
+      <data key="d0">Naïve Bayes Classifier</data>
+      <data key="d1">23DS4PCMLG</data>
+      <data key="d2">23DS4PCMLG-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4pcmlg-bayesian-belief-network">
+      <data key="d0">Bayesian Belief Network</data>
+      <data key="d1">23DS4PCMLG</data>
+      <data key="d2">23DS4PCMLG-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4pcmlg-em-algorithm">
+      <data key="d0">EM Algorithm</data>
+      <data key="d1">23DS4PCMLG</data>
+      <data key="d2">23DS4PCMLG-M3</data>
       <data key="d3" />
     </node>
     <node id="23ds4pcmlg-voting-classifiers">
@@ -816,6 +2106,24 @@
       <data key="d0">Bagging and Pasting</data>
       <data key="d1">23DS4PCMLG</data>
       <data key="d2">23DS4PCMLG-M4</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4pcmlg-random-patches-and-random-subspaces">
+      <data key="d0">Random Patches and Random Subspaces</data>
+      <data key="d1">23DS4PCMLG</data>
+      <data key="d2">23DS4PCMLG-M4</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4pcmlg-random-forests">
+      <data key="d0">Random Forests</data>
+      <data key="d1">23DS4PCMLG</data>
+      <data key="d2">23DS4PCMLG-M4</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4pcmlg-unsupervised-learning-techniques-clus">
+      <data key="d0">Unsupervised Learning Techniques Clustering – Kmeans</data>
+      <data key="d1">23DS4PCMLG</data>
+      <data key="d2">23DS4PCMLG-M5</data>
       <data key="d3" />
     </node>
     <node id="23ds4pcmlg-other-clustering-algorithms">
@@ -832,6 +2140,36 @@
     </node>
     <node id="23ds4pcmlg-selecting-clustering">
       <data key="d0">Selecting Clustering</data>
+      <data key="d1">23DS4PCMLG</data>
+      <data key="d2">23DS4PCMLG-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4pcmlg-bayesian-gaussian-mixture-models">
+      <data key="d0">Bayesian Gaussian Mixture Models</data>
+      <data key="d1">23DS4PCMLG</data>
+      <data key="d2">23DS4PCMLG-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4pcmlg-markov-decision-process">
+      <data key="d0">Markov Decision Process</data>
+      <data key="d1">23DS4PCMLG</data>
+      <data key="d2">23DS4PCMLG-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4pcmlg-learning-task">
+      <data key="d0">Learning Task</data>
+      <data key="d1">23DS4PCMLG</data>
+      <data key="d2">23DS4PCMLG-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4pcmlg-machine-learning-tom-m">
+      <data key="d0">Machine Learning Tom M</data>
+      <data key="d1">23DS4PCMLG</data>
+      <data key="d2">23DS4PCMLG-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4pcmlg-bengaluru-19-autonomous-institute">
+      <data key="d0">BENGALURU-19 Autonomous Institute</data>
       <data key="d1">23DS4PCMLG</data>
       <data key="d2">23DS4PCMLG-M5</data>
       <data key="d3" />
@@ -854,6 +2192,24 @@
       <data key="d2">23DC4PCDAA-M1</data>
       <data key="d3" />
     </node>
+    <node id="23dc4pcdaa-asymptotic-notations-and-basic-effici">
+      <data key="d0">Asymptotic Notations and Basic Efficiency Classes</data>
+      <data key="d1">23DC4PCDAA</data>
+      <data key="d2">23DC4PCDAA-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcdaa-mathematical-analysis-of-non-recursiv">
+      <data key="d0">Mathematical Analysis of Non Recursive Algorithm</data>
+      <data key="d1">23DC4PCDAA</data>
+      <data key="d2">23DC4PCDAA-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcdaa-mathematical-analysis-of-recursive-al">
+      <data key="d0">Mathematical Analysis of Recursive Algorithms</data>
+      <data key="d1">23DC4PCDAA</data>
+      <data key="d2">23DC4PCDAA-M1</data>
+      <data key="d3" />
+    </node>
     <node id="23dc4pcdaa-string-matching">
       <data key="d0">String Matching</data>
       <data key="d1">23DC4PCDAA</data>
@@ -868,6 +2224,48 @@
     </node>
     <node id="23dc4pcdaa-knapsack-problem">
       <data key="d0">Knapsack Problem</data>
+      <data key="d1">23DC4PCDAA</data>
+      <data key="d2">23DC4PCDAA-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcdaa-assignment-problem">
+      <data key="d0">Assignment Problem</data>
+      <data key="d1">23DC4PCDAA</data>
+      <data key="d2">23DC4PCDAA-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcdaa-depth-first-search-and-breadth-firsts">
+      <data key="d0">Depth-First Search and Breadth- FirstSearch</data>
+      <data key="d1">23DC4PCDAA</data>
+      <data key="d2">23DC4PCDAA-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcdaa-topological-sorting">
+      <data key="d0">Topological Sorting</data>
+      <data key="d1">23DC4PCDAA</data>
+      <data key="d2">23DC4PCDAA-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcdaa-algorithms-for-generating-combinatori">
+      <data key="d0">Algorithms for Generating Combinatorial Objects</data>
+      <data key="d1">23DC4PCDAA</data>
+      <data key="d2">23DC4PCDAA-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcdaa-generating-permutations">
+      <data key="d0">Generating Permutations</data>
+      <data key="d1">23DC4PCDAA</data>
+      <data key="d2">23DC4PCDAA-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcdaa-decrease-by-a-constant-factor-algorit">
+      <data key="d0">Decrease by-a- Constant-Factor Algorithms</data>
+      <data key="d1">23DC4PCDAA</data>
+      <data key="d2">23DC4PCDAA-M2</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcdaa-binary-search">
+      <data key="d0">Binary Search</data>
       <data key="d1">23DC4PCDAA</data>
       <data key="d2">23DC4PCDAA-M2</data>
       <data key="d3" />
@@ -890,10 +2288,22 @@
       <data key="d2">23DC4PCDAA-M3</data>
       <data key="d3" />
     </node>
-    <node id="23dc4pcdaa-dynamic-programming">
-      <data key="d0">Dynamic Programming</data>
+    <node id="23dc4pcdaa-space-and-time-tradeoffs">
+      <data key="d0">Space and Time Tradeoffs</data>
       <data key="d1">23DC4PCDAA</data>
-      <data key="d2">23DC4PCDAA-M4</data>
+      <data key="d2">23DC4PCDAA-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcdaa-horspool-algorithm">
+      <data key="d0">Horspool Algorithm</data>
+      <data key="d1">23DC4PCDAA</data>
+      <data key="d2">23DC4PCDAA-M3</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcdaa-boyer-moore-algorithm">
+      <data key="d0">Boyer-Moore Algorithm</data>
+      <data key="d1">23DC4PCDAA</data>
+      <data key="d2">23DC4PCDAA-M3</data>
       <data key="d3" />
     </node>
     <node id="23dc4pcdaa-coin-problem">
@@ -902,8 +2312,32 @@
       <data key="d2">23DC4PCDAA-M4</data>
       <data key="d3" />
     </node>
-    <node id="23dc4pcdaa-the-knapsack-problem">
-      <data key="d0">The Knapsack Problem</data>
+    <node id="23dc4pcdaa-warshall-s-and-floyd-s-algorithms">
+      <data key="d0">Warshall’s and Floyd’s Algorithms</data>
+      <data key="d1">23DC4PCDAA</data>
+      <data key="d2">23DC4PCDAA-M4</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcdaa-greedy-technique">
+      <data key="d0">Greedy Technique</data>
+      <data key="d1">23DC4PCDAA</data>
+      <data key="d2">23DC4PCDAA-M4</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcdaa-prim-s-algorithm">
+      <data key="d0">Prim’s Algorithm</data>
+      <data key="d1">23DC4PCDAA</data>
+      <data key="d2">23DC4PCDAA-M4</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcdaa-dijkstra-s-algorithm">
+      <data key="d0">Dijkstra’s Algorithm</data>
+      <data key="d1">23DC4PCDAA</data>
+      <data key="d2">23DC4PCDAA-M4</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcdaa-huffman-trees">
+      <data key="d0">Huffman Trees</data>
       <data key="d1">23DC4PCDAA</data>
       <data key="d2">23DC4PCDAA-M4</data>
       <data key="d3" />
@@ -920,10 +2354,40 @@
       <data key="d2">23DC4PCDAA-M5</data>
       <data key="d3" />
     </node>
-    <node id="23ds4aedvz-about-the-course">
-      <data key="d0">About the course</data>
-      <data key="d1">23DS4AEDVZ</data>
-      <data key="d2">23DS4AEDVZ-M1</data>
+    <node id="23dc4pcdaa-traveling-salesman-problem">
+      <data key="d0">Traveling Salesman Problem</data>
+      <data key="d1">23DC4PCDAA</data>
+      <data key="d2">23DC4PCDAA-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcdaa-polynomial-time">
+      <data key="d0">Polynomial time</data>
+      <data key="d1">23DC4PCDAA</data>
+      <data key="d2">23DC4PCDAA-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcdaa-polynomial-time-verification">
+      <data key="d0">Polynomial-time verification</data>
+      <data key="d1">23DC4PCDAA</data>
+      <data key="d2">23DC4PCDAA-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcdaa-np-completeness-and-reducibility">
+      <data key="d0">NP- completeness and reducibility</data>
+      <data key="d1">23DC4PCDAA</data>
+      <data key="d2">23DC4PCDAA-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcdaa-np-complete-problems">
+      <data key="d0">NP-Complete Problems</data>
+      <data key="d1">23DC4PCDAA</data>
+      <data key="d2">23DC4PCDAA-M5</data>
+      <data key="d3" />
+    </node>
+    <node id="23dc4pcdaa-approximation-algorithms">
+      <data key="d0">Approximation Algorithms</data>
+      <data key="d1">23DC4PCDAA</data>
+      <data key="d2">23DC4PCDAA-M5</data>
       <data key="d3" />
     </node>
     <node id="23ds4aedvz-during-cycle-1">
@@ -938,12 +2402,74 @@
       <data key="d2">23DS4AEDVZ-M1</data>
       <data key="d3" />
     </node>
+    <node id="23ds4aedvz-in-cycle-2">
+      <data key="d0">In Cycle 2</data>
+      <data key="d1">23DS4AEDVZ</data>
+      <data key="d2">23DS4AEDVZ-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4aedvz-google-data-studio-etc">
+      <data key="d0">Google Data Studio etc</data>
+      <data key="d1">23DS4AEDVZ</data>
+      <data key="d2">23DS4AEDVZ-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4aedvz-pro-tableau">
+      <data key="d0">Pro Tableau</data>
+      <data key="d1">23DS4AEDVZ</data>
+      <data key="d2">23DS4AEDVZ-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4aedvz-data-analysis-and-visualization-using">
+      <data key="d0">Data Analysis and Visualization Using Python</data>
+      <data key="d1">23DS4AEDVZ</data>
+      <data key="d2">23DS4AEDVZ-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4aedvz-sossama-embarak-apress-2018-2">
+      <data key="d0">Sossama Embarak Apress 2018 2</data>
+      <data key="d1">23DS4AEDVZ</data>
+      <data key="d2">23DS4AEDVZ-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4aedvz-python-data-visualization-cookbook-ig">
+      <data key="d0">Python Data Visualization Cookbook Igor Milovanović</data>
+      <data key="d1">23DS4AEDVZ</data>
+      <data key="d2">23DS4AEDVZ-M1</data>
+      <data key="d3" />
+    </node>
+    <node id="23ds4aedvz-dimitry-foures">
+      <data key="d0">Dimitry Foures</data>
+      <data key="d1">23DS4AEDVZ</data>
+      <data key="d2">23DS4AEDVZ-M1</data>
+      <data key="d3" />
+    </node>
     <edge source="23dc3escoa-functional-units" target="23dc3escoa-basic-operational-concepts">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC3ESCOA-M1</data>
     </edge>
     <edge source="23dc3escoa-functional-units" target="23dc3escoa-number-representation-and-arithmetic-">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3ESCOA-M1</data>
+    </edge>
+    <edge source="23dc3escoa-functional-units" target="23dc3escoa-memory-locations-and-addresses">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3ESCOA-M1</data>
+    </edge>
+    <edge source="23dc3escoa-functional-units" target="23dc3escoa-memory-operations">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3ESCOA-M1</data>
+    </edge>
+    <edge source="23dc3escoa-functional-units" target="23dc3escoa-addressing-modes">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3ESCOA-M1</data>
+    </edge>
+    <edge source="23dc3escoa-functional-units" target="23dc3escoa-stored-program-concept">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC3ESCOA-M1</data>
@@ -963,87 +2489,267 @@
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC3ESCOA-M2</data>
     </edge>
-    <edge source="23dc3escoa-introduction-to-assembly-language-con" target="23dc3escoa-memory-system">
+    <edge source="23dc3escoa-introduction-to-assembly-language-con" target="23dc3escoa-accessing-i-o-devices">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3ESCOA-M2</data>
+    </edge>
+    <edge source="23dc3escoa-introduction-to-assembly-language-con" target="23dc3escoa-bus-structure">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3ESCOA-M2</data>
+    </edge>
+    <edge source="23dc3escoa-introduction-to-assembly-language-con" target="23dc3escoa-bus-operation">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3ESCOA-M2</data>
+    </edge>
+    <edge source="23dc3escoa-introduction-to-assembly-language-con" target="23dc3escoa-semiconductor-ram-memories">
       <data key="d4">prerequisite</data>
       <data key="d5">3.0</data>
       <data key="d6">unit order in 23DC3ESCOA</data>
     </edge>
-    <edge source="23dc3escoa-memory-system" target="23dc3escoa-basic-concepts">
+    <edge source="23dc3escoa-semiconductor-ram-memories" target="23dc3escoa-read-only-memories">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC3ESCOA-M3</data>
     </edge>
-    <edge source="23dc3escoa-memory-system" target="23dc3escoa-semiconductor-ram-memories">
+    <edge source="23dc3escoa-semiconductor-ram-memories" target="23dc3escoa-direct-memory-access">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC3ESCOA-M3</data>
     </edge>
-    <edge source="23dc3escoa-memory-system" target="23dc3escoa-design-of-fast-adders">
+    <edge source="23dc3escoa-semiconductor-ram-memories" target="23dc3escoa-memory-hierarchy">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3ESCOA-M3</data>
+    </edge>
+    <edge source="23dc3escoa-semiconductor-ram-memories" target="23dc3escoa-cache-memories">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3ESCOA-M3</data>
+    </edge>
+    <edge source="23dc3escoa-semiconductor-ram-memories" target="23dc3escoa-mapping-functions">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3ESCOA-M3</data>
+    </edge>
+    <edge source="23dc3escoa-semiconductor-ram-memories" target="23dc3escoa-virtual-memory">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3ESCOA-M3</data>
+    </edge>
+    <edge source="23dc3escoa-semiconductor-ram-memories" target="23dc3escoa-addition-and-subtraction-of-signed-nu">
       <data key="d4">prerequisite</data>
       <data key="d5">3.0</data>
       <data key="d6">unit order in 23DC3ESCOA</data>
     </edge>
-    <edge source="23dc3escoa-design-of-fast-adders" target="23dc3escoa-multiplication-of-unsigned-numbers">
+    <edge source="23dc3escoa-addition-and-subtraction-of-signed-nu" target="23dc3escoa-design-of-fast-adders">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC3ESCOA-M4</data>
     </edge>
-    <edge source="23dc3escoa-design-of-fast-adders" target="23dc3escoa-bit-pair-recoding-of-multipliers">
+    <edge source="23dc3escoa-addition-and-subtraction-of-signed-nu" target="23dc3escoa-multiplication-of-unsigned-numbers">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC3ESCOA-M4</data>
     </edge>
-    <edge source="23dc3escoa-design-of-fast-adders" target="23dc3escoa-basic-processing-unit">
+    <edge source="23dc3escoa-addition-and-subtraction-of-signed-nu" target="23dc3escoa-multiplication-of-signed-numbers-fast">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3ESCOA-M4</data>
+    </edge>
+    <edge source="23dc3escoa-addition-and-subtraction-of-signed-nu" target="23dc3escoa-bit-pair-recoding-of-multipliers">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3ESCOA-M4</data>
+    </edge>
+    <edge source="23dc3escoa-addition-and-subtraction-of-signed-nu" target="23dc3escoa-carry-save-addition-of-summands">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3ESCOA-M4</data>
+    </edge>
+    <edge source="23dc3escoa-addition-and-subtraction-of-signed-nu" target="23dc3escoa-summand-addition-tree-using-3-2-reduc">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3ESCOA-M4</data>
+    </edge>
+    <edge source="23dc3escoa-addition-and-subtraction-of-signed-nu" target="23dc3escoa-integer-division">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3ESCOA-M4</data>
+    </edge>
+    <edge source="23dc3escoa-addition-and-subtraction-of-signed-nu" target="23dc3escoa-floating-point-numbers-and-operations">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3ESCOA-M4</data>
+    </edge>
+    <edge source="23dc3escoa-addition-and-subtraction-of-signed-nu" target="23dc3escoa-arithmetic-operations-on-floating-poi">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3ESCOA-M4</data>
+    </edge>
+    <edge source="23dc3escoa-addition-and-subtraction-of-signed-nu" target="23dc3escoa-instruction-execution">
       <data key="d4">prerequisite</data>
       <data key="d5">3.0</data>
       <data key="d6">unit order in 23DC3ESCOA</data>
     </edge>
-    <edge source="23dc3escoa-basic-processing-unit" target="23dc3escoa-some-fundamental-concepts">
+    <edge source="23dc3escoa-instruction-execution" target="23dc3escoa-hardware-components">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC3ESCOA-M5</data>
     </edge>
-    <edge source="23dc3escoa-basic-processing-unit" target="23dc3escoa-instruction-execution">
+    <edge source="23dc3escoa-instruction-execution" target="23dc3escoa-instruction-fetch-and-execution-steps">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC3ESCOA-M5</data>
     </edge>
-    <edge source="23dc3pcdsc-introduction-to-data-structure" target="23dc3pcdsc-data-management-concepts">
+    <edge source="23dc3escoa-instruction-execution" target="23dc3escoa-hardwired-control-parallel-computer-a">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3ESCOA-M5</data>
+    </edge>
+    <edge source="23dc3escoa-instruction-execution" target="23dc3escoa-processor-architecture-and-technology">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3ESCOA-M5</data>
+    </edge>
+    <edge source="23dc3escoa-instruction-execution" target="23dc3escoa-flynn-s-taxonomy-of-parallel-architec">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3ESCOA-M5</data>
+    </edge>
+    <edge source="23dc3escoa-instruction-execution" target="23dc3escoa-memory-organization-of-parallel-compu">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3ESCOA-M5</data>
+    </edge>
+    <edge source="23dc3escoa-instruction-execution" target="23dc3escoa-computers-with-distributed-memory-org">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3ESCOA-M5</data>
+    </edge>
+    <edge source="23dc3escoa-instruction-execution" target="23dc3escoa-computers-with-shared-memory-organiza">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3ESCOA-M5</data>
+    </edge>
+    <edge source="23dc3escoa-instruction-execution" target="23dc3escoa-thread-level-parallelism">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3ESCOA-M5</data>
+    </edge>
+    <edge source="23dc3pcdsc-data-management-concepts" target="23dc3pcdsc-data-types-primitive-and-non-primitiv">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC3PCDSC-M1</data>
     </edge>
-    <edge source="23dc3pcdsc-introduction-to-data-structure" target="23dc3pcdsc-allocating-a-block-of-memory">
+    <edge source="23dc3pcdsc-data-management-concepts" target="23dc3pcdsc-structures-and-pointers-dynamic-memor">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC3PCDSC-M1</data>
     </edge>
-    <edge source="23dc3pcdsc-introduction-to-data-structure" target="23dc3pcdsc-linear-list">
+    <edge source="23dc3pcdsc-data-management-concepts" target="23dc3pcdsc-allocating-a-block-of-memory">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDSC-M1</data>
+    </edge>
+    <edge source="23dc3pcdsc-data-management-concepts" target="23dc3pcdsc-allocating-multiple-blocks-of-memory">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDSC-M1</data>
+    </edge>
+    <edge source="23dc3pcdsc-data-management-concepts" target="23dc3pcdsc-releasing-the-used-space">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDSC-M1</data>
+    </edge>
+    <edge source="23dc3pcdsc-data-management-concepts" target="23dc3pcdsc-free-altering-the-size-of-memory">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDSC-M1</data>
+    </edge>
+    <edge source="23dc3pcdsc-data-management-concepts" target="23dc3pcdsc-singly-linked-list-implementation">
       <data key="d4">prerequisite</data>
       <data key="d5">3.0</data>
       <data key="d6">unit order in 23DC3PCDSC</data>
     </edge>
-    <edge source="23dc3pcdsc-linear-list" target="23dc3pcdsc-singly-linked-list-implementation">
+    <edge source="23dc3pcdsc-singly-linked-list-implementation" target="23dc3pcdsc-deletion-and-searching-operations-on-">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC3PCDSC-M2</data>
     </edge>
-    <edge source="23dc3pcdsc-linear-list" target="23dc3pcdsc-circularly-linked-lists-insertion">
+    <edge source="23dc3pcdsc-singly-linked-list-implementation" target="23dc3pcdsc-circularly-linked-lists-insertion">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC3PCDSC-M2</data>
     </edge>
-    <edge source="23dc3pcdsc-linear-list" target="23dc3pcdsc-array-representations-of-stacks">
+    <edge source="23dc3pcdsc-singly-linked-list-implementation" target="23dc3pcdsc-doubly-linked-list-implementation">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDSC-M2</data>
+    </edge>
+    <edge source="23dc3pcdsc-singly-linked-list-implementation" target="23dc3pcdsc-deletion-and-searching-operations">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDSC-M2</data>
+    </edge>
+    <edge source="23dc3pcdsc-singly-linked-list-implementation" target="23dc3pcdsc-maintaining-directory-of-names">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDSC-M2</data>
+    </edge>
+    <edge source="23dc3pcdsc-singly-linked-list-implementation" target="23dc3pcdsc-manipulation-of-polynomials-addition">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDSC-M2</data>
+    </edge>
+    <edge source="23dc3pcdsc-singly-linked-list-implementation" target="23dc3pcdsc-representing-sparse-matrices">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDSC-M2</data>
+    </edge>
+    <edge source="23dc3pcdsc-singly-linked-list-implementation" target="23dc3pcdsc-array-representations-of-stacks">
       <data key="d4">prerequisite</data>
       <data key="d5">3.0</data>
       <data key="d6">unit order in 23DC3PCDSC</data>
+    </edge>
+    <edge source="23dc3pcdsc-array-representations-of-stacks" target="23dc3pcdsc-stack-applications-infix-to-postfix-c">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDSC-M3</data>
     </edge>
     <edge source="23dc3pcdsc-array-representations-of-stacks" target="23dc3pcdsc-postfix-expression-evaluation">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC3PCDSC-M3</data>
     </edge>
-    <edge source="23dc3pcdsc-array-representations-of-stacks" target="23dc3pcdsc-and-function-call-tracing">
+    <edge source="23dc3pcdsc-array-representations-of-stacks" target="23dc3pcdsc-linear-queue-operations">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDSC-M3</data>
+    </edge>
+    <edge source="23dc3pcdsc-array-representations-of-stacks" target="23dc3pcdsc-circular-queue">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDSC-M3</data>
+    </edge>
+    <edge source="23dc3pcdsc-array-representations-of-stacks" target="23dc3pcdsc-priority-queues">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDSC-M3</data>
+    </edge>
+    <edge source="23dc3pcdsc-array-representations-of-stacks" target="23dc3pcdsc-double-ended-queues">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDSC-M3</data>
+    </edge>
+    <edge source="23dc3pcdsc-array-representations-of-stacks" target="23dc3pcdsc-applications-of-queues">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDSC-M3</data>
+    </edge>
+    <edge source="23dc3pcdsc-array-representations-of-stacks" target="23dc3pcdsc-stack-and-queue-implementation-using-">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC3PCDSC-M3</data>
@@ -1063,117 +2769,357 @@
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC3PCDSC-M4</data>
     </edge>
-    <edge source="23dc3pcdsc-tree-representation" target="23dc3pcdsc-balanced-trees">
+    <edge source="23dc3pcdsc-tree-representation" target="23dc3pcdsc-binary-tree-representation">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDSC-M4</data>
+    </edge>
+    <edge source="23dc3pcdsc-tree-representation" target="23dc3pcdsc-binary-tree-properties">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDSC-M4</data>
+    </edge>
+    <edge source="23dc3pcdsc-tree-representation" target="23dc3pcdsc-binary-tree-traversals">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDSC-M4</data>
+    </edge>
+    <edge source="23dc3pcdsc-tree-representation" target="23dc3pcdsc-binary-tree-implementation">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDSC-M4</data>
+    </edge>
+    <edge source="23dc3pcdsc-tree-representation" target="23dc3pcdsc-binary-search-tree-operations-and-its">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDSC-M4</data>
+    </edge>
+    <edge source="23dc3pcdsc-tree-representation" target="23dc3pcdsc-applications-of-trees">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDSC-M4</data>
+    </edge>
+    <edge source="23dc3pcdsc-tree-representation" target="23dc3pcdsc-avl-trees">
       <data key="d4">prerequisite</data>
       <data key="d5">3.0</data>
       <data key="d6">unit order in 23DC3PCDSC</data>
     </edge>
-    <edge source="23dc3pcdsc-balanced-trees" target="23dc3pcdsc-avl-trees">
+    <edge source="23dc3pcdsc-avl-trees" target="23dc3pcdsc-splay-trees">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC3PCDSC-M5</data>
     </edge>
-    <edge source="23dc3pcdsc-balanced-trees" target="23dc3pcdsc-splay-trees">
+    <edge source="23dc3pcdsc-avl-trees" target="23dc3pcdsc-red-black-trees-definitions">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC3PCDSC-M5</data>
     </edge>
-    <edge source="23dc3pcdbm-introduction-to-database-systems" target="23dc3pcdbm-an-example">
+    <edge source="23dc3pcdsc-avl-trees" target="23dc3pcdsc-rotation-and-other-basic-operations">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDSC-M5</data>
+    </edge>
+    <edge source="23dc3pcdsc-avl-trees" target="23dc3pcdsc-bengaluru-19-autonomous-institute">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDSC-M5</data>
+    </edge>
+    <edge source="23dc3pcdsc-avl-trees" target="23dc3pcdsc-fundamentals-of-data-structures-in-c-">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDSC-M5</data>
+    </edge>
+    <edge source="23dc3pcdbm-characteristics-of-database-approach" target="23dc3pcdbm-advantages-of-using-dbms-approach">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC3PCDBM-M1</data>
     </edge>
-    <edge source="23dc3pcdbm-introduction-to-database-systems" target="23dc3pcdbm-characteristics-of-database-approach">
+    <edge source="23dc3pcdbm-characteristics-of-database-approach" target="23dc3pcdbm-database-system-concepts-and-architec">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC3PCDBM-M1</data>
     </edge>
-    <edge source="23dc3pcdbm-introduction-to-database-systems" target="23dc3pcdbm-entity-relation-model">
+    <edge source="23dc3pcdbm-characteristics-of-database-approach" target="23dc3pcdbm-data-models">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDBM-M1</data>
+    </edge>
+    <edge source="23dc3pcdbm-characteristics-of-database-approach" target="23dc3pcdbm-schemas-and-instances">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDBM-M1</data>
+    </edge>
+    <edge source="23dc3pcdbm-characteristics-of-database-approach" target="23dc3pcdbm-three-schema-architecture">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDBM-M1</data>
+    </edge>
+    <edge source="23dc3pcdbm-characteristics-of-database-approach" target="23dc3pcdbm-basic-retrieval-queries-in-sql">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDBM-M1</data>
+    </edge>
+    <edge source="23dc3pcdbm-characteristics-of-database-approach" target="23dc3pcdbm-delete-and-update-statements-in-sql">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDBM-M1</data>
+    </edge>
+    <edge source="23dc3pcdbm-characteristics-of-database-approach" target="23dc3pcdbm-additional-features-of-sql">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDBM-M1</data>
+    </edge>
+    <edge source="23dc3pcdbm-characteristics-of-database-approach" target="23dc3pcdbm-entity-types">
       <data key="d4">prerequisite</data>
       <data key="d5">3.0</data>
       <data key="d6">unit order in 23DC3PCDBM</data>
     </edge>
-    <edge source="23dc3pcdbm-entity-relation-model" target="23dc3pcdbm-a-sample-database-application">
+    <edge source="23dc3pcdbm-entity-types" target="23dc3pcdbm-entity-sets">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC3PCDBM-M2</data>
     </edge>
-    <edge source="23dc3pcdbm-entity-relation-model" target="23dc3pcdbm-entity-types">
+    <edge source="23dc3pcdbm-entity-types" target="23dc3pcdbm-attributes-and-keys">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC3PCDBM-M2</data>
     </edge>
-    <edge source="23dc3pcdbm-entity-relation-model" target="23dc3pcdbm-relation-algebra">
+    <edge source="23dc3pcdbm-entity-types" target="23dc3pcdbm-relationship-types">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDBM-M2</data>
+    </edge>
+    <edge source="23dc3pcdbm-entity-types" target="23dc3pcdbm-relationship-sets">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDBM-M2</data>
+    </edge>
+    <edge source="23dc3pcdbm-entity-types" target="23dc3pcdbm-roles-and-structural-constraints">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDBM-M2</data>
+    </edge>
+    <edge source="23dc3pcdbm-entity-types" target="23dc3pcdbm-weak-entity-types">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDBM-M2</data>
+    </edge>
+    <edge source="23dc3pcdbm-entity-types" target="23dc3pcdbm-refining-the-er-design">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDBM-M2</data>
+    </edge>
+    <edge source="23dc3pcdbm-entity-types" target="23dc3pcdbm-er-diagrams">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDBM-M2</data>
+    </edge>
+    <edge source="23dc3pcdbm-entity-types" target="23dc3pcdbm-relationship-types-of-degree-higher-t">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDBM-M2</data>
+    </edge>
+    <edge source="23dc3pcdbm-entity-types" target="23dc3pcdbm-unary-relational-operations">
       <data key="d4">prerequisite</data>
       <data key="d5">3.0</data>
       <data key="d6">unit order in 23DC3PCDBM</data>
     </edge>
-    <edge source="23dc3pcdbm-relation-algebra" target="23dc3pcdbm-unary-relational-operations">
+    <edge source="23dc3pcdbm-unary-relational-operations" target="23dc3pcdbm-select-and-project">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC3PCDBM-M3</data>
     </edge>
-    <edge source="23dc3pcdbm-relation-algebra" target="23dc3pcdbm-select-and-project">
+    <edge source="23dc3pcdbm-unary-relational-operations" target="23dc3pcdbm-relational-algebra-operations-from-se">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC3PCDBM-M3</data>
     </edge>
-    <edge source="23dc3pcdbm-relation-algebra" target="23dc3pcdbm-transaction-processing-concepts">
+    <edge source="23dc3pcdbm-unary-relational-operations" target="23dc3pcdbm-binary-relational-operations">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDBM-M3</data>
+    </edge>
+    <edge source="23dc3pcdbm-unary-relational-operations" target="23dc3pcdbm-join-and-division">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDBM-M3</data>
+    </edge>
+    <edge source="23dc3pcdbm-unary-relational-operations" target="23dc3pcdbm-additional-relational-operations">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDBM-M3</data>
+    </edge>
+    <edge source="23dc3pcdbm-unary-relational-operations" target="23dc3pcdbm-examples-of-queries-in-relational-alg">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDBM-M3</data>
+    </edge>
+    <edge source="23dc3pcdbm-unary-relational-operations" target="23dc3pcdbm-informal-design-guidelines-for-relati">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDBM-M3</data>
+    </edge>
+    <edge source="23dc3pcdbm-unary-relational-operations" target="23dc3pcdbm-functional-dependencies">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDBM-M3</data>
+    </edge>
+    <edge source="23dc3pcdbm-unary-relational-operations" target="23dc3pcdbm-normal-forms-based-on-primary-keys">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDBM-M3</data>
+    </edge>
+    <edge source="23dc3pcdbm-unary-relational-operations" target="23dc3pcdbm-introduction-to-transaction-processin">
       <data key="d4">prerequisite</data>
       <data key="d5">3.0</data>
       <data key="d6">unit order in 23DC3PCDBM</data>
     </edge>
-    <edge source="23dc3pcdbm-transaction-processing-concepts" target="23dc3pcdbm-introduction-to-transaction-processin">
+    <edge source="23dc3pcdbm-introduction-to-transaction-processin" target="23dc3pcdbm-transaction-and-system-concepts">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC3PCDBM-M4</data>
     </edge>
-    <edge source="23dc3pcdbm-transaction-processing-concepts" target="23dc3pcdbm-transaction-and-system-concepts">
+    <edge source="23dc3pcdbm-introduction-to-transaction-processin" target="23dc3pcdbm-desirable-properties-of-transactions">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC3PCDBM-M4</data>
     </edge>
-    <edge source="23dc3pcdbm-transaction-processing-concepts" target="23dc3pcdbm-storage-systems">
+    <edge source="23dc3pcdbm-introduction-to-transaction-processin" target="23dc3pcdbm-characterizing-schedules-based-on-rec">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDBM-M4</data>
+    </edge>
+    <edge source="23dc3pcdbm-introduction-to-transaction-processin" target="23dc3pcdbm-characterizing-schedules-based-on-ser">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDBM-M4</data>
+    </edge>
+    <edge source="23dc3pcdbm-introduction-to-transaction-processin" target="23dc3pcdbm-transaction-support-in-sql">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDBM-M4</data>
+    </edge>
+    <edge source="23dc3pcdbm-introduction-to-transaction-processin" target="23dc3pcdbm-two-phase-locking-techniques-for-conc">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDBM-M4</data>
+    </edge>
+    <edge source="23dc3pcdbm-introduction-to-transaction-processin" target="23dc3pcdbm-overview-of-physical-storage-media">
       <data key="d4">prerequisite</data>
       <data key="d5">3.0</data>
       <data key="d6">unit order in 23DC3PCDBM</data>
     </edge>
-    <edge source="23dc3pcdbm-storage-systems" target="23dc3pcdbm-overview-of-physical-storage-media">
+    <edge source="23dc3pcdbm-overview-of-physical-storage-media" target="23dc3pcdbm-storage-interfaces">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC3PCDBM-M5</data>
     </edge>
-    <edge source="23dc3pcdbm-storage-systems" target="23dc3pcdbm-storage-interfaces">
+    <edge source="23dc3pcdbm-overview-of-physical-storage-media" target="23dc3pcdbm-magnetic-disks">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC3PCDBM-M5</data>
     </edge>
-    <edge source="23ai3pciai-introduction-to-ai" target="23ai3pciai-foundations-of-artificial-intelligenc">
+    <edge source="23dc3pcdbm-overview-of-physical-storage-media" target="23dc3pcdbm-flash-memory">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDBM-M5</data>
+    </edge>
+    <edge source="23dc3pcdbm-overview-of-physical-storage-media" target="23dc3pcdbm-disk-block-access">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDBM-M5</data>
+    </edge>
+    <edge source="23dc3pcdbm-overview-of-physical-storage-media" target="23dc3pcdbm-ordered-indices">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDBM-M5</data>
+    </edge>
+    <edge source="23dc3pcdbm-overview-of-physical-storage-media" target="23dc3pcdbm-b-tree-index-files">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDBM-M5</data>
+    </edge>
+    <edge source="23dc3pcdbm-overview-of-physical-storage-media" target="23dc3pcdbm-b-tree-extensions">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDBM-M5</data>
+    </edge>
+    <edge source="23dc3pcdbm-overview-of-physical-storage-media" target="23dc3pcdbm-hash-indices">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDBM-M5</data>
+    </edge>
+    <edge source="23dc3pcdbm-overview-of-physical-storage-media" target="23dc3pcdbm-multiple-key-access">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC3PCDBM-M5</data>
+    </edge>
+    <edge source="23ai3pciai-foundations-of-artificial-intelligenc" target="23ai3pciai-history-of-artificial-intelligence">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23AI3PCIAI-M1</data>
     </edge>
-    <edge source="23ai3pciai-introduction-to-ai" target="23ai3pciai-history-of-artificial-intelligence">
+    <edge source="23ai3pciai-foundations-of-artificial-intelligenc" target="23ai3pciai-intelligent-agents-agents-and-environ">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23AI3PCIAI-M1</data>
     </edge>
-    <edge source="23ai3pciai-introduction-to-ai" target="23ai3pciai-heuristic-search-strategies">
+    <edge source="23ai3pciai-foundations-of-artificial-intelligenc" target="23ai3pciai-concept-of-rationality">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23AI3PCIAI-M1</data>
+    </edge>
+    <edge source="23ai3pciai-foundations-of-artificial-intelligenc" target="23ai3pciai-problems-solving-agents">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23AI3PCIAI-M1</data>
+    </edge>
+    <edge source="23ai3pciai-foundations-of-artificial-intelligenc" target="23ai3pciai-example-problems">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23AI3PCIAI-M1</data>
+    </edge>
+    <edge source="23ai3pciai-foundations-of-artificial-intelligenc" target="23ai3pciai-searching-for-solutions">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23AI3PCIAI-M1</data>
+    </edge>
+    <edge source="23ai3pciai-foundations-of-artificial-intelligenc" target="23ai3pciai-uniformed-search-strategies-uniform-c">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23AI3PCIAI-M1</data>
+    </edge>
+    <edge source="23ai3pciai-foundations-of-artificial-intelligenc" target="23ai3pciai-breadth-first-search">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23AI3PCIAI-M1</data>
+    </edge>
+    <edge source="23ai3pciai-foundations-of-artificial-intelligenc" target="23ai3pciai-depth-first-search">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23AI3PCIAI-M1</data>
+    </edge>
+    <edge source="23ai3pciai-foundations-of-artificial-intelligenc" target="23ai3pciai-best-first-search">
       <data key="d4">prerequisite</data>
       <data key="d5">3.0</data>
       <data key="d6">unit order in 23AI3PCIAI</data>
     </edge>
-    <edge source="23ai3pciai-heuristic-search-strategies" target="23ai3pciai-best-first-search">
+    <edge source="23ai3pciai-best-first-search" target="23ai3pciai-heuristic-functions-local-search-opti">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23AI3PCIAI-M2</data>
     </edge>
-    <edge source="23ai3pciai-heuristic-search-strategies" target="23ai3pciai-a-algorithm">
+    <edge source="23ai3pciai-best-first-search" target="23ai3pciai-hill-climbing">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23AI3PCIAI-M2</data>
     </edge>
-    <edge source="23ai3pciai-heuristic-search-strategies" target="23ai3pciai-constraint-propagation">
+    <edge source="23ai3pciai-best-first-search" target="23ai3pciai-genetic-algorithms">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23AI3PCIAI-M2</data>
+    </edge>
+    <edge source="23ai3pciai-best-first-search" target="23ai3pciai-constraint-propagation">
       <data key="d4">prerequisite</data>
       <data key="d5">3.0</data>
       <data key="d6">unit order in 23AI3PCIAI</data>
@@ -1188,142 +3134,397 @@
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23AI3PCIAI-M3</data>
     </edge>
+    <edge source="23ai3pciai-constraint-propagation" target="23ai3pciai-stochastic-games">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23AI3PCIAI-M3</data>
+    </edge>
+    <edge source="23ai3pciai-constraint-propagation" target="23ai3pciai-partially-observable-games">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23AI3PCIAI-M3</data>
+    </edge>
     <edge source="23ai3pciai-constraint-propagation" target="23ai3pciai-logical-agents-knowledge-based-agents">
       <data key="d4">prerequisite</data>
       <data key="d5">3.0</data>
       <data key="d6">unit order in 23AI3PCIAI</data>
-    </edge>
-    <edge source="23ai3pciai-logical-agents-knowledge-based-agents" target="23ai3pciai-the-wumpus-world">
-      <data key="d4">prerequisite</data>
-      <data key="d5">2.0</data>
-      <data key="d6">taught together in 23AI3PCIAI-M4</data>
     </edge>
     <edge source="23ai3pciai-logical-agents-knowledge-based-agents" target="23ai3pciai-propositional-logic">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23AI3PCIAI-M4</data>
     </edge>
-    <edge source="23ai3pciai-logical-agents-knowledge-based-agents" target="23ai3pciai-basic-probability-notation">
+    <edge source="23ai3pciai-logical-agents-knowledge-based-agents" target="23ai3pciai-reasoning-patterns-in-propositional-l">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23AI3PCIAI-M4</data>
+    </edge>
+    <edge source="23ai3pciai-logical-agents-knowledge-based-agents" target="23ai3pciai-first-order-logic-representation-revi">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23AI3PCIAI-M4</data>
+    </edge>
+    <edge source="23ai3pciai-logical-agents-knowledge-based-agents" target="23ai3pciai-syntax-and-semantics-of-first-order-l">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23AI3PCIAI-M4</data>
+    </edge>
+    <edge source="23ai3pciai-logical-agents-knowledge-based-agents" target="23ai3pciai-using-first-order-logic">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23AI3PCIAI-M4</data>
+    </edge>
+    <edge source="23ai3pciai-logical-agents-knowledge-based-agents" target="23ai3pciai-forward-chaining">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23AI3PCIAI-M4</data>
+    </edge>
+    <edge source="23ai3pciai-logical-agents-knowledge-based-agents" target="23ai3pciai-backward-chaining">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23AI3PCIAI-M4</data>
+    </edge>
+    <edge source="23ai3pciai-logical-agents-knowledge-based-agents" target="23ai3pciai-quantifying-uncertainty-acting-under-">
       <data key="d4">prerequisite</data>
       <data key="d5">3.0</data>
       <data key="d6">unit order in 23AI3PCIAI</data>
     </edge>
-    <edge source="23ai3pciai-basic-probability-notation" target="23ai3pciai-inference-using-full-joint-distributi">
+    <edge source="23ai3pciai-quantifying-uncertainty-acting-under-" target="23ai3pciai-basic-probability-notation">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23AI3PCIAI-M5</data>
     </edge>
-    <edge source="23ai3pciai-basic-probability-notation" target="23ai3pciai-baye-s-rule-and-its-use">
+    <edge source="23ai3pciai-quantifying-uncertainty-acting-under-" target="23ai3pciai-inference-using-full-joint-distributi">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23AI3PCIAI-M5</data>
     </edge>
-    <edge source="23ds3pcfds-introduction-to-data-science" target="23ds3pcfds-describing-data-science">
+    <edge source="23ai3pciai-quantifying-uncertainty-acting-under-" target="23ai3pciai-baye-s-rule-and-its-use">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23AI3PCIAI-M5</data>
+    </edge>
+    <edge source="23ai3pciai-quantifying-uncertainty-acting-under-" target="23ai3pciai-wumpus-world-revisited">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23AI3PCIAI-M5</data>
+    </edge>
+    <edge source="23ai3pciai-quantifying-uncertainty-acting-under-" target="23ai3pciai-bengaluru-19-autonomous-institute">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23AI3PCIAI-M5</data>
+    </edge>
+    <edge source="23ai3pciai-quantifying-uncertainty-acting-under-" target="23ai3pciai-artificial-intelligence-stuart-j">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23AI3PCIAI-M5</data>
+    </edge>
+    <edge source="23ds3pcfds-describing-data-science" target="23ds3pcfds-python-for-data-science">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DS3PCFDS-M1</data>
     </edge>
-    <edge source="23ds3pcfds-introduction-to-data-science" target="23ds3pcfds-the-data-science-venn-diagram">
+    <edge source="23ds3pcfds-describing-data-science" target="23ds3pcfds-data-science-case-studies-types-of-da">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DS3PCFDS-M1</data>
     </edge>
-    <edge source="23ds3pcfds-introduction-to-data-science" target="23ds3pcfds-statistics-probability">
+    <edge source="23ds3pcfds-describing-data-science" target="23ds3pcfds-structured-versus-unstructured-data">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS3PCFDS-M1</data>
+    </edge>
+    <edge source="23ds3pcfds-describing-data-science" target="23ds3pcfds-quantitative-versus-qualitative-data">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS3PCFDS-M1</data>
+    </edge>
+    <edge source="23ds3pcfds-describing-data-science" target="23ds3pcfds-interval-and-ratio-total-information-">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS3PCFDS-M1</data>
+    </edge>
+    <edge source="23ds3pcfds-describing-data-science" target="23ds3pcfds-bonferroni-s-principle">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS3PCFDS-M1</data>
+    </edge>
+    <edge source="23ds3pcfds-describing-data-science" target="23ds3pcfds-rhine-s-paradox">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS3PCFDS-M1</data>
+    </edge>
+    <edge source="23ds3pcfds-describing-data-science" target="23ds3pcfds-defining-research-goals">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS3PCFDS-M1</data>
+    </edge>
+    <edge source="23ds3pcfds-describing-data-science" target="23ds3pcfds-obtaining-data">
       <data key="d4">prerequisite</data>
       <data key="d5">3.0</data>
       <data key="d6">unit order in 23DS3PCFDS</data>
     </edge>
-    <edge source="23ds3pcfds-statistics-probability" target="23ds3pcfds-obtaining-data">
+    <edge source="23ds3pcfds-obtaining-data" target="23ds3pcfds-sampling-data">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DS3PCFDS-M2</data>
     </edge>
-    <edge source="23ds3pcfds-statistics-probability" target="23ds3pcfds-sampling-data">
+    <edge source="23ds3pcfds-obtaining-data" target="23ds3pcfds-statistical-measures">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DS3PCFDS-M2</data>
     </edge>
-    <edge source="23ds3pcfds-statistics-probability" target="23ds3pcfds-correlation-analysis">
+    <edge source="23ds3pcfds-obtaining-data" target="23ds3pcfds-empirical-rule">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS3PCFDS-M2</data>
+    </edge>
+    <edge source="23ds3pcfds-obtaining-data" target="23ds3pcfds-points-estimates">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS3PCFDS-M2</data>
+    </edge>
+    <edge source="23ds3pcfds-obtaining-data" target="23ds3pcfds-sampling-distributions">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS3PCFDS-M2</data>
+    </edge>
+    <edge source="23ds3pcfds-obtaining-data" target="23ds3pcfds-confidence-intervals">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS3PCFDS-M2</data>
+    </edge>
+    <edge source="23ds3pcfds-obtaining-data" target="23ds3pcfds-hypothesis-tests">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS3PCFDS-M2</data>
+    </edge>
+    <edge source="23ds3pcfds-obtaining-data" target="23ds3pcfds-conducting-a-hypothesis-test">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS3PCFDS-M2</data>
+    </edge>
+    <edge source="23ds3pcfds-obtaining-data" target="23ds3pcfds-one-sample-t-tests">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS3PCFDS-M2</data>
+    </edge>
+    <edge source="23ds3pcfds-obtaining-data" target="23ds3pcfds-types-of-correlation">
       <data key="d4">prerequisite</data>
       <data key="d5">3.0</data>
       <data key="d6">unit order in 23DS3PCFDS</data>
     </edge>
-    <edge source="23ds3pcfds-correlation-analysis" target="23ds3pcfds-types-of-correlation">
+    <edge source="23ds3pcfds-types-of-correlation" target="23ds3pcfds-correlation-coefficient">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DS3PCFDS-M3</data>
     </edge>
-    <edge source="23ds3pcfds-correlation-analysis" target="23ds3pcfds-correlation-coefficient">
+    <edge source="23ds3pcfds-types-of-correlation" target="23ds3pcfds-regression-analysis">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DS3PCFDS-M3</data>
     </edge>
-    <edge source="23ds3pcfds-correlation-analysis" target="23ds3pcfds-dealing-with-missing-data">
+    <edge source="23ds3pcfds-types-of-correlation" target="23ds3pcfds-linear-regression">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS3PCFDS-M3</data>
+    </edge>
+    <edge source="23ds3pcfds-types-of-correlation" target="23ds3pcfds-simple-linear-regression">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS3PCFDS-M3</data>
+    </edge>
+    <edge source="23ds3pcfds-types-of-correlation" target="23ds3pcfds-multilinear-regression-p-values">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS3PCFDS-M3</data>
+    </edge>
+    <edge source="23ds3pcfds-types-of-correlation" target="23ds3pcfds-logistic-regression">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS3PCFDS-M3</data>
+    </edge>
+    <edge source="23ds3pcfds-types-of-correlation" target="23ds3pcfds-multinomial-logistic-regression">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS3PCFDS-M3</data>
+    </edge>
+    <edge source="23ds3pcfds-types-of-correlation" target="23ds3pcfds-time-series-model">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS3PCFDS-M3</data>
+    </edge>
+    <edge source="23ds3pcfds-types-of-correlation" target="23ds3pcfds-receiver-operating-characteristic">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS3PCFDS-M3</data>
+    </edge>
+    <edge source="23ds3pcfds-types-of-correlation" target="23ds3pcfds-single-and-multiple-data-imputation">
       <data key="d4">prerequisite</data>
       <data key="d5">3.0</data>
       <data key="d6">unit order in 23DS3PCFDS</data>
     </edge>
-    <edge source="23ds3pcfds-dealing-with-missing-data" target="23ds3pcfds-single-and-multiple-data-imputation">
+    <edge source="23ds3pcfds-single-and-multiple-data-imputation" target="23ds3pcfds-entropy-based-techniques">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DS3PCFDS-M4</data>
     </edge>
-    <edge source="23ds3pcfds-dealing-with-missing-data" target="23ds3pcfds-entropy-based-techniques">
+    <edge source="23ds3pcfds-single-and-multiple-data-imputation" target="23ds3pcfds-monte-carlo-and-mcmc-simulations">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DS3PCFDS-M4</data>
     </edge>
-    <edge source="23ds3pcfds-dealing-with-missing-data" target="23ds3pcfds-data-analytics-on-text">
+    <edge source="23ds3pcfds-single-and-multiple-data-imputation" target="23ds3pcfds-correcting-inconsistent-data">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS3PCFDS-M4</data>
+    </edge>
+    <edge source="23ds3pcfds-single-and-multiple-data-imputation" target="23ds3pcfds-entity-resolution">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS3PCFDS-M4</data>
+    </edge>
+    <edge source="23ds3pcfds-single-and-multiple-data-imputation" target="23ds3pcfds-pairwise-matching">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS3PCFDS-M4</data>
+    </edge>
+    <edge source="23ds3pcfds-single-and-multiple-data-imputation" target="23ds3pcfds-fellegi-sunter-model-dimensionality-r">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS3PCFDS-M4</data>
+    </edge>
+    <edge source="23ds3pcfds-single-and-multiple-data-imputation" target="23ds3pcfds-eigenvalues-and-eigenvectors-of-symme">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS3PCFDS-M4</data>
+    </edge>
+    <edge source="23ds3pcfds-single-and-multiple-data-imputation" target="23ds3pcfds-computing-eigenvalues-and-eigenvector">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS3PCFDS-M4</data>
+    </edge>
+    <edge source="23ds3pcfds-single-and-multiple-data-imputation" target="23ds3pcfds-finding-eigenpairs-by-power-iteration">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS3PCFDS-M4</data>
+    </edge>
+    <edge source="23ds3pcfds-single-and-multiple-data-imputation" target="23ds3pcfds-cleaning-and-parsing">
       <data key="d4">prerequisite</data>
       <data key="d5">3.0</data>
       <data key="d6">unit order in 23DS3PCFDS</data>
     </edge>
-    <edge source="23ds3pcfds-data-analytics-on-text" target="23ds3pcfds-cleaning-and-parsing">
+    <edge source="23ds3pcfds-cleaning-and-parsing" target="23ds3pcfds-text-mining">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DS3PCFDS-M5</data>
     </edge>
-    <edge source="23ds3pcfds-data-analytics-on-text" target="23ds3pcfds-text-mining">
+    <edge source="23ds3pcfds-cleaning-and-parsing" target="23ds3pcfds-part-of-speech-tagging">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DS3PCFDS-M5</data>
     </edge>
-    <edge source="22cs3aefwd-a-introduction" target="22cs3aefwd-under-this-project-work">
+    <edge source="23ds3pcfds-cleaning-and-parsing" target="23ds3pcfds-text-analytics-pipeline">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS3PCFDS-M5</data>
+    </edge>
+    <edge source="23ds3pcfds-cleaning-and-parsing" target="23ds3pcfds-major-components-of-nlp">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS3PCFDS-M5</data>
+    </edge>
+    <edge source="23ds3pcfds-cleaning-and-parsing" target="23ds3pcfds-stages-of-nlp">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS3PCFDS-M5</data>
+    </edge>
+    <edge source="23ds3pcfds-cleaning-and-parsing" target="23ds3pcfds-bengaluru-19-autonomous-institute">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS3PCFDS-M5</data>
+    </edge>
+    <edge source="22cs3aefwd-integrate-with-databases-and-external" target="22cs3aefwd-under-this-project-work">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 22CS3AEFWD-M1</data>
     </edge>
-    <edge source="22cs3aefwd-a-introduction" target="22cs3aefwd-node-js">
+    <edge source="22cs3aefwd-integrate-with-databases-and-external" target="22cs3aefwd-node-js">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 22CS3AEFWD-M1</data>
     </edge>
-    <edge source="23dc4estoc-introduction-to-finite-automata" target="23dc4estoc-central-concepts-of-automata-theory">
+    <edge source="22cs3aefwd-integrate-with-databases-and-external" target="22cs3aefwd-during-class-lab-hours-as-per-the-all">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 22CS3AEFWD-M1</data>
+    </edge>
+    <edge source="22cs3aefwd-integrate-with-databases-and-external" target="22cs3aefwd-bengaluru-19-autonomous-institute">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 22CS3AEFWD-M1</data>
+    </edge>
+    <edge source="22cs3aefwd-integrate-with-databases-and-external" target="22cs3aefwd-innovative-solutions">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 22CS3AEFWD-M1</data>
+    </edge>
+    <edge source="23dc4estoc-central-concepts-of-automata-theory" target="23dc4estoc-deterministic-finite-automata-dfa">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC4ESTOC-M1</data>
     </edge>
-    <edge source="23dc4estoc-introduction-to-finite-automata" target="23dc4estoc-deterministic-finite-automata-dfa">
+    <edge source="23dc4estoc-central-concepts-of-automata-theory" target="23dc4estoc-nondeterministic-finite-automata-nfa">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC4ESTOC-M1</data>
     </edge>
-    <edge source="23dc4estoc-introduction-to-finite-automata" target="23dc4estoc-regular-expressions-and-languages">
+    <edge source="23dc4estoc-central-concepts-of-automata-theory" target="23dc4estoc-finite-automata-with-epsilon-transiti">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4ESTOC-M1</data>
+    </edge>
+    <edge source="23dc4estoc-central-concepts-of-automata-theory" target="23dc4estoc-np-problems-solvable-in-polynomial-ti">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4ESTOC-M1</data>
+    </edge>
+    <edge source="23dc4estoc-central-concepts-of-automata-theory" target="23dc4estoc-satisfiability-problem">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4ESTOC-M1</data>
+    </edge>
+    <edge source="23dc4estoc-central-concepts-of-automata-theory" target="23dc4estoc-regular-expressions">
       <data key="d4">prerequisite</data>
       <data key="d5">3.0</data>
       <data key="d6">unit order in 23DC4ESTOC</data>
     </edge>
-    <edge source="23dc4estoc-regular-expressions-and-languages" target="23dc4estoc-regular-expressions">
+    <edge source="23dc4estoc-regular-expressions" target="23dc4estoc-finite-automata-and-regular-expressio">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC4ESTOC-M2</data>
     </edge>
-    <edge source="23dc4estoc-regular-expressions-and-languages" target="23dc4estoc-finite-automata-and-regular-expressio">
+    <edge source="23dc4estoc-regular-expressions" target="23dc4estoc-applications-of-regular-expressions">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC4ESTOC-M2</data>
     </edge>
-    <edge source="23dc4estoc-regular-expressions-and-languages" target="23dc4estoc-context-free-grammars">
+    <edge source="23dc4estoc-regular-expressions" target="23dc4estoc-proving-languages-not-to-be-regular">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4ESTOC-M2</data>
+    </edge>
+    <edge source="23dc4estoc-regular-expressions" target="23dc4estoc-closure-properties-of-regular-languag">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4ESTOC-M2</data>
+    </edge>
+    <edge source="23dc4estoc-regular-expressions" target="23dc4estoc-equivalence-and-minimization-of-autom">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4ESTOC-M2</data>
+    </edge>
+    <edge source="23dc4estoc-regular-expressions" target="23dc4estoc-context-free-grammars">
       <data key="d4">prerequisite</data>
       <data key="d5">3.0</data>
       <data key="d6">unit order in 23DC4ESTOC</data>
@@ -1338,47 +3539,157 @@
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC4ESTOC-M3</data>
     </edge>
-    <edge source="23dc4estoc-context-free-grammars" target="23dc4estoc-pushdown-automata">
+    <edge source="23dc4estoc-context-free-grammars" target="23dc4estoc-ambiguity-in-grammars-and-languages">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4ESTOC-M3</data>
+    </edge>
+    <edge source="23dc4estoc-context-free-grammars" target="23dc4estoc-eliminating-useless-symbols">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4ESTOC-M3</data>
+    </edge>
+    <edge source="23dc4estoc-context-free-grammars" target="23dc4estoc-computing-the-generating-and-reachabl">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4ESTOC-M3</data>
+    </edge>
+    <edge source="23dc4estoc-context-free-grammars" target="23dc4estoc-eliminating-epsilon-productions">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4ESTOC-M3</data>
+    </edge>
+    <edge source="23dc4estoc-context-free-grammars" target="23dc4estoc-eliminating-unit-productions">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4ESTOC-M3</data>
+    </edge>
+    <edge source="23dc4estoc-context-free-grammars" target="23dc4estoc-chomsky-normal-form">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4ESTOC-M3</data>
+    </edge>
+    <edge source="23dc4estoc-context-free-grammars" target="23dc4estoc-greibach-normal-form">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4ESTOC-M3</data>
+    </edge>
+    <edge source="23dc4estoc-context-free-grammars" target="23dc4estoc-definition-of-the-pushdown-automaton">
       <data key="d4">prerequisite</data>
       <data key="d5">3.0</data>
       <data key="d6">unit order in 23DC4ESTOC</data>
     </edge>
-    <edge source="23dc4estoc-pushdown-automata" target="23dc4estoc-definition-of-the-pushdown-automaton">
+    <edge source="23dc4estoc-definition-of-the-pushdown-automaton" target="23dc4estoc-equivalence-of-pda-s-and-cfg-s">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC4ESTOC-M4</data>
     </edge>
-    <edge source="23dc4estoc-pushdown-automata" target="23dc4estoc-the-languages-of-a-pda">
+    <edge source="23dc4estoc-definition-of-the-pushdown-automaton" target="23dc4estoc-deterministic-pushdown-automata">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC4ESTOC-M4</data>
     </edge>
-    <edge source="23dc4estoc-pushdown-automata" target="23dc4estoc-introduction-to-turing-machine">
+    <edge source="23dc4estoc-definition-of-the-pushdown-automaton" target="23dc4estoc-closure-properties-of-context-free-la">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4ESTOC-M4</data>
+    </edge>
+    <edge source="23dc4estoc-definition-of-the-pushdown-automaton" target="23dc4estoc-problems-that-computers-cannot-solve">
       <data key="d4">prerequisite</data>
       <data key="d5">3.0</data>
       <data key="d6">unit order in 23DC4ESTOC</data>
     </edge>
-    <edge source="23dc4estoc-introduction-to-turing-machine" target="23dc4estoc-problems-that-computers-cannot-solve">
+    <edge source="23dc4estoc-problems-that-computers-cannot-solve" target="23dc4estoc-programming-techniques-for-turing-mac">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC4ESTOC-M5</data>
     </edge>
-    <edge source="23dc4estoc-introduction-to-turing-machine" target="23dc4estoc-the-turing-machine">
+    <edge source="23dc4estoc-problems-that-computers-cannot-solve" target="23dc4estoc-extensions-to-the-basic-turing-machin">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC4ESTOC-M5</data>
     </edge>
-    <edge source="23dc4pcops-introduction-to-operating-systems" target="23dc4pcops-what-operating-systems-do">
+    <edge source="23dc4estoc-problems-that-computers-cannot-solve" target="23dc4estoc-restricted-turing-machines">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4ESTOC-M5</data>
+    </edge>
+    <edge source="23dc4estoc-problems-that-computers-cannot-solve" target="23dc4estoc-turing-machines-and-computers">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4ESTOC-M5</data>
+    </edge>
+    <edge source="23dc4estoc-problems-that-computers-cannot-solve" target="23dc4estoc-definition-of-post-correspondence-pro">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4ESTOC-M5</data>
+    </edge>
+    <edge source="23dc4estoc-problems-that-computers-cannot-solve" target="23dc4estoc-introduction-to-automata-theory">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4ESTOC-M5</data>
+    </edge>
+    <edge source="23dc4estoc-problems-that-computers-cannot-solve" target="23dc4estoc-languages-and-computation-john-e">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4ESTOC-M5</data>
+    </edge>
+    <edge source="23dc4estoc-problems-that-computers-cannot-solve" target="23dc4estoc-hop-croft">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4ESTOC-M5</data>
+    </edge>
+    <edge source="23dc4estoc-problems-that-computers-cannot-solve" target="23dc4estoc-rajeev-motwani">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4ESTOC-M5</data>
+    </edge>
+    <edge source="23dc4pcops-what-operating-systems-do" target="23dc4pcops-operating-system-operations">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC4PCOPS-M1</data>
     </edge>
-    <edge source="23dc4pcops-introduction-to-operating-systems" target="23dc4pcops-operating-system-operations">
+    <edge source="23dc4pcops-what-operating-systems-do" target="23dc4pcops-process-management">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC4PCOPS-M1</data>
     </edge>
-    <edge source="23dc4pcops-introduction-to-operating-systems" target="23dc4pcops-process-concept">
+    <edge source="23dc4pcops-what-operating-systems-do" target="23dc4pcops-memory-management">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCOPS-M1</data>
+    </edge>
+    <edge source="23dc4pcops-what-operating-systems-do" target="23dc4pcops-storage-management">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCOPS-M1</data>
+    </edge>
+    <edge source="23dc4pcops-what-operating-systems-do" target="23dc4pcops-protection-and-security-system-struct">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCOPS-M1</data>
+    </edge>
+    <edge source="23dc4pcops-what-operating-systems-do" target="23dc4pcops-operating-system-services">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCOPS-M1</data>
+    </edge>
+    <edge source="23dc4pcops-what-operating-systems-do" target="23dc4pcops-system-calls">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCOPS-M1</data>
+    </edge>
+    <edge source="23dc4pcops-what-operating-systems-do" target="23dc4pcops-operating-system-design-and-implement">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCOPS-M1</data>
+    </edge>
+    <edge source="23dc4pcops-what-operating-systems-do" target="23dc4pcops-operating-system-structure">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCOPS-M1</data>
+    </edge>
+    <edge source="23dc4pcops-what-operating-systems-do" target="23dc4pcops-process-concept">
       <data key="d4">prerequisite</data>
       <data key="d5">3.0</data>
       <data key="d6">unit order in 23DC4PCOPS</data>
@@ -1389,6 +3700,41 @@
       <data key="d6">taught together in 23DC4PCOPS-M2</data>
     </edge>
     <edge source="23dc4pcops-process-concept" target="23dc4pcops-operations-on-processes">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCOPS-M2</data>
+    </edge>
+    <edge source="23dc4pcops-process-concept" target="23dc4pcops-inter-process-communication">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCOPS-M2</data>
+    </edge>
+    <edge source="23dc4pcops-process-concept" target="23dc4pcops-multi-core-programming">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCOPS-M2</data>
+    </edge>
+    <edge source="23dc4pcops-process-concept" target="23dc4pcops-multithreading-models">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCOPS-M2</data>
+    </edge>
+    <edge source="23dc4pcops-process-concept" target="23dc4pcops-implicit-threading">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCOPS-M2</data>
+    </edge>
+    <edge source="23dc4pcops-process-concept" target="23dc4pcops-threading-issues">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCOPS-M2</data>
+    </edge>
+    <edge source="23dc4pcops-process-concept" target="23dc4pcops-process-synchronization-background">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCOPS-M2</data>
+    </edge>
+    <edge source="23dc4pcops-process-concept" target="23dc4pcops-synchronization-hardware">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC4PCOPS-M2</data>
@@ -1408,32 +3754,107 @@
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC4PCOPS-M3</data>
     </edge>
-    <edge source="23dc4pcops-cpu-scheduling-basic-concepts" target="23dc4pcops-memory-management-strategies">
+    <edge source="23dc4pcops-cpu-scheduling-basic-concepts" target="23dc4pcops-multiple-processor-scheduling">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCOPS-M3</data>
+    </edge>
+    <edge source="23dc4pcops-cpu-scheduling-basic-concepts" target="23dc4pcops-system-model">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCOPS-M3</data>
+    </edge>
+    <edge source="23dc4pcops-cpu-scheduling-basic-concepts" target="23dc4pcops-deadlock-characterization">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCOPS-M3</data>
+    </edge>
+    <edge source="23dc4pcops-cpu-scheduling-basic-concepts" target="23dc4pcops-methods-for-handling-deadlocks">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCOPS-M3</data>
+    </edge>
+    <edge source="23dc4pcops-cpu-scheduling-basic-concepts" target="23dc4pcops-deadlock-prevention">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCOPS-M3</data>
+    </edge>
+    <edge source="23dc4pcops-cpu-scheduling-basic-concepts" target="23dc4pcops-deadlock-avoidance">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCOPS-M3</data>
+    </edge>
+    <edge source="23dc4pcops-cpu-scheduling-basic-concepts" target="23dc4pcops-deadlock-detection-and-recovery-from-">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCOPS-M3</data>
+    </edge>
+    <edge source="23dc4pcops-cpu-scheduling-basic-concepts" target="23dc4pcops-contiguous-memory-allocation">
       <data key="d4">prerequisite</data>
       <data key="d5">3.0</data>
       <data key="d6">unit order in 23DC4PCOPS</data>
     </edge>
-    <edge source="23dc4pcops-memory-management-strategies" target="23dc4pcops-contiguous-memory-allocation">
+    <edge source="23dc4pcops-contiguous-memory-allocation" target="23dc4pcops-structure-of-page-table">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC4PCOPS-M4</data>
     </edge>
-    <edge source="23dc4pcops-memory-management-strategies" target="23dc4pcops-structure-of-page-table">
+    <edge source="23dc4pcops-contiguous-memory-allocation" target="23dc4pcops-virtual-memory-management-background">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC4PCOPS-M4</data>
     </edge>
-    <edge source="23dc4pcops-memory-management-strategies" target="23dc4pcops-virtual-machines">
+    <edge source="23dc4pcops-contiguous-memory-allocation" target="23dc4pcops-demand-paging">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCOPS-M4</data>
+    </edge>
+    <edge source="23dc4pcops-contiguous-memory-allocation" target="23dc4pcops-page-replacement">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCOPS-M4</data>
+    </edge>
+    <edge source="23dc4pcops-contiguous-memory-allocation" target="23dc4pcops-benefits-and-features">
       <data key="d4">prerequisite</data>
       <data key="d5">3.0</data>
       <data key="d6">unit order in 23DC4PCOPS</data>
     </edge>
-    <edge source="23dc4pcops-virtual-machines" target="23dc4pcops-benefits-and-features">
+    <edge source="23dc4pcops-benefits-and-features" target="23dc4pcops-building-blocks">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC4PCOPS-M5</data>
     </edge>
-    <edge source="23dc4pcops-virtual-machines" target="23dc4pcops-building-blocks">
+    <edge source="23dc4pcops-benefits-and-features" target="23dc4pcops-types-of-virtual-machines-and-their-i">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCOPS-M5</data>
+    </edge>
+    <edge source="23dc4pcops-benefits-and-features" target="23dc4pcops-virtualization-and-operating-system-c">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCOPS-M5</data>
+    </edge>
+    <edge source="23dc4pcops-benefits-and-features" target="23dc4pcops-protection-rings-case-study">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCOPS-M5</data>
+    </edge>
+    <edge source="23dc4pcops-benefits-and-features" target="23dc4pcops-operating-system-concepts-abraham-sil">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCOPS-M5</data>
+    </edge>
+    <edge source="23dc4pcops-benefits-and-features" target="23dc4pcops-bengaluru-19-autonomous-institute">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCOPS-M5</data>
+    </edge>
+    <edge source="23dc4pcops-benefits-and-features" target="23dc4pcops-greg-gagne-2">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCOPS-M5</data>
+    </edge>
+    <edge source="23dc4pcops-benefits-and-features" target="23dc4pcops-operating-system">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC4PCOPS-M5</data>
@@ -1448,132 +3869,332 @@
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DS4PCCON-M1</data>
     </edge>
-    <edge source="23ds4pccon-data-communications" target="23ds4pccon-data-link-layer">
+    <edge source="23ds4pccon-data-communications" target="23ds4pccon-protocol-layering">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4PCCON-M1</data>
+    </edge>
+    <edge source="23ds4pccon-data-communications" target="23ds4pccon-reference-models">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4PCCON-M1</data>
+    </edge>
+    <edge source="23ds4pccon-data-communications" target="23ds4pccon-physical-layer">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4PCCON-M1</data>
+    </edge>
+    <edge source="23ds4pccon-data-communications" target="23ds4pccon-data-and-signals-digital-transmission">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4PCCON-M1</data>
+    </edge>
+    <edge source="23ds4pccon-data-communications" target="23ds4pccon-circuit-switched-networks">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4PCCON-M1</data>
+    </edge>
+    <edge source="23ds4pccon-data-communications" target="23ds4pccon-packet-switching">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4PCCON-M1</data>
+    </edge>
+    <edge source="23ds4pccon-data-communications" target="23ds4pccon-link-layer-addressing">
       <data key="d4">prerequisite</data>
       <data key="d5">3.0</data>
       <data key="d6">unit order in 23DS4PCCON</data>
     </edge>
-    <edge source="23ds4pccon-data-link-layer" target="23ds4pccon-link-layer-addressing">
+    <edge source="23ds4pccon-link-layer-addressing" target="23ds4pccon-error-detection-and-correction">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DS4PCCON-M2</data>
     </edge>
-    <edge source="23ds4pccon-data-link-layer" target="23ds4pccon-error-detection-and-correction">
+    <edge source="23ds4pccon-link-layer-addressing" target="23ds4pccon-block-coding">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DS4PCCON-M2</data>
     </edge>
-    <edge source="23ds4pccon-data-link-layer" target="23ds4pccon-network-layer">
+    <edge source="23ds4pccon-link-layer-addressing" target="23ds4pccon-cyclic-codes">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4PCCON-M2</data>
+    </edge>
+    <edge source="23ds4pccon-link-layer-addressing" target="23ds4pccon-data-link-control">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4PCCON-M2</data>
+    </edge>
+    <edge source="23ds4pccon-link-layer-addressing" target="23ds4pccon-dlc-services">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4PCCON-M2</data>
+    </edge>
+    <edge source="23ds4pccon-link-layer-addressing" target="23ds4pccon-data-link-layer-protocols">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4PCCON-M2</data>
+    </edge>
+    <edge source="23ds4pccon-link-layer-addressing" target="23ds4pccon-media-access-control">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4PCCON-M2</data>
+    </edge>
+    <edge source="23ds4pccon-link-layer-addressing" target="23ds4pccon-network-layer-services">
       <data key="d4">prerequisite</data>
       <data key="d5">3.0</data>
       <data key="d6">unit order in 23DS4PCCON</data>
     </edge>
-    <edge source="23ds4pccon-network-layer" target="23ds4pccon-network-layer-services">
+    <edge source="23ds4pccon-network-layer-services" target="23ds4pccon-network-layer-performance">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DS4PCCON-M3</data>
     </edge>
-    <edge source="23ds4pccon-network-layer" target="23ds4pccon-packet-switching">
+    <edge source="23ds4pccon-network-layer-services" target="23ds4pccon-ipv4-addresses">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DS4PCCON-M3</data>
     </edge>
-    <edge source="23ds4pccon-network-layer" target="23ds4pccon-transport-layer">
+    <edge source="23ds4pccon-network-layer-services" target="23ds4pccon-network-layer-protocols">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4PCCON-M3</data>
+    </edge>
+    <edge source="23ds4pccon-network-layer-services" target="23ds4pccon-internet-protocol">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4PCCON-M3</data>
+    </edge>
+    <edge source="23ds4pccon-network-layer-services" target="23ds4pccon-unicast-routing">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4PCCON-M3</data>
+    </edge>
+    <edge source="23ds4pccon-network-layer-services" target="23ds4pccon-routing-algorithms">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4PCCON-M3</data>
+    </edge>
+    <edge source="23ds4pccon-network-layer-services" target="23ds4pccon-unicast-routing-protocols">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4PCCON-M3</data>
+    </edge>
+    <edge source="23ds4pccon-network-layer-services" target="23ds4pccon-internet-structure">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4PCCON-M3</data>
+    </edge>
+    <edge source="23ds4pccon-network-layer-services" target="23ds4pccon-transport-layer-protocols">
       <data key="d4">prerequisite</data>
       <data key="d5">3.0</data>
       <data key="d6">unit order in 23DS4PCCON</data>
     </edge>
-    <edge source="23ds4pccon-transport-layer" target="23ds4pccon-transport-layer-protocols">
+    <edge source="23ds4pccon-transport-layer-protocols" target="23ds4pccon-user-datagram-protocol">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DS4PCCON-M4</data>
     </edge>
-    <edge source="23ds4pccon-transport-layer" target="23ds4pccon-user-datagram-protocol">
+    <edge source="23ds4pccon-transport-layer-protocols" target="23ds4pccon-transmission-control-protocol">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DS4PCCON-M4</data>
     </edge>
-    <edge source="23ds4pccon-transport-layer" target="23ds4pccon-application-layer">
+    <edge source="23ds4pccon-transport-layer-protocols" target="23ds4pccon-standard-client-server-protocols">
       <data key="d4">prerequisite</data>
       <data key="d5">3.0</data>
       <data key="d6">unit order in 23DS4PCCON</data>
     </edge>
-    <edge source="23ds4pccon-application-layer" target="23ds4pccon-standard-client-server-protocols">
+    <edge source="23ds4pccon-standard-client-server-protocols" target="23ds4pccon-dns-the-internet-s-directory-service">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DS4PCCON-M5</data>
     </edge>
-    <edge source="23ds4pccon-application-layer" target="23ds4pccon-dns-the-internet-s-directory-service">
+    <edge source="23ds4pccon-standard-client-server-protocols" target="23ds4pccon-computer-networks-andrew-s">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DS4PCCON-M5</data>
     </edge>
-    <edge source="23ds4pcmlg-machine-learning-landscape" target="23ds4pcmlg-types-of-machine-learning">
+    <edge source="23ds4pccon-standard-client-server-protocols" target="23ds4pccon-david-j">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4PCCON-M5</data>
+    </edge>
+    <edge source="23ds4pccon-standard-client-server-protocols" target="23ds4pccon-peterson-and-bruce-s">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4PCCON-M5</data>
+    </edge>
+    <edge source="23ds4pcmlg-types-of-machine-learning" target="23ds4pcmlg-challenges-of-machine-learning">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DS4PCMLG-M1</data>
     </edge>
-    <edge source="23ds4pcmlg-machine-learning-landscape" target="23ds4pcmlg-challenges-of-machine-learning">
+    <edge source="23ds4pcmlg-types-of-machine-learning" target="23ds4pcmlg-testing-and-validating">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DS4PCMLG-M1</data>
     </edge>
-    <edge source="23ds4pcmlg-machine-learning-landscape" target="23ds4pcmlg-support-vector-machines">
+    <edge source="23ds4pcmlg-types-of-machine-learning" target="23ds4pcmlg-supervised-learning-decision-tree-lea">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4PCMLG-M1</data>
+    </edge>
+    <edge source="23ds4pcmlg-types-of-machine-learning" target="23ds4pcmlg-decision-tree-representation">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4PCMLG-M1</data>
+    </edge>
+    <edge source="23ds4pcmlg-types-of-machine-learning" target="23ds4pcmlg-appropriate-problems-for-decision-tre">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4PCMLG-M1</data>
+    </edge>
+    <edge source="23ds4pcmlg-types-of-machine-learning" target="23ds4pcmlg-basic-decision-tree-learning-algorith">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4PCMLG-M1</data>
+    </edge>
+    <edge source="23ds4pcmlg-types-of-machine-learning" target="23ds4pcmlg-issues-in-decision-tree-learning">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4PCMLG-M1</data>
+    </edge>
+    <edge source="23ds4pcmlg-types-of-machine-learning" target="23ds4pcmlg-cart-training-algorithm">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4PCMLG-M1</data>
+    </edge>
+    <edge source="23ds4pcmlg-types-of-machine-learning" target="23ds4pcmlg-linear-svm">
       <data key="d4">prerequisite</data>
       <data key="d5">3.0</data>
       <data key="d6">unit order in 23DS4PCMLG</data>
     </edge>
-    <edge source="23ds4pcmlg-support-vector-machines" target="23ds4pcmlg-linear-svm">
+    <edge source="23ds4pcmlg-linear-svm" target="23ds4pcmlg-non-linear-svm">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DS4PCMLG-M2</data>
     </edge>
-    <edge source="23ds4pcmlg-support-vector-machines" target="23ds4pcmlg-non-linear-svm">
+    <edge source="23ds4pcmlg-linear-svm" target="23ds4pcmlg-svm-regression">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DS4PCMLG-M2</data>
     </edge>
-    <edge source="23ds4pcmlg-support-vector-machines" target="23ds4pcmlg-probabilistic-learning-bayesian-learn">
+    <edge source="23ds4pcmlg-linear-svm" target="23ds4pcmlg-under-the-hood">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4PCMLG-M2</data>
+    </edge>
+    <edge source="23ds4pcmlg-linear-svm" target="23ds4pcmlg-instance-based-learning">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4PCMLG-M2</data>
+    </edge>
+    <edge source="23ds4pcmlg-linear-svm" target="23ds4pcmlg-k-nearest-neighbor-learning">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4PCMLG-M2</data>
+    </edge>
+    <edge source="23ds4pcmlg-linear-svm" target="23ds4pcmlg-bayes-theorem-and-concept-learning">
       <data key="d4">prerequisite</data>
       <data key="d5">3.0</data>
       <data key="d6">unit order in 23DS4PCMLG</data>
     </edge>
-    <edge source="23ds4pcmlg-probabilistic-learning-bayesian-learn" target="23ds4pcmlg-bayes-theorem-and-concept-learning">
+    <edge source="23ds4pcmlg-bayes-theorem-and-concept-learning" target="23ds4pcmlg-maximum-likelihood">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DS4PCMLG-M3</data>
     </edge>
-    <edge source="23ds4pcmlg-probabilistic-learning-bayesian-learn" target="23ds4pcmlg-maximum-likelihood">
+    <edge source="23ds4pcmlg-bayes-theorem-and-concept-learning" target="23ds4pcmlg-minimum-description-length-principle">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DS4PCMLG-M3</data>
     </edge>
-    <edge source="23ds4pcmlg-probabilistic-learning-bayesian-learn" target="23ds4pcmlg-ensemble-learning-and-random-forests">
+    <edge source="23ds4pcmlg-bayes-theorem-and-concept-learning" target="23ds4pcmlg-bayes-optimal-classifier">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4PCMLG-M3</data>
+    </edge>
+    <edge source="23ds4pcmlg-bayes-theorem-and-concept-learning" target="23ds4pcmlg-gibbs-algorithm">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4PCMLG-M3</data>
+    </edge>
+    <edge source="23ds4pcmlg-bayes-theorem-and-concept-learning" target="23ds4pcmlg-na-ve-bayes-classifier">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4PCMLG-M3</data>
+    </edge>
+    <edge source="23ds4pcmlg-bayes-theorem-and-concept-learning" target="23ds4pcmlg-bayesian-belief-network">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4PCMLG-M3</data>
+    </edge>
+    <edge source="23ds4pcmlg-bayes-theorem-and-concept-learning" target="23ds4pcmlg-em-algorithm">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4PCMLG-M3</data>
+    </edge>
+    <edge source="23ds4pcmlg-bayes-theorem-and-concept-learning" target="23ds4pcmlg-voting-classifiers">
       <data key="d4">prerequisite</data>
       <data key="d5">3.0</data>
       <data key="d6">unit order in 23DS4PCMLG</data>
     </edge>
-    <edge source="23ds4pcmlg-ensemble-learning-and-random-forests" target="23ds4pcmlg-voting-classifiers">
+    <edge source="23ds4pcmlg-voting-classifiers" target="23ds4pcmlg-bagging-and-pasting">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DS4PCMLG-M4</data>
     </edge>
-    <edge source="23ds4pcmlg-ensemble-learning-and-random-forests" target="23ds4pcmlg-bagging-and-pasting">
+    <edge source="23ds4pcmlg-voting-classifiers" target="23ds4pcmlg-random-patches-and-random-subspaces">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DS4PCMLG-M4</data>
     </edge>
-    <edge source="23ds4pcmlg-ensemble-learning-and-random-forests" target="23ds4pcmlg-other-clustering-algorithms">
+    <edge source="23ds4pcmlg-voting-classifiers" target="23ds4pcmlg-random-forests">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4PCMLG-M4</data>
+    </edge>
+    <edge source="23ds4pcmlg-voting-classifiers" target="23ds4pcmlg-unsupervised-learning-techniques-clus">
       <data key="d4">prerequisite</data>
       <data key="d5">3.0</data>
       <data key="d6">unit order in 23DS4PCMLG</data>
     </edge>
-    <edge source="23ds4pcmlg-other-clustering-algorithms" target="23ds4pcmlg-gaussian-mixtures-anomaly-detection">
+    <edge source="23ds4pcmlg-unsupervised-learning-techniques-clus" target="23ds4pcmlg-other-clustering-algorithms">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DS4PCMLG-M5</data>
     </edge>
-    <edge source="23ds4pcmlg-other-clustering-algorithms" target="23ds4pcmlg-selecting-clustering">
+    <edge source="23ds4pcmlg-unsupervised-learning-techniques-clus" target="23ds4pcmlg-gaussian-mixtures-anomaly-detection">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4PCMLG-M5</data>
+    </edge>
+    <edge source="23ds4pcmlg-unsupervised-learning-techniques-clus" target="23ds4pcmlg-selecting-clustering">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4PCMLG-M5</data>
+    </edge>
+    <edge source="23ds4pcmlg-unsupervised-learning-techniques-clus" target="23ds4pcmlg-bayesian-gaussian-mixture-models">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4PCMLG-M5</data>
+    </edge>
+    <edge source="23ds4pcmlg-unsupervised-learning-techniques-clus" target="23ds4pcmlg-markov-decision-process">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4PCMLG-M5</data>
+    </edge>
+    <edge source="23ds4pcmlg-unsupervised-learning-techniques-clus" target="23ds4pcmlg-learning-task">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4PCMLG-M5</data>
+    </edge>
+    <edge source="23ds4pcmlg-unsupervised-learning-techniques-clus" target="23ds4pcmlg-machine-learning-tom-m">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4PCMLG-M5</data>
+    </edge>
+    <edge source="23ds4pcmlg-unsupervised-learning-techniques-clus" target="23ds4pcmlg-bengaluru-19-autonomous-institute">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DS4PCMLG-M5</data>
@@ -1584,6 +4205,21 @@
       <data key="d6">taught together in 23DC4PCDAA-M1</data>
     </edge>
     <edge source="23dc4pcdaa-introduction-to-algorithm" target="23dc4pcdaa-analysis-of-algorithm-efficiency">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCDAA-M1</data>
+    </edge>
+    <edge source="23dc4pcdaa-introduction-to-algorithm" target="23dc4pcdaa-asymptotic-notations-and-basic-effici">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCDAA-M1</data>
+    </edge>
+    <edge source="23dc4pcdaa-introduction-to-algorithm" target="23dc4pcdaa-mathematical-analysis-of-non-recursiv">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCDAA-M1</data>
+    </edge>
+    <edge source="23dc4pcdaa-introduction-to-algorithm" target="23dc4pcdaa-mathematical-analysis-of-recursive-al">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC4PCDAA-M1</data>
@@ -1603,6 +4239,41 @@
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC4PCDAA-M2</data>
     </edge>
+    <edge source="23dc4pcdaa-string-matching" target="23dc4pcdaa-assignment-problem">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCDAA-M2</data>
+    </edge>
+    <edge source="23dc4pcdaa-string-matching" target="23dc4pcdaa-depth-first-search-and-breadth-firsts">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCDAA-M2</data>
+    </edge>
+    <edge source="23dc4pcdaa-string-matching" target="23dc4pcdaa-topological-sorting">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCDAA-M2</data>
+    </edge>
+    <edge source="23dc4pcdaa-string-matching" target="23dc4pcdaa-algorithms-for-generating-combinatori">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCDAA-M2</data>
+    </edge>
+    <edge source="23dc4pcdaa-string-matching" target="23dc4pcdaa-generating-permutations">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCDAA-M2</data>
+    </edge>
+    <edge source="23dc4pcdaa-string-matching" target="23dc4pcdaa-decrease-by-a-constant-factor-algorit">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCDAA-M2</data>
+    </edge>
+    <edge source="23dc4pcdaa-string-matching" target="23dc4pcdaa-binary-search">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCDAA-M2</data>
+    </edge>
     <edge source="23dc4pcdaa-string-matching" target="23dc4pcdaa-merge-sort">
       <data key="d4">prerequisite</data>
       <data key="d5">3.0</data>
@@ -1618,22 +4289,52 @@
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC4PCDAA-M3</data>
     </edge>
-    <edge source="23dc4pcdaa-merge-sort" target="23dc4pcdaa-dynamic-programming">
+    <edge source="23dc4pcdaa-merge-sort" target="23dc4pcdaa-space-and-time-tradeoffs">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCDAA-M3</data>
+    </edge>
+    <edge source="23dc4pcdaa-merge-sort" target="23dc4pcdaa-horspool-algorithm">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCDAA-M3</data>
+    </edge>
+    <edge source="23dc4pcdaa-merge-sort" target="23dc4pcdaa-boyer-moore-algorithm">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCDAA-M3</data>
+    </edge>
+    <edge source="23dc4pcdaa-merge-sort" target="23dc4pcdaa-coin-problem">
       <data key="d4">prerequisite</data>
       <data key="d5">3.0</data>
       <data key="d6">unit order in 23DC4PCDAA</data>
     </edge>
-    <edge source="23dc4pcdaa-dynamic-programming" target="23dc4pcdaa-coin-problem">
+    <edge source="23dc4pcdaa-coin-problem" target="23dc4pcdaa-warshall-s-and-floyd-s-algorithms">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC4PCDAA-M4</data>
     </edge>
-    <edge source="23dc4pcdaa-dynamic-programming" target="23dc4pcdaa-the-knapsack-problem">
+    <edge source="23dc4pcdaa-coin-problem" target="23dc4pcdaa-greedy-technique">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC4PCDAA-M4</data>
     </edge>
-    <edge source="23dc4pcdaa-dynamic-programming" target="23dc4pcdaa-n-queens-problem">
+    <edge source="23dc4pcdaa-coin-problem" target="23dc4pcdaa-prim-s-algorithm">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCDAA-M4</data>
+    </edge>
+    <edge source="23dc4pcdaa-coin-problem" target="23dc4pcdaa-dijkstra-s-algorithm">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCDAA-M4</data>
+    </edge>
+    <edge source="23dc4pcdaa-coin-problem" target="23dc4pcdaa-huffman-trees">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCDAA-M4</data>
+    </edge>
+    <edge source="23dc4pcdaa-coin-problem" target="23dc4pcdaa-n-queens-problem">
       <data key="d4">prerequisite</data>
       <data key="d5">3.0</data>
       <data key="d6">unit order in 23DC4PCDAA</data>
@@ -1643,12 +4344,72 @@
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DC4PCDAA-M5</data>
     </edge>
-    <edge source="23ds4aedvz-about-the-course" target="23ds4aedvz-during-cycle-1">
+    <edge source="23dc4pcdaa-n-queens-problem" target="23dc4pcdaa-traveling-salesman-problem">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCDAA-M5</data>
+    </edge>
+    <edge source="23dc4pcdaa-n-queens-problem" target="23dc4pcdaa-polynomial-time">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCDAA-M5</data>
+    </edge>
+    <edge source="23dc4pcdaa-n-queens-problem" target="23dc4pcdaa-polynomial-time-verification">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCDAA-M5</data>
+    </edge>
+    <edge source="23dc4pcdaa-n-queens-problem" target="23dc4pcdaa-np-completeness-and-reducibility">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCDAA-M5</data>
+    </edge>
+    <edge source="23dc4pcdaa-n-queens-problem" target="23dc4pcdaa-np-complete-problems">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCDAA-M5</data>
+    </edge>
+    <edge source="23dc4pcdaa-n-queens-problem" target="23dc4pcdaa-approximation-algorithms">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DC4PCDAA-M5</data>
+    </edge>
+    <edge source="23ds4aedvz-during-cycle-1" target="23ds4aedvz-seaborn-etc">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DS4AEDVZ-M1</data>
     </edge>
-    <edge source="23ds4aedvz-about-the-course" target="23ds4aedvz-seaborn-etc">
+    <edge source="23ds4aedvz-during-cycle-1" target="23ds4aedvz-in-cycle-2">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4AEDVZ-M1</data>
+    </edge>
+    <edge source="23ds4aedvz-during-cycle-1" target="23ds4aedvz-google-data-studio-etc">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4AEDVZ-M1</data>
+    </edge>
+    <edge source="23ds4aedvz-during-cycle-1" target="23ds4aedvz-pro-tableau">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4AEDVZ-M1</data>
+    </edge>
+    <edge source="23ds4aedvz-during-cycle-1" target="23ds4aedvz-data-analysis-and-visualization-using">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4AEDVZ-M1</data>
+    </edge>
+    <edge source="23ds4aedvz-during-cycle-1" target="23ds4aedvz-sossama-embarak-apress-2018-2">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4AEDVZ-M1</data>
+    </edge>
+    <edge source="23ds4aedvz-during-cycle-1" target="23ds4aedvz-python-data-visualization-cookbook-ig">
+      <data key="d4">prerequisite</data>
+      <data key="d5">2.0</data>
+      <data key="d6">taught together in 23DS4AEDVZ-M1</data>
+    </edge>
+    <edge source="23ds4aedvz-during-cycle-1" target="23ds4aedvz-dimitry-foures">
       <data key="d4">prerequisite</data>
       <data key="d5">2.0</data>
       <data key="d6">taught together in 23DS4AEDVZ-M1</data>

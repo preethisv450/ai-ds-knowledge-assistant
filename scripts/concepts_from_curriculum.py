@@ -23,8 +23,21 @@ ROOT = Path(__file__).resolve().parents[1]
 CURRICULUM = ROOT / "data" / "processed" / "curriculum.json"
 CONCEPTS = ROOT / "data" / "concepts" / "concepts.csv"
 RELATIONS = ROOT / "data" / "concepts" / "relations.csv"
-PER_MODULE = 3
-STOP = {"introduction", "overview", "basics", "general", "unit", "course content", "etc"}
+PER_MODULE = 10
+# Headings and filler that are not concepts in their own right.
+FILLER = {
+    "introduction", "an example", "overview", "background", "definitions",
+    "definition", "general", "basic concept", "basic concepts", "basics",
+    "some fundamental concepts", "unit", "course content", "etc",
+    "operations", "concepts",
+}
+# Lines that leak in from the page footer or the prescribed-textbook table.
+NOISE = re.compile(
+    r"prescribed text|book title|publisher|edition|college of engineering|b\.m\.s"
+    r"|course title|course code|contact hours|total credits|l-t-p|semester [ivx]+"
+    r"|^\d+\s*hours|^\d-\d-\d", re.I)
+# A fragment that starts with one of these is the tail of the previous phrase.
+LEAD = re.compile(r"^(and|or|when|its|the|a|an)\b", re.I)
 
 
 def slug(text):
@@ -32,17 +45,25 @@ def slug(text):
     return re.sub(r"-{2,}", "-", s)[:48]
 
 
-def pick(topics):
+def pick(topics, module_title=""):
     """The topic phrases that read like concept names."""
     out = []
+    title_key = (module_title or "").strip().lower()
     for t in topics or []:
         t = re.sub(r"\s{2,}", " ", t).strip(" ,.;:-–")
+        key = t.lower()
         words = t.split()
-        if not (2 <= len(words) <= 5):
+        if not (2 <= len(words) <= 7):
             continue
-        if not words[0][:1].isalpha() or t.lower() in STOP:
+        if not words[0][:1].isalpha():
             continue
-        if any(t.lower() == o.lower() for o in out):
+        # The first topic of a unit repeats the unit heading; it is already the
+        # module, so it would add a node that duplicates the module itself.
+        if key in FILLER or key == title_key:
+            continue
+        if NOISE.search(t) or LEAD.match(t):
+            continue
+        if any(key == o.lower() for o in out):
             continue
         out.append(t)
         if len(out) >= PER_MODULE:
@@ -58,7 +79,7 @@ def main():
         code = subject["code"]
         previous_lead = None
         for module in subject.get("modules", []):
-            names = pick(module.get("topics"))
+            names = pick(module.get("topics"), module.get("title", ""))
             if not names:
                 names = [module.get("title", module["id"])]
             ids = []

@@ -25,6 +25,34 @@
       "id": "23dc3escoa-number-representation-and-arithmetic-"
     },
     {
+      "name": "Memory Locations and Addresses",
+      "subject_code": "23DC3ESCOA",
+      "module_id": "23DC3ESCOA-M1",
+      "aliases": "",
+      "id": "23dc3escoa-memory-locations-and-addresses"
+    },
+    {
+      "name": "Memory Operations",
+      "subject_code": "23DC3ESCOA",
+      "module_id": "23DC3ESCOA-M1",
+      "aliases": "",
+      "id": "23dc3escoa-memory-operations"
+    },
+    {
+      "name": "Addressing Modes",
+      "subject_code": "23DC3ESCOA",
+      "module_id": "23DC3ESCOA-M1",
+      "aliases": "",
+      "id": "23dc3escoa-addressing-modes"
+    },
+    {
+      "name": "Stored program concept",
+      "subject_code": "23DC3ESCOA",
+      "module_id": "23DC3ESCOA-M1",
+      "aliases": "",
+      "id": "23dc3escoa-stored-program-concept"
+    },
+    {
       "name": "Introduction to Assembly Language Concepts",
       "subject_code": "23DC3ESCOA",
       "module_id": "23DC3ESCOA-M2",
@@ -46,18 +74,25 @@
       "id": "23dc3escoa-basic-input-output"
     },
     {
-      "name": "Memory System",
+      "name": "Accessing I/O Devices",
       "subject_code": "23DC3ESCOA",
-      "module_id": "23DC3ESCOA-M3",
+      "module_id": "23DC3ESCOA-M2",
       "aliases": "",
-      "id": "23dc3escoa-memory-system"
+      "id": "23dc3escoa-accessing-i-o-devices"
     },
     {
-      "name": "Basic Concepts",
+      "name": "Bus Structure",
       "subject_code": "23DC3ESCOA",
-      "module_id": "23DC3ESCOA-M3",
+      "module_id": "23DC3ESCOA-M2",
       "aliases": "",
-      "id": "23dc3escoa-basic-concepts"
+      "id": "23dc3escoa-bus-structure"
+    },
+    {
+      "name": "Bus Operation",
+      "subject_code": "23DC3ESCOA",
+      "module_id": "23DC3ESCOA-M2",
+      "aliases": "",
+      "id": "23dc3escoa-bus-operation"
     },
     {
       "name": "Semiconductor RAM Memories",
@@ -65,6 +100,55 @@
       "module_id": "23DC3ESCOA-M3",
       "aliases": "",
       "id": "23dc3escoa-semiconductor-ram-memories"
+    },
+    {
+      "name": "Read- only Memories",
+      "subject_code": "23DC3ESCOA",
+      "module_id": "23DC3ESCOA-M3",
+      "aliases": "",
+      "id": "23dc3escoa-read-only-memories"
+    },
+    {
+      "name": "Direct Memory Access",
+      "subject_code": "23DC3ESCOA",
+      "module_id": "23DC3ESCOA-M3",
+      "aliases": "",
+      "id": "23dc3escoa-direct-memory-access"
+    },
+    {
+      "name": "Memory Hierarchy",
+      "subject_code": "23DC3ESCOA",
+      "module_id": "23DC3ESCOA-M3",
+      "aliases": "",
+      "id": "23dc3escoa-memory-hierarchy"
+    },
+    {
+      "name": "Cache Memories",
+      "subject_code": "23DC3ESCOA",
+      "module_id": "23DC3ESCOA-M3",
+      "aliases": "",
+      "id": "23dc3escoa-cache-memories"
+    },
+    {
+      "name": "Mapping Functions",
+      "subject_code": "23DC3ESCOA",
+      "module_id": "23DC3ESCOA-M3",
+      "aliases": "",
+      "id": "23dc3escoa-mapping-functions"
+    },
+    {
+      "name": "Virtual Memory",
+      "subject_code": "23DC3ESCOA",
+      "module_id": "23DC3ESCOA-M3",
+      "aliases": "",
+      "id": "23dc3escoa-virtual-memory"
+    },
+    {
+      "name": "Addition and Subtraction of Signed Numbers",
+      "subject_code": "23DC3ESCOA",
+      "module_id": "23DC3ESCOA-M4",
+      "aliases": "",
+      "id": "23dc3escoa-addition-and-subtraction-of-signed-nu"
     },
     {
       "name": "Design of Fast Adders",
@@ -81,6 +165,13 @@
       "id": "23dc3escoa-multiplication-of-unsigned-numbers"
     },
     {
+      "name": "Multiplication of Signed Numbers Fast Multiplication",
+      "subject_code": "23DC3ESCOA",
+      "module_id": "23DC3ESCOA-M4",
+      "aliases": "",
+      "id": "23dc3escoa-multiplication-of-signed-numbers-fast"
+    },
+    {
       "name": "Bit-Pair Recoding of Multipliers",
       "subject_code": "23DC3ESCOA",
       "module_id": "23DC3ESCOA-M4",
@@ -88,18 +179,39 @@
       "id": "23dc3escoa-bit-pair-recoding-of-multipliers"
     },
     {
-      "name": "Basic Processing Unit",
+      "name": "Carry-Save Addition of Summands",
       "subject_code": "23DC3ESCOA",
-      "module_id": "23DC3ESCOA-M5",
+      "module_id": "23DC3ESCOA-M4",
       "aliases": "",
-      "id": "23dc3escoa-basic-processing-unit"
+      "id": "23dc3escoa-carry-save-addition-of-summands"
     },
     {
-      "name": "Some Fundamental Concepts",
+      "name": "Summand Addition Tree using 3-2 Reducers",
       "subject_code": "23DC3ESCOA",
-      "module_id": "23DC3ESCOA-M5",
+      "module_id": "23DC3ESCOA-M4",
       "aliases": "",
-      "id": "23dc3escoa-some-fundamental-concepts"
+      "id": "23dc3escoa-summand-addition-tree-using-3-2-reduc"
+    },
+    {
+      "name": "Integer Division",
+      "subject_code": "23DC3ESCOA",
+      "module_id": "23DC3ESCOA-M4",
+      "aliases": "",
+      "id": "23dc3escoa-integer-division"
+    },
+    {
+      "name": "Floating- Point Numbers and Operations",
+      "subject_code": "23DC3ESCOA",
+      "module_id": "23DC3ESCOA-M4",
+      "aliases": "",
+      "id": "23dc3escoa-floating-point-numbers-and-operations"
+    },
+    {
+      "name": "Arithmetic Operations on Floating- Point Numbers",
+      "subject_code": "23DC3ESCOA",
+      "module_id": "23DC3ESCOA-M4",
+      "aliases": "",
+      "id": "23dc3escoa-arithmetic-operations-on-floating-poi"
     },
     {
       "name": "Instruction Execution",
@@ -109,11 +221,67 @@
       "id": "23dc3escoa-instruction-execution"
     },
     {
-      "name": "Introduction To Data Structure",
-      "subject_code": "23DC3PCDSC",
-      "module_id": "23DC3PCDSC-M1",
+      "name": "Hardware Components",
+      "subject_code": "23DC3ESCOA",
+      "module_id": "23DC3ESCOA-M5",
       "aliases": "",
-      "id": "23dc3pcdsc-introduction-to-data-structure"
+      "id": "23dc3escoa-hardware-components"
+    },
+    {
+      "name": "Instruction Fetch and Execution Steps",
+      "subject_code": "23DC3ESCOA",
+      "module_id": "23DC3ESCOA-M5",
+      "aliases": "",
+      "id": "23dc3escoa-instruction-fetch-and-execution-steps"
+    },
+    {
+      "name": "Hardwired Control Parallel Computer Architecture",
+      "subject_code": "23DC3ESCOA",
+      "module_id": "23DC3ESCOA-M5",
+      "aliases": "",
+      "id": "23dc3escoa-hardwired-control-parallel-computer-a"
+    },
+    {
+      "name": "Processor Architecture and Technology Trends",
+      "subject_code": "23DC3ESCOA",
+      "module_id": "23DC3ESCOA-M5",
+      "aliases": "",
+      "id": "23dc3escoa-processor-architecture-and-technology"
+    },
+    {
+      "name": "Flynn\u2019s Taxonomy of Parallel Architectures",
+      "subject_code": "23DC3ESCOA",
+      "module_id": "23DC3ESCOA-M5",
+      "aliases": "",
+      "id": "23dc3escoa-flynn-s-taxonomy-of-parallel-architec"
+    },
+    {
+      "name": "Memory Organization of Parallel Computers",
+      "subject_code": "23DC3ESCOA",
+      "module_id": "23DC3ESCOA-M5",
+      "aliases": "",
+      "id": "23dc3escoa-memory-organization-of-parallel-compu"
+    },
+    {
+      "name": "Computers with Distributed Memory Organization",
+      "subject_code": "23DC3ESCOA",
+      "module_id": "23DC3ESCOA-M5",
+      "aliases": "",
+      "id": "23dc3escoa-computers-with-distributed-memory-org"
+    },
+    {
+      "name": "Computers with Shared Memory Organization",
+      "subject_code": "23DC3ESCOA",
+      "module_id": "23DC3ESCOA-M5",
+      "aliases": "",
+      "id": "23dc3escoa-computers-with-shared-memory-organiza"
+    },
+    {
+      "name": "Thread-Level Parallelism",
+      "subject_code": "23DC3ESCOA",
+      "module_id": "23DC3ESCOA-M5",
+      "aliases": "",
+      "id": "23dc3escoa-thread-level-parallelism"
     },
     {
       "name": "Data Management concepts",
@@ -123,6 +291,20 @@
       "id": "23dc3pcdsc-data-management-concepts"
     },
     {
+      "name": "Data types \u2013 primitive and non-primitive",
+      "subject_code": "23DC3PCDSC",
+      "module_id": "23DC3PCDSC-M1",
+      "aliases": "",
+      "id": "23dc3pcdsc-data-types-primitive-and-non-primitiv"
+    },
+    {
+      "name": "Structures and pointers Dynamic memory allocation",
+      "subject_code": "23DC3PCDSC",
+      "module_id": "23DC3PCDSC-M1",
+      "aliases": "",
+      "id": "23dc3pcdsc-structures-and-pointers-dynamic-memor"
+    },
+    {
       "name": "allocating a block of memory",
       "subject_code": "23DC3PCDSC",
       "module_id": "23DC3PCDSC-M1",
@@ -130,11 +312,25 @@
       "id": "23dc3pcdsc-allocating-a-block-of-memory"
     },
     {
-      "name": "Linear list",
+      "name": "allocating multiple blocks of memory",
       "subject_code": "23DC3PCDSC",
-      "module_id": "23DC3PCDSC-M2",
+      "module_id": "23DC3PCDSC-M1",
       "aliases": "",
-      "id": "23dc3pcdsc-linear-list"
+      "id": "23dc3pcdsc-allocating-multiple-blocks-of-memory"
+    },
+    {
+      "name": "Releasing the used space",
+      "subject_code": "23DC3PCDSC",
+      "module_id": "23DC3PCDSC-M1",
+      "aliases": "",
+      "id": "23dc3pcdsc-releasing-the-used-space"
+    },
+    {
+      "name": "Free Altering the size of memory",
+      "subject_code": "23DC3PCDSC",
+      "module_id": "23DC3PCDSC-M1",
+      "aliases": "",
+      "id": "23dc3pcdsc-free-altering-the-size-of-memory"
     },
     {
       "name": "Singly linked list implementation",
@@ -144,11 +340,53 @@
       "id": "23dc3pcdsc-singly-linked-list-implementation"
     },
     {
+      "name": "deletion and searching operations on linear list",
+      "subject_code": "23DC3PCDSC",
+      "module_id": "23DC3PCDSC-M2",
+      "aliases": "",
+      "id": "23dc3pcdsc-deletion-and-searching-operations-on-"
+    },
+    {
       "name": "circularly linked lists- insertion",
       "subject_code": "23DC3PCDSC",
       "module_id": "23DC3PCDSC-M2",
       "aliases": "",
       "id": "23dc3pcdsc-circularly-linked-lists-insertion"
+    },
+    {
+      "name": "doubly linked list implementation",
+      "subject_code": "23DC3PCDSC",
+      "module_id": "23DC3PCDSC-M2",
+      "aliases": "",
+      "id": "23dc3pcdsc-doubly-linked-list-implementation"
+    },
+    {
+      "name": "deletion and searching operations",
+      "subject_code": "23DC3PCDSC",
+      "module_id": "23DC3PCDSC-M2",
+      "aliases": "",
+      "id": "23dc3pcdsc-deletion-and-searching-operations"
+    },
+    {
+      "name": "maintaining directory of names",
+      "subject_code": "23DC3PCDSC",
+      "module_id": "23DC3PCDSC-M2",
+      "aliases": "",
+      "id": "23dc3pcdsc-maintaining-directory-of-names"
+    },
+    {
+      "name": "Manipulation of polynomials (addition)",
+      "subject_code": "23DC3PCDSC",
+      "module_id": "23DC3PCDSC-M2",
+      "aliases": "",
+      "id": "23dc3pcdsc-manipulation-of-polynomials-addition"
+    },
+    {
+      "name": "representing sparse matrices",
+      "subject_code": "23DC3PCDSC",
+      "module_id": "23DC3PCDSC-M2",
+      "aliases": "",
+      "id": "23dc3pcdsc-representing-sparse-matrices"
     },
     {
       "name": "array representations of stacks",
@@ -158,6 +396,13 @@
       "id": "23dc3pcdsc-array-representations-of-stacks"
     },
     {
+      "name": "stack applications - infix to postfix conversion",
+      "subject_code": "23DC3PCDSC",
+      "module_id": "23DC3PCDSC-M3",
+      "aliases": "",
+      "id": "23dc3pcdsc-stack-applications-infix-to-postfix-c"
+    },
+    {
       "name": "postfix expression evaluation",
       "subject_code": "23DC3PCDSC",
       "module_id": "23DC3PCDSC-M3",
@@ -165,11 +410,46 @@
       "id": "23dc3pcdsc-postfix-expression-evaluation"
     },
     {
-      "name": "and function call tracing",
+      "name": "linear queue operations",
       "subject_code": "23DC3PCDSC",
       "module_id": "23DC3PCDSC-M3",
       "aliases": "",
-      "id": "23dc3pcdsc-and-function-call-tracing"
+      "id": "23dc3pcdsc-linear-queue-operations"
+    },
+    {
+      "name": "circular queue",
+      "subject_code": "23DC3PCDSC",
+      "module_id": "23DC3PCDSC-M3",
+      "aliases": "",
+      "id": "23dc3pcdsc-circular-queue"
+    },
+    {
+      "name": "priority queues",
+      "subject_code": "23DC3PCDSC",
+      "module_id": "23DC3PCDSC-M3",
+      "aliases": "",
+      "id": "23dc3pcdsc-priority-queues"
+    },
+    {
+      "name": "double ended queues",
+      "subject_code": "23DC3PCDSC",
+      "module_id": "23DC3PCDSC-M3",
+      "aliases": "",
+      "id": "23dc3pcdsc-double-ended-queues"
+    },
+    {
+      "name": "Applications of Queues",
+      "subject_code": "23DC3PCDSC",
+      "module_id": "23DC3PCDSC-M3",
+      "aliases": "",
+      "id": "23dc3pcdsc-applications-of-queues"
+    },
+    {
+      "name": "Stack and queue implementation using linked lists",
+      "subject_code": "23DC3PCDSC",
+      "module_id": "23DC3PCDSC-M3",
+      "aliases": "",
+      "id": "23dc3pcdsc-stack-and-queue-implementation-using-"
     },
     {
       "name": "tree representation",
@@ -193,11 +473,46 @@
       "id": "23dc3pcdsc-binary-tree"
     },
     {
-      "name": "Balanced Trees",
+      "name": "Binary tree representation",
       "subject_code": "23DC3PCDSC",
-      "module_id": "23DC3PCDSC-M5",
+      "module_id": "23DC3PCDSC-M4",
       "aliases": "",
-      "id": "23dc3pcdsc-balanced-trees"
+      "id": "23dc3pcdsc-binary-tree-representation"
+    },
+    {
+      "name": "binary tree properties",
+      "subject_code": "23DC3PCDSC",
+      "module_id": "23DC3PCDSC-M4",
+      "aliases": "",
+      "id": "23dc3pcdsc-binary-tree-properties"
+    },
+    {
+      "name": "binary tree traversals",
+      "subject_code": "23DC3PCDSC",
+      "module_id": "23DC3PCDSC-M4",
+      "aliases": "",
+      "id": "23dc3pcdsc-binary-tree-traversals"
+    },
+    {
+      "name": "binary tree implementation",
+      "subject_code": "23DC3PCDSC",
+      "module_id": "23DC3PCDSC-M4",
+      "aliases": "",
+      "id": "23dc3pcdsc-binary-tree-implementation"
+    },
+    {
+      "name": "Binary Search Tree operations and its implementation",
+      "subject_code": "23DC3PCDSC",
+      "module_id": "23DC3PCDSC-M4",
+      "aliases": "",
+      "id": "23dc3pcdsc-binary-search-tree-operations-and-its"
+    },
+    {
+      "name": "applications of trees",
+      "subject_code": "23DC3PCDSC",
+      "module_id": "23DC3PCDSC-M4",
+      "aliases": "",
+      "id": "23dc3pcdsc-applications-of-trees"
     },
     {
       "name": "AVL Trees",
@@ -214,18 +529,32 @@
       "id": "23dc3pcdsc-splay-trees"
     },
     {
-      "name": "Introduction to Database Systems",
-      "subject_code": "23DC3PCDBM",
-      "module_id": "23DC3PCDBM-M1",
+      "name": "Red- Black Trees \u2013 Definitions",
+      "subject_code": "23DC3PCDSC",
+      "module_id": "23DC3PCDSC-M5",
       "aliases": "",
-      "id": "23dc3pcdbm-introduction-to-database-systems"
+      "id": "23dc3pcdsc-red-black-trees-definitions"
     },
     {
-      "name": "An Example",
-      "subject_code": "23DC3PCDBM",
-      "module_id": "23DC3PCDBM-M1",
+      "name": "Rotation and other basic operations",
+      "subject_code": "23DC3PCDSC",
+      "module_id": "23DC3PCDSC-M5",
       "aliases": "",
-      "id": "23dc3pcdbm-an-example"
+      "id": "23dc3pcdsc-rotation-and-other-basic-operations"
+    },
+    {
+      "name": "BENGALURU-19 Autonomous Institute",
+      "subject_code": "23DC3PCDSC",
+      "module_id": "23DC3PCDSC-M5",
+      "aliases": "",
+      "id": "23dc3pcdsc-bengaluru-19-autonomous-institute"
+    },
+    {
+      "name": "Fundamentals of Data Structures in C Horowitz",
+      "subject_code": "23DC3PCDSC",
+      "module_id": "23DC3PCDSC-M5",
+      "aliases": "",
+      "id": "23dc3pcdsc-fundamentals-of-data-structures-in-c-"
     },
     {
       "name": "Characteristics of Database approach",
@@ -235,18 +564,60 @@
       "id": "23dc3pcdbm-characteristics-of-database-approach"
     },
     {
-      "name": "Entity Relation Model",
+      "name": "Advantages of using DBMS approach",
       "subject_code": "23DC3PCDBM",
-      "module_id": "23DC3PCDBM-M2",
+      "module_id": "23DC3PCDBM-M1",
       "aliases": "",
-      "id": "23dc3pcdbm-entity-relation-model"
+      "id": "23dc3pcdbm-advantages-of-using-dbms-approach"
     },
     {
-      "name": "a sample Database Application",
+      "name": "Database System Concepts and Architecture",
       "subject_code": "23DC3PCDBM",
-      "module_id": "23DC3PCDBM-M2",
+      "module_id": "23DC3PCDBM-M1",
       "aliases": "",
-      "id": "23dc3pcdbm-a-sample-database-application"
+      "id": "23dc3pcdbm-database-system-concepts-and-architec"
+    },
+    {
+      "name": "Data models",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M1",
+      "aliases": "",
+      "id": "23dc3pcdbm-data-models"
+    },
+    {
+      "name": "Schemas and instances",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M1",
+      "aliases": "",
+      "id": "23dc3pcdbm-schemas-and-instances"
+    },
+    {
+      "name": "Three schema architecture",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M1",
+      "aliases": "",
+      "id": "23dc3pcdbm-three-schema-architecture"
+    },
+    {
+      "name": "Basic retrieval queries in SQL",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M1",
+      "aliases": "",
+      "id": "23dc3pcdbm-basic-retrieval-queries-in-sql"
+    },
+    {
+      "name": "Delete and Update statements in SQL",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M1",
+      "aliases": "",
+      "id": "23dc3pcdbm-delete-and-update-statements-in-sql"
+    },
+    {
+      "name": "Additional features of SQL",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M1",
+      "aliases": "",
+      "id": "23dc3pcdbm-additional-features-of-sql"
     },
     {
       "name": "Entity types",
@@ -256,11 +627,67 @@
       "id": "23dc3pcdbm-entity-types"
     },
     {
-      "name": "Relation Algebra",
+      "name": "Entity Sets",
       "subject_code": "23DC3PCDBM",
-      "module_id": "23DC3PCDBM-M3",
+      "module_id": "23DC3PCDBM-M2",
       "aliases": "",
-      "id": "23dc3pcdbm-relation-algebra"
+      "id": "23dc3pcdbm-entity-sets"
+    },
+    {
+      "name": "Attributes and Keys",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M2",
+      "aliases": "",
+      "id": "23dc3pcdbm-attributes-and-keys"
+    },
+    {
+      "name": "Relationship Types",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M2",
+      "aliases": "",
+      "id": "23dc3pcdbm-relationship-types"
+    },
+    {
+      "name": "Relationship Sets",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M2",
+      "aliases": "",
+      "id": "23dc3pcdbm-relationship-sets"
+    },
+    {
+      "name": "Roles and Structural Constraints",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M2",
+      "aliases": "",
+      "id": "23dc3pcdbm-roles-and-structural-constraints"
+    },
+    {
+      "name": "Weak Entity types",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M2",
+      "aliases": "",
+      "id": "23dc3pcdbm-weak-entity-types"
+    },
+    {
+      "name": "Refining the ER Design",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M2",
+      "aliases": "",
+      "id": "23dc3pcdbm-refining-the-er-design"
+    },
+    {
+      "name": "ER Diagrams",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M2",
+      "aliases": "",
+      "id": "23dc3pcdbm-er-diagrams"
+    },
+    {
+      "name": "Relationship Types of Degree Higher than two",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M2",
+      "aliases": "",
+      "id": "23dc3pcdbm-relationship-types-of-degree-higher-t"
     },
     {
       "name": "Unary Relational Operations",
@@ -277,11 +704,60 @@
       "id": "23dc3pcdbm-select-and-project"
     },
     {
-      "name": "Transaction Processing Concepts",
+      "name": "Relational Algebra Operations from Set Theory",
       "subject_code": "23DC3PCDBM",
-      "module_id": "23DC3PCDBM-M4",
+      "module_id": "23DC3PCDBM-M3",
       "aliases": "",
-      "id": "23dc3pcdbm-transaction-processing-concepts"
+      "id": "23dc3pcdbm-relational-algebra-operations-from-se"
+    },
+    {
+      "name": "Binary Relational Operations",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M3",
+      "aliases": "",
+      "id": "23dc3pcdbm-binary-relational-operations"
+    },
+    {
+      "name": "JOIN and DIVISION",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M3",
+      "aliases": "",
+      "id": "23dc3pcdbm-join-and-division"
+    },
+    {
+      "name": "Additional Relational Operations",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M3",
+      "aliases": "",
+      "id": "23dc3pcdbm-additional-relational-operations"
+    },
+    {
+      "name": "Examples of Queries in Relational Algebra",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M3",
+      "aliases": "",
+      "id": "23dc3pcdbm-examples-of-queries-in-relational-alg"
+    },
+    {
+      "name": "Informal Design Guidelines for Relation Schemas",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M3",
+      "aliases": "",
+      "id": "23dc3pcdbm-informal-design-guidelines-for-relati"
+    },
+    {
+      "name": "Functional Dependencies",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M3",
+      "aliases": "",
+      "id": "23dc3pcdbm-functional-dependencies"
+    },
+    {
+      "name": "Normal Forms Based on Primary Keys",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M3",
+      "aliases": "",
+      "id": "23dc3pcdbm-normal-forms-based-on-primary-keys"
     },
     {
       "name": "Introduction to Transaction Processing",
@@ -298,11 +774,39 @@
       "id": "23dc3pcdbm-transaction-and-system-concepts"
     },
     {
-      "name": "Storage Systems",
+      "name": "Desirable Properties of Transactions",
       "subject_code": "23DC3PCDBM",
-      "module_id": "23DC3PCDBM-M5",
+      "module_id": "23DC3PCDBM-M4",
       "aliases": "",
-      "id": "23dc3pcdbm-storage-systems"
+      "id": "23dc3pcdbm-desirable-properties-of-transactions"
+    },
+    {
+      "name": "Characterizing Schedules Based on Recoverability",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M4",
+      "aliases": "",
+      "id": "23dc3pcdbm-characterizing-schedules-based-on-rec"
+    },
+    {
+      "name": "Characterizing Schedules Based on Serializability",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M4",
+      "aliases": "",
+      "id": "23dc3pcdbm-characterizing-schedules-based-on-ser"
+    },
+    {
+      "name": "Transaction Support in SQL",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M4",
+      "aliases": "",
+      "id": "23dc3pcdbm-transaction-support-in-sql"
+    },
+    {
+      "name": "Two-Phase Locking Techniques for Concurrency Control",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M4",
+      "aliases": "",
+      "id": "23dc3pcdbm-two-phase-locking-techniques-for-conc"
     },
     {
       "name": "Overview of Physical Storage Media",
@@ -319,11 +823,60 @@
       "id": "23dc3pcdbm-storage-interfaces"
     },
     {
-      "name": "Introduction to AI",
-      "subject_code": "23AI3PCIAI",
-      "module_id": "23AI3PCIAI-M1",
+      "name": "Magnetic Disks",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M5",
       "aliases": "",
-      "id": "23ai3pciai-introduction-to-ai"
+      "id": "23dc3pcdbm-magnetic-disks"
+    },
+    {
+      "name": "Flash Memory",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M5",
+      "aliases": "",
+      "id": "23dc3pcdbm-flash-memory"
+    },
+    {
+      "name": "Disk-Block Access",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M5",
+      "aliases": "",
+      "id": "23dc3pcdbm-disk-block-access"
+    },
+    {
+      "name": "Ordered Indices",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M5",
+      "aliases": "",
+      "id": "23dc3pcdbm-ordered-indices"
+    },
+    {
+      "name": "B+-Tree Index Files",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M5",
+      "aliases": "",
+      "id": "23dc3pcdbm-b-tree-index-files"
+    },
+    {
+      "name": "B+-Tree Extensions",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M5",
+      "aliases": "",
+      "id": "23dc3pcdbm-b-tree-extensions"
+    },
+    {
+      "name": "Hash Indices",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M5",
+      "aliases": "",
+      "id": "23dc3pcdbm-hash-indices"
+    },
+    {
+      "name": "Multiple-Key Access",
+      "subject_code": "23DC3PCDBM",
+      "module_id": "23DC3PCDBM-M5",
+      "aliases": "",
+      "id": "23dc3pcdbm-multiple-key-access"
     },
     {
       "name": "Foundations of Artificial Intelligence",
@@ -340,11 +893,60 @@
       "id": "23ai3pciai-history-of-artificial-intelligence"
     },
     {
-      "name": "Heuristic Search Strategies",
+      "name": "Intelligent Agents \u2013 Agents and Environments",
       "subject_code": "23AI3PCIAI",
-      "module_id": "23AI3PCIAI-M2",
+      "module_id": "23AI3PCIAI-M1",
       "aliases": "",
-      "id": "23ai3pciai-heuristic-search-strategies"
+      "id": "23ai3pciai-intelligent-agents-agents-and-environ"
+    },
+    {
+      "name": "Concept of rationality",
+      "subject_code": "23AI3PCIAI",
+      "module_id": "23AI3PCIAI-M1",
+      "aliases": "",
+      "id": "23ai3pciai-concept-of-rationality"
+    },
+    {
+      "name": "Problems solving Agents",
+      "subject_code": "23AI3PCIAI",
+      "module_id": "23AI3PCIAI-M1",
+      "aliases": "",
+      "id": "23ai3pciai-problems-solving-agents"
+    },
+    {
+      "name": "Example problems",
+      "subject_code": "23AI3PCIAI",
+      "module_id": "23AI3PCIAI-M1",
+      "aliases": "",
+      "id": "23ai3pciai-example-problems"
+    },
+    {
+      "name": "Searching for solutions",
+      "subject_code": "23AI3PCIAI",
+      "module_id": "23AI3PCIAI-M1",
+      "aliases": "",
+      "id": "23ai3pciai-searching-for-solutions"
+    },
+    {
+      "name": "Uniformed Search strategies \u2013 Uniform cost search",
+      "subject_code": "23AI3PCIAI",
+      "module_id": "23AI3PCIAI-M1",
+      "aliases": "",
+      "id": "23ai3pciai-uniformed-search-strategies-uniform-c"
+    },
+    {
+      "name": "Breadth First Search",
+      "subject_code": "23AI3PCIAI",
+      "module_id": "23AI3PCIAI-M1",
+      "aliases": "",
+      "id": "23ai3pciai-breadth-first-search"
+    },
+    {
+      "name": "Depth First Search",
+      "subject_code": "23AI3PCIAI",
+      "module_id": "23AI3PCIAI-M1",
+      "aliases": "",
+      "id": "23ai3pciai-depth-first-search"
     },
     {
       "name": "Best-first Search",
@@ -354,11 +956,25 @@
       "id": "23ai3pciai-best-first-search"
     },
     {
-      "name": "A* algorithm",
+      "name": "Heuristic Functions Local Search & Optimization",
       "subject_code": "23AI3PCIAI",
       "module_id": "23AI3PCIAI-M2",
       "aliases": "",
-      "id": "23ai3pciai-a-algorithm"
+      "id": "23ai3pciai-heuristic-functions-local-search-opti"
+    },
+    {
+      "name": "Hill Climbing",
+      "subject_code": "23AI3PCIAI",
+      "module_id": "23AI3PCIAI-M2",
+      "aliases": "",
+      "id": "23ai3pciai-hill-climbing"
+    },
+    {
+      "name": "Genetic Algorithms",
+      "subject_code": "23AI3PCIAI",
+      "module_id": "23AI3PCIAI-M2",
+      "aliases": "",
+      "id": "23ai3pciai-genetic-algorithms"
     },
     {
       "name": "Constraint propagation",
@@ -382,6 +998,20 @@
       "id": "23ai3pciai-alpha-beta-search"
     },
     {
+      "name": "Stochastic games",
+      "subject_code": "23AI3PCIAI",
+      "module_id": "23AI3PCIAI-M3",
+      "aliases": "",
+      "id": "23ai3pciai-stochastic-games"
+    },
+    {
+      "name": "Partially observable games",
+      "subject_code": "23AI3PCIAI",
+      "module_id": "23AI3PCIAI-M3",
+      "aliases": "",
+      "id": "23ai3pciai-partially-observable-games"
+    },
+    {
       "name": "Logical Agents - Knowledge\u2013based agents",
       "subject_code": "23AI3PCIAI",
       "module_id": "23AI3PCIAI-M4",
@@ -389,18 +1019,60 @@
       "id": "23ai3pciai-logical-agents-knowledge-based-agents"
     },
     {
-      "name": "The Wumpus world",
-      "subject_code": "23AI3PCIAI",
-      "module_id": "23AI3PCIAI-M4",
-      "aliases": "",
-      "id": "23ai3pciai-the-wumpus-world"
-    },
-    {
       "name": "Propositional logic",
       "subject_code": "23AI3PCIAI",
       "module_id": "23AI3PCIAI-M4",
       "aliases": "",
       "id": "23ai3pciai-propositional-logic"
+    },
+    {
+      "name": "Reasoning patterns in Propositional Logic",
+      "subject_code": "23AI3PCIAI",
+      "module_id": "23AI3PCIAI-M4",
+      "aliases": "",
+      "id": "23ai3pciai-reasoning-patterns-in-propositional-l"
+    },
+    {
+      "name": "First Order Logic - Representation Revisited",
+      "subject_code": "23AI3PCIAI",
+      "module_id": "23AI3PCIAI-M4",
+      "aliases": "",
+      "id": "23ai3pciai-first-order-logic-representation-revi"
+    },
+    {
+      "name": "Syntax and Semantics of First Order logic",
+      "subject_code": "23AI3PCIAI",
+      "module_id": "23AI3PCIAI-M4",
+      "aliases": "",
+      "id": "23ai3pciai-syntax-and-semantics-of-first-order-l"
+    },
+    {
+      "name": "Using First Order logic",
+      "subject_code": "23AI3PCIAI",
+      "module_id": "23AI3PCIAI-M4",
+      "aliases": "",
+      "id": "23ai3pciai-using-first-order-logic"
+    },
+    {
+      "name": "Forward Chaining",
+      "subject_code": "23AI3PCIAI",
+      "module_id": "23AI3PCIAI-M4",
+      "aliases": "",
+      "id": "23ai3pciai-forward-chaining"
+    },
+    {
+      "name": "Backward Chaining",
+      "subject_code": "23AI3PCIAI",
+      "module_id": "23AI3PCIAI-M4",
+      "aliases": "",
+      "id": "23ai3pciai-backward-chaining"
+    },
+    {
+      "name": "Quantifying Uncertainty - Acting under Uncertainty",
+      "subject_code": "23AI3PCIAI",
+      "module_id": "23AI3PCIAI-M5",
+      "aliases": "",
+      "id": "23ai3pciai-quantifying-uncertainty-acting-under-"
     },
     {
       "name": "Basic Probability Notation",
@@ -424,11 +1096,25 @@
       "id": "23ai3pciai-baye-s-rule-and-its-use"
     },
     {
-      "name": "Introduction to Data Science",
-      "subject_code": "23DS3PCFDS",
-      "module_id": "23DS3PCFDS-M1",
+      "name": "Wumpus World Revisited",
+      "subject_code": "23AI3PCIAI",
+      "module_id": "23AI3PCIAI-M5",
       "aliases": "",
-      "id": "23ds3pcfds-introduction-to-data-science"
+      "id": "23ai3pciai-wumpus-world-revisited"
+    },
+    {
+      "name": "BENGALURU-19 Autonomous Institute",
+      "subject_code": "23AI3PCIAI",
+      "module_id": "23AI3PCIAI-M5",
+      "aliases": "",
+      "id": "23ai3pciai-bengaluru-19-autonomous-institute"
+    },
+    {
+      "name": "Artificial Intelligence Stuart J",
+      "subject_code": "23AI3PCIAI",
+      "module_id": "23AI3PCIAI-M5",
+      "aliases": "",
+      "id": "23ai3pciai-artificial-intelligence-stuart-j"
     },
     {
       "name": "Describing Data science",
@@ -438,18 +1124,60 @@
       "id": "23ds3pcfds-describing-data-science"
     },
     {
-      "name": "The data science Venn diagram",
+      "name": "Python for Data Science",
       "subject_code": "23DS3PCFDS",
       "module_id": "23DS3PCFDS-M1",
       "aliases": "",
-      "id": "23ds3pcfds-the-data-science-venn-diagram"
+      "id": "23ds3pcfds-python-for-data-science"
     },
     {
-      "name": "Statistics & Probability",
+      "name": "Data science case studies Types of Data",
       "subject_code": "23DS3PCFDS",
-      "module_id": "23DS3PCFDS-M2",
+      "module_id": "23DS3PCFDS-M1",
       "aliases": "",
-      "id": "23ds3pcfds-statistics-probability"
+      "id": "23ds3pcfds-data-science-case-studies-types-of-da"
+    },
+    {
+      "name": "structured versus unstructured data",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M1",
+      "aliases": "",
+      "id": "23ds3pcfds-structured-versus-unstructured-data"
+    },
+    {
+      "name": "quantitative versus qualitative data",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M1",
+      "aliases": "",
+      "id": "23ds3pcfds-quantitative-versus-qualitative-data"
+    },
+    {
+      "name": "interval and ratio Total information awareness",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M1",
+      "aliases": "",
+      "id": "23ds3pcfds-interval-and-ratio-total-information-"
+    },
+    {
+      "name": "Bonferroni\u2019s Principle",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M1",
+      "aliases": "",
+      "id": "23ds3pcfds-bonferroni-s-principle"
+    },
+    {
+      "name": "Rhine\u2019s paradox",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M1",
+      "aliases": "",
+      "id": "23ds3pcfds-rhine-s-paradox"
+    },
+    {
+      "name": "Defining research goals",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M1",
+      "aliases": "",
+      "id": "23ds3pcfds-defining-research-goals"
     },
     {
       "name": "Obtaining data",
@@ -466,11 +1194,60 @@
       "id": "23ds3pcfds-sampling-data"
     },
     {
-      "name": "Correlation Analysis",
+      "name": "Statistical measures",
       "subject_code": "23DS3PCFDS",
-      "module_id": "23DS3PCFDS-M3",
+      "module_id": "23DS3PCFDS-M2",
       "aliases": "",
-      "id": "23ds3pcfds-correlation-analysis"
+      "id": "23ds3pcfds-statistical-measures"
+    },
+    {
+      "name": "empirical rule",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M2",
+      "aliases": "",
+      "id": "23ds3pcfds-empirical-rule"
+    },
+    {
+      "name": "Points estimates",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M2",
+      "aliases": "",
+      "id": "23ds3pcfds-points-estimates"
+    },
+    {
+      "name": "Sampling distributions",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M2",
+      "aliases": "",
+      "id": "23ds3pcfds-sampling-distributions"
+    },
+    {
+      "name": "Confidence intervals",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M2",
+      "aliases": "",
+      "id": "23ds3pcfds-confidence-intervals"
+    },
+    {
+      "name": "Hypothesis Tests",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M2",
+      "aliases": "",
+      "id": "23ds3pcfds-hypothesis-tests"
+    },
+    {
+      "name": "Conducting a hypothesis test",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M2",
+      "aliases": "",
+      "id": "23ds3pcfds-conducting-a-hypothesis-test"
+    },
+    {
+      "name": "One sample t-tests",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M2",
+      "aliases": "",
+      "id": "23ds3pcfds-one-sample-t-tests"
     },
     {
       "name": "Types of correlation",
@@ -487,11 +1264,60 @@
       "id": "23ds3pcfds-correlation-coefficient"
     },
     {
-      "name": "Dealing with missing data",
+      "name": "Regression Analysis",
       "subject_code": "23DS3PCFDS",
-      "module_id": "23DS3PCFDS-M4",
+      "module_id": "23DS3PCFDS-M3",
       "aliases": "",
-      "id": "23ds3pcfds-dealing-with-missing-data"
+      "id": "23ds3pcfds-regression-analysis"
+    },
+    {
+      "name": "Linear Regression",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M3",
+      "aliases": "",
+      "id": "23ds3pcfds-linear-regression"
+    },
+    {
+      "name": "Simple Linear Regression",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M3",
+      "aliases": "",
+      "id": "23ds3pcfds-simple-linear-regression"
+    },
+    {
+      "name": "Multilinear Regression,p-values",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M3",
+      "aliases": "",
+      "id": "23ds3pcfds-multilinear-regression-p-values"
+    },
+    {
+      "name": "Logistic Regression",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M3",
+      "aliases": "",
+      "id": "23ds3pcfds-logistic-regression"
+    },
+    {
+      "name": "Multinomial logistic regression",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M3",
+      "aliases": "",
+      "id": "23ds3pcfds-multinomial-logistic-regression"
+    },
+    {
+      "name": "Time-Series Model",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M3",
+      "aliases": "",
+      "id": "23ds3pcfds-time-series-model"
+    },
+    {
+      "name": "Receiver Operating Characteristic",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M3",
+      "aliases": "",
+      "id": "23ds3pcfds-receiver-operating-characteristic"
     },
     {
       "name": "single and multiple data imputation",
@@ -508,11 +1334,60 @@
       "id": "23ds3pcfds-entropy-based-techniques"
     },
     {
-      "name": "Data Analytics on Text",
+      "name": "Monte Carlo and MCMC simulations",
       "subject_code": "23DS3PCFDS",
-      "module_id": "23DS3PCFDS-M5",
+      "module_id": "23DS3PCFDS-M4",
       "aliases": "",
-      "id": "23ds3pcfds-data-analytics-on-text"
+      "id": "23ds3pcfds-monte-carlo-and-mcmc-simulations"
+    },
+    {
+      "name": "Correcting inconsistent data",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M4",
+      "aliases": "",
+      "id": "23ds3pcfds-correcting-inconsistent-data"
+    },
+    {
+      "name": "Entity resolution",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M4",
+      "aliases": "",
+      "id": "23ds3pcfds-entity-resolution"
+    },
+    {
+      "name": "Pairwise Matching",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M4",
+      "aliases": "",
+      "id": "23ds3pcfds-pairwise-matching"
+    },
+    {
+      "name": "Fellegi-Sunter Model Dimensionality Reduction",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M4",
+      "aliases": "",
+      "id": "23ds3pcfds-fellegi-sunter-model-dimensionality-r"
+    },
+    {
+      "name": "Eigenvalues and Eigenvectors of Symmetric Matrices:Definitions",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M4",
+      "aliases": "",
+      "id": "23ds3pcfds-eigenvalues-and-eigenvectors-of-symme"
+    },
+    {
+      "name": "Computing Eigenvalues and Eigenvectors",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M4",
+      "aliases": "",
+      "id": "23ds3pcfds-computing-eigenvalues-and-eigenvector"
+    },
+    {
+      "name": "Finding Eigenpairs by Power Iteration",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M4",
+      "aliases": "",
+      "id": "23ds3pcfds-finding-eigenpairs-by-power-iteration"
     },
     {
       "name": "Cleaning and Parsing",
@@ -529,11 +1404,46 @@
       "id": "23ds3pcfds-text-mining"
     },
     {
-      "name": "A Introduction",
+      "name": "Part-of-Speech Tagging",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M5",
+      "aliases": "",
+      "id": "23ds3pcfds-part-of-speech-tagging"
+    },
+    {
+      "name": "Text Analytics Pipeline",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M5",
+      "aliases": "",
+      "id": "23ds3pcfds-text-analytics-pipeline"
+    },
+    {
+      "name": "Major components of NLP",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M5",
+      "aliases": "",
+      "id": "23ds3pcfds-major-components-of-nlp"
+    },
+    {
+      "name": "stages of NLP",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M5",
+      "aliases": "",
+      "id": "23ds3pcfds-stages-of-nlp"
+    },
+    {
+      "name": "BENGALURU-19 Autonomous Institute",
+      "subject_code": "23DS3PCFDS",
+      "module_id": "23DS3PCFDS-M5",
+      "aliases": "",
+      "id": "23ds3pcfds-bengaluru-19-autonomous-institute"
+    },
+    {
+      "name": "integrate with databases and external services",
       "subject_code": "22CS3AEFWD",
       "module_id": "22CS3AEFWD-M1",
       "aliases": "",
-      "id": "22cs3aefwd-a-introduction"
+      "id": "22cs3aefwd-integrate-with-databases-and-external"
     },
     {
       "name": "Under this project work",
@@ -550,11 +1460,25 @@
       "id": "22cs3aefwd-node-js"
     },
     {
-      "name": "Introduction to Finite Automata",
-      "subject_code": "23DC4ESTOC",
-      "module_id": "23DC4ESTOC-M1",
+      "name": "during Class/Lab hours as per the allotment",
+      "subject_code": "22CS3AEFWD",
+      "module_id": "22CS3AEFWD-M1",
       "aliases": "",
-      "id": "23dc4estoc-introduction-to-finite-automata"
+      "id": "22cs3aefwd-during-class-lab-hours-as-per-the-all"
+    },
+    {
+      "name": "BENGALURU-19 Autonomous Institute",
+      "subject_code": "22CS3AEFWD",
+      "module_id": "22CS3AEFWD-M1",
+      "aliases": "",
+      "id": "22cs3aefwd-bengaluru-19-autonomous-institute"
+    },
+    {
+      "name": "innovative solutions",
+      "subject_code": "22CS3AEFWD",
+      "module_id": "22CS3AEFWD-M1",
+      "aliases": "",
+      "id": "22cs3aefwd-innovative-solutions"
     },
     {
       "name": "Central Concepts of Automata Theory",
@@ -571,11 +1495,32 @@
       "id": "23dc4estoc-deterministic-finite-automata-dfa"
     },
     {
-      "name": "Regular Expressions and Languages",
+      "name": "Nondeterministic Finite Automata (NFA)",
       "subject_code": "23DC4ESTOC",
-      "module_id": "23DC4ESTOC-M2",
+      "module_id": "23DC4ESTOC-M1",
       "aliases": "",
-      "id": "23dc4estoc-regular-expressions-and-languages"
+      "id": "23dc4estoc-nondeterministic-finite-automata-nfa"
+    },
+    {
+      "name": "Finite Automata with Epsilon Transition",
+      "subject_code": "23DC4ESTOC",
+      "module_id": "23DC4ESTOC-M1",
+      "aliases": "",
+      "id": "23dc4estoc-finite-automata-with-epsilon-transiti"
+    },
+    {
+      "name": "NP Problems solvable in Polynomial Time",
+      "subject_code": "23DC4ESTOC",
+      "module_id": "23DC4ESTOC-M1",
+      "aliases": "",
+      "id": "23dc4estoc-np-problems-solvable-in-polynomial-ti"
+    },
+    {
+      "name": "Satisfiability Problem",
+      "subject_code": "23DC4ESTOC",
+      "module_id": "23DC4ESTOC-M1",
+      "aliases": "",
+      "id": "23dc4estoc-satisfiability-problem"
     },
     {
       "name": "Regular Expressions",
@@ -590,6 +1535,34 @@
       "module_id": "23DC4ESTOC-M2",
       "aliases": "",
       "id": "23dc4estoc-finite-automata-and-regular-expressio"
+    },
+    {
+      "name": "Applications of Regular Expressions",
+      "subject_code": "23DC4ESTOC",
+      "module_id": "23DC4ESTOC-M2",
+      "aliases": "",
+      "id": "23dc4estoc-applications-of-regular-expressions"
+    },
+    {
+      "name": "Proving Languages Not to Be Regular",
+      "subject_code": "23DC4ESTOC",
+      "module_id": "23DC4ESTOC-M2",
+      "aliases": "",
+      "id": "23dc4estoc-proving-languages-not-to-be-regular"
+    },
+    {
+      "name": "Closure Properties of Regular Languages",
+      "subject_code": "23DC4ESTOC",
+      "module_id": "23DC4ESTOC-M2",
+      "aliases": "",
+      "id": "23dc4estoc-closure-properties-of-regular-languag"
+    },
+    {
+      "name": "Equivalence and Minimization of Automata",
+      "subject_code": "23DC4ESTOC",
+      "module_id": "23DC4ESTOC-M2",
+      "aliases": "",
+      "id": "23dc4estoc-equivalence-and-minimization-of-autom"
     },
     {
       "name": "Context Free Grammars",
@@ -613,11 +1586,53 @@
       "id": "23dc4estoc-applications-of-context-free-grammars"
     },
     {
-      "name": "Pushdown Automata",
+      "name": "Ambiguity in Grammars and Languages",
       "subject_code": "23DC4ESTOC",
-      "module_id": "23DC4ESTOC-M4",
+      "module_id": "23DC4ESTOC-M3",
       "aliases": "",
-      "id": "23dc4estoc-pushdown-automata"
+      "id": "23dc4estoc-ambiguity-in-grammars-and-languages"
+    },
+    {
+      "name": "Eliminating Useless Symbols",
+      "subject_code": "23DC4ESTOC",
+      "module_id": "23DC4ESTOC-M3",
+      "aliases": "",
+      "id": "23dc4estoc-eliminating-useless-symbols"
+    },
+    {
+      "name": "Computing the Generating and Reachable Symbols",
+      "subject_code": "23DC4ESTOC",
+      "module_id": "23DC4ESTOC-M3",
+      "aliases": "",
+      "id": "23dc4estoc-computing-the-generating-and-reachabl"
+    },
+    {
+      "name": "Eliminating Epsilon Productions",
+      "subject_code": "23DC4ESTOC",
+      "module_id": "23DC4ESTOC-M3",
+      "aliases": "",
+      "id": "23dc4estoc-eliminating-epsilon-productions"
+    },
+    {
+      "name": "Eliminating Unit Productions",
+      "subject_code": "23DC4ESTOC",
+      "module_id": "23DC4ESTOC-M3",
+      "aliases": "",
+      "id": "23dc4estoc-eliminating-unit-productions"
+    },
+    {
+      "name": "Chomsky Normal Form",
+      "subject_code": "23DC4ESTOC",
+      "module_id": "23DC4ESTOC-M3",
+      "aliases": "",
+      "id": "23dc4estoc-chomsky-normal-form"
+    },
+    {
+      "name": "Greibach Normal form",
+      "subject_code": "23DC4ESTOC",
+      "module_id": "23DC4ESTOC-M3",
+      "aliases": "",
+      "id": "23dc4estoc-greibach-normal-form"
     },
     {
       "name": "Definition of the Pushdown Automaton",
@@ -627,18 +1642,25 @@
       "id": "23dc4estoc-definition-of-the-pushdown-automaton"
     },
     {
-      "name": "The Languages of a PDA",
+      "name": "Equivalence of PDA\u2019s and CFG\u2019s",
       "subject_code": "23DC4ESTOC",
       "module_id": "23DC4ESTOC-M4",
       "aliases": "",
-      "id": "23dc4estoc-the-languages-of-a-pda"
+      "id": "23dc4estoc-equivalence-of-pda-s-and-cfg-s"
     },
     {
-      "name": "Introduction to Turing Machine",
+      "name": "Deterministic Pushdown Automata",
       "subject_code": "23DC4ESTOC",
-      "module_id": "23DC4ESTOC-M5",
+      "module_id": "23DC4ESTOC-M4",
       "aliases": "",
-      "id": "23dc4estoc-introduction-to-turing-machine"
+      "id": "23dc4estoc-deterministic-pushdown-automata"
+    },
+    {
+      "name": "Closure Properties of Context Free Languages",
+      "subject_code": "23DC4ESTOC",
+      "module_id": "23DC4ESTOC-M4",
+      "aliases": "",
+      "id": "23dc4estoc-closure-properties-of-context-free-la"
     },
     {
       "name": "Problems That Computers Cannot Solve",
@@ -648,18 +1670,67 @@
       "id": "23dc4estoc-problems-that-computers-cannot-solve"
     },
     {
-      "name": "The Turing Machine",
+      "name": "Programming Techniques for Turing Machines",
       "subject_code": "23DC4ESTOC",
       "module_id": "23DC4ESTOC-M5",
       "aliases": "",
-      "id": "23dc4estoc-the-turing-machine"
+      "id": "23dc4estoc-programming-techniques-for-turing-mac"
     },
     {
-      "name": "Introduction to Operating Systems",
-      "subject_code": "23DC4PCOPS",
-      "module_id": "23DC4PCOPS-M1",
+      "name": "Extensions to the Basic Turing Machine",
+      "subject_code": "23DC4ESTOC",
+      "module_id": "23DC4ESTOC-M5",
       "aliases": "",
-      "id": "23dc4pcops-introduction-to-operating-systems"
+      "id": "23dc4estoc-extensions-to-the-basic-turing-machin"
+    },
+    {
+      "name": "Restricted Turing Machines",
+      "subject_code": "23DC4ESTOC",
+      "module_id": "23DC4ESTOC-M5",
+      "aliases": "",
+      "id": "23dc4estoc-restricted-turing-machines"
+    },
+    {
+      "name": "Turing Machines and Computers",
+      "subject_code": "23DC4ESTOC",
+      "module_id": "23DC4ESTOC-M5",
+      "aliases": "",
+      "id": "23dc4estoc-turing-machines-and-computers"
+    },
+    {
+      "name": "Definition of Post Correspondence Problem",
+      "subject_code": "23DC4ESTOC",
+      "module_id": "23DC4ESTOC-M5",
+      "aliases": "",
+      "id": "23dc4estoc-definition-of-post-correspondence-pro"
+    },
+    {
+      "name": "Introduction to Automata Theory",
+      "subject_code": "23DC4ESTOC",
+      "module_id": "23DC4ESTOC-M5",
+      "aliases": "",
+      "id": "23dc4estoc-introduction-to-automata-theory"
+    },
+    {
+      "name": "Languages and Computation John E",
+      "subject_code": "23DC4ESTOC",
+      "module_id": "23DC4ESTOC-M5",
+      "aliases": "",
+      "id": "23dc4estoc-languages-and-computation-john-e"
+    },
+    {
+      "name": "Hop croft",
+      "subject_code": "23DC4ESTOC",
+      "module_id": "23DC4ESTOC-M5",
+      "aliases": "",
+      "id": "23dc4estoc-hop-croft"
+    },
+    {
+      "name": "Rajeev Motwani",
+      "subject_code": "23DC4ESTOC",
+      "module_id": "23DC4ESTOC-M5",
+      "aliases": "",
+      "id": "23dc4estoc-rajeev-motwani"
     },
     {
       "name": "What operating systems do",
@@ -674,6 +1745,62 @@
       "module_id": "23DC4PCOPS-M1",
       "aliases": "",
       "id": "23dc4pcops-operating-system-operations"
+    },
+    {
+      "name": "Process management",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M1",
+      "aliases": "",
+      "id": "23dc4pcops-process-management"
+    },
+    {
+      "name": "Memory management",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M1",
+      "aliases": "",
+      "id": "23dc4pcops-memory-management"
+    },
+    {
+      "name": "Storage management",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M1",
+      "aliases": "",
+      "id": "23dc4pcops-storage-management"
+    },
+    {
+      "name": "Protection and security System Structures",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M1",
+      "aliases": "",
+      "id": "23dc4pcops-protection-and-security-system-struct"
+    },
+    {
+      "name": "Operating System Services",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M1",
+      "aliases": "",
+      "id": "23dc4pcops-operating-system-services"
+    },
+    {
+      "name": "System calls",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M1",
+      "aliases": "",
+      "id": "23dc4pcops-system-calls"
+    },
+    {
+      "name": "Operating System design and implementation",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M1",
+      "aliases": "",
+      "id": "23dc4pcops-operating-system-design-and-implement"
+    },
+    {
+      "name": "Operating System structure",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M1",
+      "aliases": "",
+      "id": "23dc4pcops-operating-system-structure"
     },
     {
       "name": "Process Concept",
@@ -697,6 +1824,55 @@
       "id": "23dc4pcops-operations-on-processes"
     },
     {
+      "name": "Inter-process Communication",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M2",
+      "aliases": "",
+      "id": "23dc4pcops-inter-process-communication"
+    },
+    {
+      "name": "Multi-core Programming",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M2",
+      "aliases": "",
+      "id": "23dc4pcops-multi-core-programming"
+    },
+    {
+      "name": "Multithreading Models",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M2",
+      "aliases": "",
+      "id": "23dc4pcops-multithreading-models"
+    },
+    {
+      "name": "Implicit Threading",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M2",
+      "aliases": "",
+      "id": "23dc4pcops-implicit-threading"
+    },
+    {
+      "name": "Threading Issues",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M2",
+      "aliases": "",
+      "id": "23dc4pcops-threading-issues"
+    },
+    {
+      "name": "Process Synchronization-Background",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M2",
+      "aliases": "",
+      "id": "23dc4pcops-process-synchronization-background"
+    },
+    {
+      "name": "Synchronization hardware",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M2",
+      "aliases": "",
+      "id": "23dc4pcops-synchronization-hardware"
+    },
+    {
       "name": "CPU Scheduling- Basic concepts",
       "subject_code": "23DC4PCOPS",
       "module_id": "23DC4PCOPS-M3",
@@ -718,11 +1894,53 @@
       "id": "23dc4pcops-scheduling-algorithms"
     },
     {
-      "name": "Memory Management Strategies",
+      "name": "Multiple-Processor scheduling",
       "subject_code": "23DC4PCOPS",
-      "module_id": "23DC4PCOPS-M4",
+      "module_id": "23DC4PCOPS-M3",
       "aliases": "",
-      "id": "23dc4pcops-memory-management-strategies"
+      "id": "23dc4pcops-multiple-processor-scheduling"
+    },
+    {
+      "name": "System Model",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M3",
+      "aliases": "",
+      "id": "23dc4pcops-system-model"
+    },
+    {
+      "name": "Deadlock characterization",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M3",
+      "aliases": "",
+      "id": "23dc4pcops-deadlock-characterization"
+    },
+    {
+      "name": "Methods for handling deadlocks",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M3",
+      "aliases": "",
+      "id": "23dc4pcops-methods-for-handling-deadlocks"
+    },
+    {
+      "name": "Deadlock prevention",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M3",
+      "aliases": "",
+      "id": "23dc4pcops-deadlock-prevention"
+    },
+    {
+      "name": "Deadlock avoidance",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M3",
+      "aliases": "",
+      "id": "23dc4pcops-deadlock-avoidance"
+    },
+    {
+      "name": "Deadlock detection and recovery from deadlock",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M3",
+      "aliases": "",
+      "id": "23dc4pcops-deadlock-detection-and-recovery-from-"
     },
     {
       "name": "Contiguous memory allocation",
@@ -739,11 +1957,25 @@
       "id": "23dc4pcops-structure-of-page-table"
     },
     {
-      "name": "Virtual Machines",
+      "name": "Virtual Memory Management- Background",
       "subject_code": "23DC4PCOPS",
-      "module_id": "23DC4PCOPS-M5",
+      "module_id": "23DC4PCOPS-M4",
       "aliases": "",
-      "id": "23dc4pcops-virtual-machines"
+      "id": "23dc4pcops-virtual-memory-management-background"
+    },
+    {
+      "name": "Demand paging",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M4",
+      "aliases": "",
+      "id": "23dc4pcops-demand-paging"
+    },
+    {
+      "name": "Page replacement",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M4",
+      "aliases": "",
+      "id": "23dc4pcops-page-replacement"
     },
     {
       "name": "Benefits and features",
@@ -758,6 +1990,55 @@
       "module_id": "23DC4PCOPS-M5",
       "aliases": "",
       "id": "23dc4pcops-building-blocks"
+    },
+    {
+      "name": "Types of Virtual Machines and their implementations",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M5",
+      "aliases": "",
+      "id": "23dc4pcops-types-of-virtual-machines-and-their-i"
+    },
+    {
+      "name": "Virtualization and Operating System Components",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M5",
+      "aliases": "",
+      "id": "23dc4pcops-virtualization-and-operating-system-c"
+    },
+    {
+      "name": "Protection Rings Case Study",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M5",
+      "aliases": "",
+      "id": "23dc4pcops-protection-rings-case-study"
+    },
+    {
+      "name": "Operating System Concepts Abraham Silberschatz",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M5",
+      "aliases": "",
+      "id": "23dc4pcops-operating-system-concepts-abraham-sil"
+    },
+    {
+      "name": "BENGALURU-19 Autonomous Institute",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M5",
+      "aliases": "",
+      "id": "23dc4pcops-bengaluru-19-autonomous-institute"
+    },
+    {
+      "name": "Greg Gagne 2",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M5",
+      "aliases": "",
+      "id": "23dc4pcops-greg-gagne-2"
+    },
+    {
+      "name": "Operating System",
+      "subject_code": "23DC4PCOPS",
+      "module_id": "23DC4PCOPS-M5",
+      "aliases": "",
+      "id": "23dc4pcops-operating-system"
     },
     {
       "name": "Data Communications",
@@ -781,11 +2062,46 @@
       "id": "23ds4pccon-network-models"
     },
     {
-      "name": "Data Link Layer",
+      "name": "Protocol Layering",
       "subject_code": "23DS4PCCON",
-      "module_id": "23DS4PCCON-M2",
+      "module_id": "23DS4PCCON-M1",
       "aliases": "",
-      "id": "23ds4pccon-data-link-layer"
+      "id": "23ds4pccon-protocol-layering"
+    },
+    {
+      "name": "Reference Models",
+      "subject_code": "23DS4PCCON",
+      "module_id": "23DS4PCCON-M1",
+      "aliases": "",
+      "id": "23ds4pccon-reference-models"
+    },
+    {
+      "name": "Physical Layer",
+      "subject_code": "23DS4PCCON",
+      "module_id": "23DS4PCCON-M1",
+      "aliases": "",
+      "id": "23ds4pccon-physical-layer"
+    },
+    {
+      "name": "Data and signals Digital Transmission",
+      "subject_code": "23DS4PCCON",
+      "module_id": "23DS4PCCON-M1",
+      "aliases": "",
+      "id": "23ds4pccon-data-and-signals-digital-transmission"
+    },
+    {
+      "name": "Circuit Switched Networks",
+      "subject_code": "23DS4PCCON",
+      "module_id": "23DS4PCCON-M1",
+      "aliases": "",
+      "id": "23ds4pccon-circuit-switched-networks"
+    },
+    {
+      "name": "Packet Switching",
+      "subject_code": "23DS4PCCON",
+      "module_id": "23DS4PCCON-M1",
+      "aliases": "",
+      "id": "23ds4pccon-packet-switching"
     },
     {
       "name": "Link Layer Addressing",
@@ -802,11 +2118,46 @@
       "id": "23ds4pccon-error-detection-and-correction"
     },
     {
-      "name": "Network Layer",
+      "name": "Block Coding",
       "subject_code": "23DS4PCCON",
-      "module_id": "23DS4PCCON-M3",
+      "module_id": "23DS4PCCON-M2",
       "aliases": "",
-      "id": "23ds4pccon-network-layer"
+      "id": "23ds4pccon-block-coding"
+    },
+    {
+      "name": "Cyclic Codes",
+      "subject_code": "23DS4PCCON",
+      "module_id": "23DS4PCCON-M2",
+      "aliases": "",
+      "id": "23ds4pccon-cyclic-codes"
+    },
+    {
+      "name": "Data Link Control",
+      "subject_code": "23DS4PCCON",
+      "module_id": "23DS4PCCON-M2",
+      "aliases": "",
+      "id": "23ds4pccon-data-link-control"
+    },
+    {
+      "name": "DLC Services",
+      "subject_code": "23DS4PCCON",
+      "module_id": "23DS4PCCON-M2",
+      "aliases": "",
+      "id": "23ds4pccon-dlc-services"
+    },
+    {
+      "name": "Data-Link Layer Protocols",
+      "subject_code": "23DS4PCCON",
+      "module_id": "23DS4PCCON-M2",
+      "aliases": "",
+      "id": "23ds4pccon-data-link-layer-protocols"
+    },
+    {
+      "name": "Media Access Control",
+      "subject_code": "23DS4PCCON",
+      "module_id": "23DS4PCCON-M2",
+      "aliases": "",
+      "id": "23ds4pccon-media-access-control"
     },
     {
       "name": "Network Layer Services",
@@ -816,18 +2167,60 @@
       "id": "23ds4pccon-network-layer-services"
     },
     {
-      "name": "Packet Switching",
+      "name": "Network Layer Performance",
       "subject_code": "23DS4PCCON",
       "module_id": "23DS4PCCON-M3",
       "aliases": "",
-      "id": "23ds4pccon-packet-switching"
+      "id": "23ds4pccon-network-layer-performance"
     },
     {
-      "name": "Transport Layer",
+      "name": "IPV4 Addresses",
       "subject_code": "23DS4PCCON",
-      "module_id": "23DS4PCCON-M4",
+      "module_id": "23DS4PCCON-M3",
       "aliases": "",
-      "id": "23ds4pccon-transport-layer"
+      "id": "23ds4pccon-ipv4-addresses"
+    },
+    {
+      "name": "Network Layer Protocols",
+      "subject_code": "23DS4PCCON",
+      "module_id": "23DS4PCCON-M3",
+      "aliases": "",
+      "id": "23ds4pccon-network-layer-protocols"
+    },
+    {
+      "name": "Internet Protocol",
+      "subject_code": "23DS4PCCON",
+      "module_id": "23DS4PCCON-M3",
+      "aliases": "",
+      "id": "23ds4pccon-internet-protocol"
+    },
+    {
+      "name": "Unicast Routing",
+      "subject_code": "23DS4PCCON",
+      "module_id": "23DS4PCCON-M3",
+      "aliases": "",
+      "id": "23ds4pccon-unicast-routing"
+    },
+    {
+      "name": "Routing algorithms",
+      "subject_code": "23DS4PCCON",
+      "module_id": "23DS4PCCON-M3",
+      "aliases": "",
+      "id": "23ds4pccon-routing-algorithms"
+    },
+    {
+      "name": "Unicast routing protocols",
+      "subject_code": "23DS4PCCON",
+      "module_id": "23DS4PCCON-M3",
+      "aliases": "",
+      "id": "23ds4pccon-unicast-routing-protocols"
+    },
+    {
+      "name": "Internet Structure",
+      "subject_code": "23DS4PCCON",
+      "module_id": "23DS4PCCON-M3",
+      "aliases": "",
+      "id": "23ds4pccon-internet-structure"
     },
     {
       "name": "Transport Layer Protocols",
@@ -844,11 +2237,11 @@
       "id": "23ds4pccon-user-datagram-protocol"
     },
     {
-      "name": "Application Layer",
+      "name": "Transmission Control Protocol",
       "subject_code": "23DS4PCCON",
-      "module_id": "23DS4PCCON-M5",
+      "module_id": "23DS4PCCON-M4",
       "aliases": "",
-      "id": "23ds4pccon-application-layer"
+      "id": "23ds4pccon-transmission-control-protocol"
     },
     {
       "name": "Standard Client Server Protocols",
@@ -865,11 +2258,25 @@
       "id": "23ds4pccon-dns-the-internet-s-directory-service"
     },
     {
-      "name": "Machine Learning Landscape",
-      "subject_code": "23DS4PCMLG",
-      "module_id": "23DS4PCMLG-M1",
+      "name": "Computer Networks Andrew S",
+      "subject_code": "23DS4PCCON",
+      "module_id": "23DS4PCCON-M5",
       "aliases": "",
-      "id": "23ds4pcmlg-machine-learning-landscape"
+      "id": "23ds4pccon-computer-networks-andrew-s"
+    },
+    {
+      "name": "David J",
+      "subject_code": "23DS4PCCON",
+      "module_id": "23DS4PCCON-M5",
+      "aliases": "",
+      "id": "23ds4pccon-david-j"
+    },
+    {
+      "name": "Peterson and Bruce S",
+      "subject_code": "23DS4PCCON",
+      "module_id": "23DS4PCCON-M5",
+      "aliases": "",
+      "id": "23ds4pccon-peterson-and-bruce-s"
     },
     {
       "name": "Types of Machine Learning",
@@ -886,11 +2293,53 @@
       "id": "23ds4pcmlg-challenges-of-machine-learning"
     },
     {
-      "name": "Support Vector Machines",
+      "name": "Testing and Validating",
       "subject_code": "23DS4PCMLG",
-      "module_id": "23DS4PCMLG-M2",
+      "module_id": "23DS4PCMLG-M1",
       "aliases": "",
-      "id": "23ds4pcmlg-support-vector-machines"
+      "id": "23ds4pcmlg-testing-and-validating"
+    },
+    {
+      "name": "Supervised Learning Decision Tree Learning",
+      "subject_code": "23DS4PCMLG",
+      "module_id": "23DS4PCMLG-M1",
+      "aliases": "",
+      "id": "23ds4pcmlg-supervised-learning-decision-tree-lea"
+    },
+    {
+      "name": "Decision tree representation",
+      "subject_code": "23DS4PCMLG",
+      "module_id": "23DS4PCMLG-M1",
+      "aliases": "",
+      "id": "23ds4pcmlg-decision-tree-representation"
+    },
+    {
+      "name": "Appropriate problems for decision tree learning",
+      "subject_code": "23DS4PCMLG",
+      "module_id": "23DS4PCMLG-M1",
+      "aliases": "",
+      "id": "23ds4pcmlg-appropriate-problems-for-decision-tre"
+    },
+    {
+      "name": "Basic decision tree learning algorithm",
+      "subject_code": "23DS4PCMLG",
+      "module_id": "23DS4PCMLG-M1",
+      "aliases": "",
+      "id": "23ds4pcmlg-basic-decision-tree-learning-algorith"
+    },
+    {
+      "name": "Issues in Decision tree learning",
+      "subject_code": "23DS4PCMLG",
+      "module_id": "23DS4PCMLG-M1",
+      "aliases": "",
+      "id": "23ds4pcmlg-issues-in-decision-tree-learning"
+    },
+    {
+      "name": "CART Training algorithm",
+      "subject_code": "23DS4PCMLG",
+      "module_id": "23DS4PCMLG-M1",
+      "aliases": "",
+      "id": "23ds4pcmlg-cart-training-algorithm"
     },
     {
       "name": "Linear SVM",
@@ -907,11 +2356,32 @@
       "id": "23ds4pcmlg-non-linear-svm"
     },
     {
-      "name": "Probabilistic Learning Bayesian Learning",
+      "name": "SVM Regression",
       "subject_code": "23DS4PCMLG",
-      "module_id": "23DS4PCMLG-M3",
+      "module_id": "23DS4PCMLG-M2",
       "aliases": "",
-      "id": "23ds4pcmlg-probabilistic-learning-bayesian-learn"
+      "id": "23ds4pcmlg-svm-regression"
+    },
+    {
+      "name": "Under the Hood",
+      "subject_code": "23DS4PCMLG",
+      "module_id": "23DS4PCMLG-M2",
+      "aliases": "",
+      "id": "23ds4pcmlg-under-the-hood"
+    },
+    {
+      "name": "Instance Based Learning",
+      "subject_code": "23DS4PCMLG",
+      "module_id": "23DS4PCMLG-M2",
+      "aliases": "",
+      "id": "23ds4pcmlg-instance-based-learning"
+    },
+    {
+      "name": "k-Nearest Neighbor learning",
+      "subject_code": "23DS4PCMLG",
+      "module_id": "23DS4PCMLG-M2",
+      "aliases": "",
+      "id": "23ds4pcmlg-k-nearest-neighbor-learning"
     },
     {
       "name": "Bayes Theorem and Concept Learning",
@@ -928,11 +2398,46 @@
       "id": "23ds4pcmlg-maximum-likelihood"
     },
     {
-      "name": "Ensemble Learning and Random Forests",
+      "name": "Minimum Description Length Principle",
       "subject_code": "23DS4PCMLG",
-      "module_id": "23DS4PCMLG-M4",
+      "module_id": "23DS4PCMLG-M3",
       "aliases": "",
-      "id": "23ds4pcmlg-ensemble-learning-and-random-forests"
+      "id": "23ds4pcmlg-minimum-description-length-principle"
+    },
+    {
+      "name": "Bayes Optimal Classifier",
+      "subject_code": "23DS4PCMLG",
+      "module_id": "23DS4PCMLG-M3",
+      "aliases": "",
+      "id": "23ds4pcmlg-bayes-optimal-classifier"
+    },
+    {
+      "name": "Gibbs Algorithm",
+      "subject_code": "23DS4PCMLG",
+      "module_id": "23DS4PCMLG-M3",
+      "aliases": "",
+      "id": "23ds4pcmlg-gibbs-algorithm"
+    },
+    {
+      "name": "Na\u00efve Bayes Classifier",
+      "subject_code": "23DS4PCMLG",
+      "module_id": "23DS4PCMLG-M3",
+      "aliases": "",
+      "id": "23ds4pcmlg-na-ve-bayes-classifier"
+    },
+    {
+      "name": "Bayesian Belief Network",
+      "subject_code": "23DS4PCMLG",
+      "module_id": "23DS4PCMLG-M3",
+      "aliases": "",
+      "id": "23ds4pcmlg-bayesian-belief-network"
+    },
+    {
+      "name": "EM Algorithm",
+      "subject_code": "23DS4PCMLG",
+      "module_id": "23DS4PCMLG-M3",
+      "aliases": "",
+      "id": "23ds4pcmlg-em-algorithm"
     },
     {
       "name": "Voting Classifiers",
@@ -947,6 +2452,27 @@
       "module_id": "23DS4PCMLG-M4",
       "aliases": "",
       "id": "23ds4pcmlg-bagging-and-pasting"
+    },
+    {
+      "name": "Random Patches and Random Subspaces",
+      "subject_code": "23DS4PCMLG",
+      "module_id": "23DS4PCMLG-M4",
+      "aliases": "",
+      "id": "23ds4pcmlg-random-patches-and-random-subspaces"
+    },
+    {
+      "name": "Random Forests",
+      "subject_code": "23DS4PCMLG",
+      "module_id": "23DS4PCMLG-M4",
+      "aliases": "",
+      "id": "23ds4pcmlg-random-forests"
+    },
+    {
+      "name": "Unsupervised Learning Techniques Clustering \u2013 Kmeans",
+      "subject_code": "23DS4PCMLG",
+      "module_id": "23DS4PCMLG-M5",
+      "aliases": "",
+      "id": "23ds4pcmlg-unsupervised-learning-techniques-clus"
     },
     {
       "name": "Other Clustering Algorithms",
@@ -970,6 +2496,41 @@
       "id": "23ds4pcmlg-selecting-clustering"
     },
     {
+      "name": "Bayesian Gaussian Mixture Models",
+      "subject_code": "23DS4PCMLG",
+      "module_id": "23DS4PCMLG-M5",
+      "aliases": "",
+      "id": "23ds4pcmlg-bayesian-gaussian-mixture-models"
+    },
+    {
+      "name": "Markov Decision Process",
+      "subject_code": "23DS4PCMLG",
+      "module_id": "23DS4PCMLG-M5",
+      "aliases": "",
+      "id": "23ds4pcmlg-markov-decision-process"
+    },
+    {
+      "name": "Learning Task",
+      "subject_code": "23DS4PCMLG",
+      "module_id": "23DS4PCMLG-M5",
+      "aliases": "",
+      "id": "23ds4pcmlg-learning-task"
+    },
+    {
+      "name": "Machine Learning Tom M",
+      "subject_code": "23DS4PCMLG",
+      "module_id": "23DS4PCMLG-M5",
+      "aliases": "",
+      "id": "23ds4pcmlg-machine-learning-tom-m"
+    },
+    {
+      "name": "BENGALURU-19 Autonomous Institute",
+      "subject_code": "23DS4PCMLG",
+      "module_id": "23DS4PCMLG-M5",
+      "aliases": "",
+      "id": "23ds4pcmlg-bengaluru-19-autonomous-institute"
+    },
+    {
       "name": "Introduction to Algorithm",
       "subject_code": "23DC4PCDAA",
       "module_id": "23DC4PCDAA-M1",
@@ -989,6 +2550,27 @@
       "module_id": "23DC4PCDAA-M1",
       "aliases": "",
       "id": "23dc4pcdaa-analysis-of-algorithm-efficiency"
+    },
+    {
+      "name": "Asymptotic Notations and Basic Efficiency Classes",
+      "subject_code": "23DC4PCDAA",
+      "module_id": "23DC4PCDAA-M1",
+      "aliases": "",
+      "id": "23dc4pcdaa-asymptotic-notations-and-basic-effici"
+    },
+    {
+      "name": "Mathematical Analysis of Non Recursive Algorithm",
+      "subject_code": "23DC4PCDAA",
+      "module_id": "23DC4PCDAA-M1",
+      "aliases": "",
+      "id": "23dc4pcdaa-mathematical-analysis-of-non-recursiv"
+    },
+    {
+      "name": "Mathematical Analysis of Recursive Algorithms",
+      "subject_code": "23DC4PCDAA",
+      "module_id": "23DC4PCDAA-M1",
+      "aliases": "",
+      "id": "23dc4pcdaa-mathematical-analysis-of-recursive-al"
     },
     {
       "name": "String Matching",
@@ -1012,6 +2594,55 @@
       "id": "23dc4pcdaa-knapsack-problem"
     },
     {
+      "name": "Assignment Problem",
+      "subject_code": "23DC4PCDAA",
+      "module_id": "23DC4PCDAA-M2",
+      "aliases": "",
+      "id": "23dc4pcdaa-assignment-problem"
+    },
+    {
+      "name": "Depth-First Search and Breadth- FirstSearch",
+      "subject_code": "23DC4PCDAA",
+      "module_id": "23DC4PCDAA-M2",
+      "aliases": "",
+      "id": "23dc4pcdaa-depth-first-search-and-breadth-firsts"
+    },
+    {
+      "name": "Topological Sorting",
+      "subject_code": "23DC4PCDAA",
+      "module_id": "23DC4PCDAA-M2",
+      "aliases": "",
+      "id": "23dc4pcdaa-topological-sorting"
+    },
+    {
+      "name": "Algorithms for Generating Combinatorial Objects",
+      "subject_code": "23DC4PCDAA",
+      "module_id": "23DC4PCDAA-M2",
+      "aliases": "",
+      "id": "23dc4pcdaa-algorithms-for-generating-combinatori"
+    },
+    {
+      "name": "Generating Permutations",
+      "subject_code": "23DC4PCDAA",
+      "module_id": "23DC4PCDAA-M2",
+      "aliases": "",
+      "id": "23dc4pcdaa-generating-permutations"
+    },
+    {
+      "name": "Decrease by-a- Constant-Factor Algorithms",
+      "subject_code": "23DC4PCDAA",
+      "module_id": "23DC4PCDAA-M2",
+      "aliases": "",
+      "id": "23dc4pcdaa-decrease-by-a-constant-factor-algorit"
+    },
+    {
+      "name": "Binary Search",
+      "subject_code": "23DC4PCDAA",
+      "module_id": "23DC4PCDAA-M2",
+      "aliases": "",
+      "id": "23dc4pcdaa-binary-search"
+    },
+    {
       "name": "Merge sort",
       "subject_code": "23DC4PCDAA",
       "module_id": "23DC4PCDAA-M3",
@@ -1033,11 +2664,25 @@
       "id": "23dc4pcdaa-horner-s-rule"
     },
     {
-      "name": "Dynamic Programming",
+      "name": "Space and Time Tradeoffs",
       "subject_code": "23DC4PCDAA",
-      "module_id": "23DC4PCDAA-M4",
+      "module_id": "23DC4PCDAA-M3",
       "aliases": "",
-      "id": "23dc4pcdaa-dynamic-programming"
+      "id": "23dc4pcdaa-space-and-time-tradeoffs"
+    },
+    {
+      "name": "Horspool Algorithm",
+      "subject_code": "23DC4PCDAA",
+      "module_id": "23DC4PCDAA-M3",
+      "aliases": "",
+      "id": "23dc4pcdaa-horspool-algorithm"
+    },
+    {
+      "name": "Boyer-Moore Algorithm",
+      "subject_code": "23DC4PCDAA",
+      "module_id": "23DC4PCDAA-M3",
+      "aliases": "",
+      "id": "23dc4pcdaa-boyer-moore-algorithm"
     },
     {
       "name": "Coin Problem",
@@ -1047,11 +2692,39 @@
       "id": "23dc4pcdaa-coin-problem"
     },
     {
-      "name": "The Knapsack Problem",
+      "name": "Warshall\u2019s and Floyd\u2019s Algorithms",
       "subject_code": "23DC4PCDAA",
       "module_id": "23DC4PCDAA-M4",
       "aliases": "",
-      "id": "23dc4pcdaa-the-knapsack-problem"
+      "id": "23dc4pcdaa-warshall-s-and-floyd-s-algorithms"
+    },
+    {
+      "name": "Greedy Technique",
+      "subject_code": "23DC4PCDAA",
+      "module_id": "23DC4PCDAA-M4",
+      "aliases": "",
+      "id": "23dc4pcdaa-greedy-technique"
+    },
+    {
+      "name": "Prim\u2019s Algorithm",
+      "subject_code": "23DC4PCDAA",
+      "module_id": "23DC4PCDAA-M4",
+      "aliases": "",
+      "id": "23dc4pcdaa-prim-s-algorithm"
+    },
+    {
+      "name": "Dijkstra\u2019s Algorithm",
+      "subject_code": "23DC4PCDAA",
+      "module_id": "23DC4PCDAA-M4",
+      "aliases": "",
+      "id": "23dc4pcdaa-dijkstra-s-algorithm"
+    },
+    {
+      "name": "Huffman Trees",
+      "subject_code": "23DC4PCDAA",
+      "module_id": "23DC4PCDAA-M4",
+      "aliases": "",
+      "id": "23dc4pcdaa-huffman-trees"
     },
     {
       "name": "n-Queens Problem",
@@ -1068,11 +2741,46 @@
       "id": "23dc4pcdaa-subset-sum-problem"
     },
     {
-      "name": "About the course",
-      "subject_code": "23DS4AEDVZ",
-      "module_id": "23DS4AEDVZ-M1",
+      "name": "Traveling Salesman Problem",
+      "subject_code": "23DC4PCDAA",
+      "module_id": "23DC4PCDAA-M5",
       "aliases": "",
-      "id": "23ds4aedvz-about-the-course"
+      "id": "23dc4pcdaa-traveling-salesman-problem"
+    },
+    {
+      "name": "Polynomial time",
+      "subject_code": "23DC4PCDAA",
+      "module_id": "23DC4PCDAA-M5",
+      "aliases": "",
+      "id": "23dc4pcdaa-polynomial-time"
+    },
+    {
+      "name": "Polynomial-time verification",
+      "subject_code": "23DC4PCDAA",
+      "module_id": "23DC4PCDAA-M5",
+      "aliases": "",
+      "id": "23dc4pcdaa-polynomial-time-verification"
+    },
+    {
+      "name": "NP- completeness and reducibility",
+      "subject_code": "23DC4PCDAA",
+      "module_id": "23DC4PCDAA-M5",
+      "aliases": "",
+      "id": "23dc4pcdaa-np-completeness-and-reducibility"
+    },
+    {
+      "name": "NP-Complete Problems",
+      "subject_code": "23DC4PCDAA",
+      "module_id": "23DC4PCDAA-M5",
+      "aliases": "",
+      "id": "23dc4pcdaa-np-complete-problems"
+    },
+    {
+      "name": "Approximation Algorithms",
+      "subject_code": "23DC4PCDAA",
+      "module_id": "23DC4PCDAA-M5",
+      "aliases": "",
+      "id": "23dc4pcdaa-approximation-algorithms"
     },
     {
       "name": "During Cycle 1",
@@ -1087,6 +2795,55 @@
       "module_id": "23DS4AEDVZ-M1",
       "aliases": "",
       "id": "23ds4aedvz-seaborn-etc"
+    },
+    {
+      "name": "In Cycle 2",
+      "subject_code": "23DS4AEDVZ",
+      "module_id": "23DS4AEDVZ-M1",
+      "aliases": "",
+      "id": "23ds4aedvz-in-cycle-2"
+    },
+    {
+      "name": "Google Data Studio etc",
+      "subject_code": "23DS4AEDVZ",
+      "module_id": "23DS4AEDVZ-M1",
+      "aliases": "",
+      "id": "23ds4aedvz-google-data-studio-etc"
+    },
+    {
+      "name": "Pro Tableau",
+      "subject_code": "23DS4AEDVZ",
+      "module_id": "23DS4AEDVZ-M1",
+      "aliases": "",
+      "id": "23ds4aedvz-pro-tableau"
+    },
+    {
+      "name": "Data Analysis and Visualization Using Python",
+      "subject_code": "23DS4AEDVZ",
+      "module_id": "23DS4AEDVZ-M1",
+      "aliases": "",
+      "id": "23ds4aedvz-data-analysis-and-visualization-using"
+    },
+    {
+      "name": "Sossama Embarak Apress 2018 2",
+      "subject_code": "23DS4AEDVZ",
+      "module_id": "23DS4AEDVZ-M1",
+      "aliases": "",
+      "id": "23ds4aedvz-sossama-embarak-apress-2018-2"
+    },
+    {
+      "name": "Python Data Visualization Cookbook Igor Milovanovi\u0107",
+      "subject_code": "23DS4AEDVZ",
+      "module_id": "23DS4AEDVZ-M1",
+      "aliases": "",
+      "id": "23ds4aedvz-python-data-visualization-cookbook-ig"
+    },
+    {
+      "name": "Dimitry Foures",
+      "subject_code": "23DS4AEDVZ",
+      "module_id": "23DS4AEDVZ-M1",
+      "aliases": "",
+      "id": "23ds4aedvz-dimitry-foures"
     }
   ],
   "links": [
@@ -1103,6 +2860,34 @@
       "note": "taught together in 23DC3ESCOA-M1",
       "source": "23dc3escoa-functional-units",
       "target": "23dc3escoa-number-representation-and-arithmetic-"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3ESCOA-M1",
+      "source": "23dc3escoa-functional-units",
+      "target": "23dc3escoa-memory-locations-and-addresses"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3ESCOA-M1",
+      "source": "23dc3escoa-functional-units",
+      "target": "23dc3escoa-memory-operations"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3ESCOA-M1",
+      "source": "23dc3escoa-functional-units",
+      "target": "23dc3escoa-addressing-modes"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3ESCOA-M1",
+      "source": "23dc3escoa-functional-units",
+      "target": "23dc3escoa-stored-program-concept"
     },
     {
       "relation": "prerequisite",
@@ -1127,108 +2912,325 @@
     },
     {
       "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3ESCOA-M2",
+      "source": "23dc3escoa-introduction-to-assembly-language-con",
+      "target": "23dc3escoa-accessing-i-o-devices"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3ESCOA-M2",
+      "source": "23dc3escoa-introduction-to-assembly-language-con",
+      "target": "23dc3escoa-bus-structure"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3ESCOA-M2",
+      "source": "23dc3escoa-introduction-to-assembly-language-con",
+      "target": "23dc3escoa-bus-operation"
+    },
+    {
+      "relation": "prerequisite",
       "weight": 3.0,
       "note": "unit order in 23DC3ESCOA",
       "source": "23dc3escoa-introduction-to-assembly-language-con",
-      "target": "23dc3escoa-memory-system"
-    },
-    {
-      "relation": "prerequisite",
-      "weight": 2.0,
-      "note": "taught together in 23DC3ESCOA-M3",
-      "source": "23dc3escoa-memory-system",
-      "target": "23dc3escoa-basic-concepts"
-    },
-    {
-      "relation": "prerequisite",
-      "weight": 2.0,
-      "note": "taught together in 23DC3ESCOA-M3",
-      "source": "23dc3escoa-memory-system",
       "target": "23dc3escoa-semiconductor-ram-memories"
     },
     {
       "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3ESCOA-M3",
+      "source": "23dc3escoa-semiconductor-ram-memories",
+      "target": "23dc3escoa-read-only-memories"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3ESCOA-M3",
+      "source": "23dc3escoa-semiconductor-ram-memories",
+      "target": "23dc3escoa-direct-memory-access"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3ESCOA-M3",
+      "source": "23dc3escoa-semiconductor-ram-memories",
+      "target": "23dc3escoa-memory-hierarchy"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3ESCOA-M3",
+      "source": "23dc3escoa-semiconductor-ram-memories",
+      "target": "23dc3escoa-cache-memories"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3ESCOA-M3",
+      "source": "23dc3escoa-semiconductor-ram-memories",
+      "target": "23dc3escoa-mapping-functions"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3ESCOA-M3",
+      "source": "23dc3escoa-semiconductor-ram-memories",
+      "target": "23dc3escoa-virtual-memory"
+    },
+    {
+      "relation": "prerequisite",
       "weight": 3.0,
       "note": "unit order in 23DC3ESCOA",
-      "source": "23dc3escoa-memory-system",
+      "source": "23dc3escoa-semiconductor-ram-memories",
+      "target": "23dc3escoa-addition-and-subtraction-of-signed-nu"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3ESCOA-M4",
+      "source": "23dc3escoa-addition-and-subtraction-of-signed-nu",
       "target": "23dc3escoa-design-of-fast-adders"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
       "note": "taught together in 23DC3ESCOA-M4",
-      "source": "23dc3escoa-design-of-fast-adders",
+      "source": "23dc3escoa-addition-and-subtraction-of-signed-nu",
       "target": "23dc3escoa-multiplication-of-unsigned-numbers"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
       "note": "taught together in 23DC3ESCOA-M4",
-      "source": "23dc3escoa-design-of-fast-adders",
+      "source": "23dc3escoa-addition-and-subtraction-of-signed-nu",
+      "target": "23dc3escoa-multiplication-of-signed-numbers-fast"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3ESCOA-M4",
+      "source": "23dc3escoa-addition-and-subtraction-of-signed-nu",
       "target": "23dc3escoa-bit-pair-recoding-of-multipliers"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3ESCOA-M4",
+      "source": "23dc3escoa-addition-and-subtraction-of-signed-nu",
+      "target": "23dc3escoa-carry-save-addition-of-summands"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3ESCOA-M4",
+      "source": "23dc3escoa-addition-and-subtraction-of-signed-nu",
+      "target": "23dc3escoa-summand-addition-tree-using-3-2-reduc"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3ESCOA-M4",
+      "source": "23dc3escoa-addition-and-subtraction-of-signed-nu",
+      "target": "23dc3escoa-integer-division"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3ESCOA-M4",
+      "source": "23dc3escoa-addition-and-subtraction-of-signed-nu",
+      "target": "23dc3escoa-floating-point-numbers-and-operations"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3ESCOA-M4",
+      "source": "23dc3escoa-addition-and-subtraction-of-signed-nu",
+      "target": "23dc3escoa-arithmetic-operations-on-floating-poi"
     },
     {
       "relation": "prerequisite",
       "weight": 3.0,
       "note": "unit order in 23DC3ESCOA",
-      "source": "23dc3escoa-design-of-fast-adders",
-      "target": "23dc3escoa-basic-processing-unit"
-    },
-    {
-      "relation": "prerequisite",
-      "weight": 2.0,
-      "note": "taught together in 23DC3ESCOA-M5",
-      "source": "23dc3escoa-basic-processing-unit",
-      "target": "23dc3escoa-some-fundamental-concepts"
-    },
-    {
-      "relation": "prerequisite",
-      "weight": 2.0,
-      "note": "taught together in 23DC3ESCOA-M5",
-      "source": "23dc3escoa-basic-processing-unit",
+      "source": "23dc3escoa-addition-and-subtraction-of-signed-nu",
       "target": "23dc3escoa-instruction-execution"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "taught together in 23DC3PCDSC-M1",
-      "source": "23dc3pcdsc-introduction-to-data-structure",
-      "target": "23dc3pcdsc-data-management-concepts"
+      "note": "taught together in 23DC3ESCOA-M5",
+      "source": "23dc3escoa-instruction-execution",
+      "target": "23dc3escoa-hardware-components"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3ESCOA-M5",
+      "source": "23dc3escoa-instruction-execution",
+      "target": "23dc3escoa-instruction-fetch-and-execution-steps"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3ESCOA-M5",
+      "source": "23dc3escoa-instruction-execution",
+      "target": "23dc3escoa-hardwired-control-parallel-computer-a"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3ESCOA-M5",
+      "source": "23dc3escoa-instruction-execution",
+      "target": "23dc3escoa-processor-architecture-and-technology"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3ESCOA-M5",
+      "source": "23dc3escoa-instruction-execution",
+      "target": "23dc3escoa-flynn-s-taxonomy-of-parallel-architec"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3ESCOA-M5",
+      "source": "23dc3escoa-instruction-execution",
+      "target": "23dc3escoa-memory-organization-of-parallel-compu"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3ESCOA-M5",
+      "source": "23dc3escoa-instruction-execution",
+      "target": "23dc3escoa-computers-with-distributed-memory-org"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3ESCOA-M5",
+      "source": "23dc3escoa-instruction-execution",
+      "target": "23dc3escoa-computers-with-shared-memory-organiza"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3ESCOA-M5",
+      "source": "23dc3escoa-instruction-execution",
+      "target": "23dc3escoa-thread-level-parallelism"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
       "note": "taught together in 23DC3PCDSC-M1",
-      "source": "23dc3pcdsc-introduction-to-data-structure",
+      "source": "23dc3pcdsc-data-management-concepts",
+      "target": "23dc3pcdsc-data-types-primitive-and-non-primitiv"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDSC-M1",
+      "source": "23dc3pcdsc-data-management-concepts",
+      "target": "23dc3pcdsc-structures-and-pointers-dynamic-memor"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDSC-M1",
+      "source": "23dc3pcdsc-data-management-concepts",
       "target": "23dc3pcdsc-allocating-a-block-of-memory"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDSC-M1",
+      "source": "23dc3pcdsc-data-management-concepts",
+      "target": "23dc3pcdsc-allocating-multiple-blocks-of-memory"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDSC-M1",
+      "source": "23dc3pcdsc-data-management-concepts",
+      "target": "23dc3pcdsc-releasing-the-used-space"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDSC-M1",
+      "source": "23dc3pcdsc-data-management-concepts",
+      "target": "23dc3pcdsc-free-altering-the-size-of-memory"
     },
     {
       "relation": "prerequisite",
       "weight": 3.0,
       "note": "unit order in 23DC3PCDSC",
-      "source": "23dc3pcdsc-introduction-to-data-structure",
-      "target": "23dc3pcdsc-linear-list"
-    },
-    {
-      "relation": "prerequisite",
-      "weight": 2.0,
-      "note": "taught together in 23DC3PCDSC-M2",
-      "source": "23dc3pcdsc-linear-list",
+      "source": "23dc3pcdsc-data-management-concepts",
       "target": "23dc3pcdsc-singly-linked-list-implementation"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
       "note": "taught together in 23DC3PCDSC-M2",
-      "source": "23dc3pcdsc-linear-list",
+      "source": "23dc3pcdsc-singly-linked-list-implementation",
+      "target": "23dc3pcdsc-deletion-and-searching-operations-on-"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDSC-M2",
+      "source": "23dc3pcdsc-singly-linked-list-implementation",
       "target": "23dc3pcdsc-circularly-linked-lists-insertion"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDSC-M2",
+      "source": "23dc3pcdsc-singly-linked-list-implementation",
+      "target": "23dc3pcdsc-doubly-linked-list-implementation"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDSC-M2",
+      "source": "23dc3pcdsc-singly-linked-list-implementation",
+      "target": "23dc3pcdsc-deletion-and-searching-operations"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDSC-M2",
+      "source": "23dc3pcdsc-singly-linked-list-implementation",
+      "target": "23dc3pcdsc-maintaining-directory-of-names"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDSC-M2",
+      "source": "23dc3pcdsc-singly-linked-list-implementation",
+      "target": "23dc3pcdsc-manipulation-of-polynomials-addition"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDSC-M2",
+      "source": "23dc3pcdsc-singly-linked-list-implementation",
+      "target": "23dc3pcdsc-representing-sparse-matrices"
     },
     {
       "relation": "prerequisite",
       "weight": 3.0,
       "note": "unit order in 23DC3PCDSC",
-      "source": "23dc3pcdsc-linear-list",
+      "source": "23dc3pcdsc-singly-linked-list-implementation",
       "target": "23dc3pcdsc-array-representations-of-stacks"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDSC-M3",
+      "source": "23dc3pcdsc-array-representations-of-stacks",
+      "target": "23dc3pcdsc-stack-applications-infix-to-postfix-c"
     },
     {
       "relation": "prerequisite",
@@ -1242,7 +3244,42 @@
       "weight": 2.0,
       "note": "taught together in 23DC3PCDSC-M3",
       "source": "23dc3pcdsc-array-representations-of-stacks",
-      "target": "23dc3pcdsc-and-function-call-tracing"
+      "target": "23dc3pcdsc-linear-queue-operations"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDSC-M3",
+      "source": "23dc3pcdsc-array-representations-of-stacks",
+      "target": "23dc3pcdsc-circular-queue"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDSC-M3",
+      "source": "23dc3pcdsc-array-representations-of-stacks",
+      "target": "23dc3pcdsc-priority-queues"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDSC-M3",
+      "source": "23dc3pcdsc-array-representations-of-stacks",
+      "target": "23dc3pcdsc-double-ended-queues"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDSC-M3",
+      "source": "23dc3pcdsc-array-representations-of-stacks",
+      "target": "23dc3pcdsc-applications-of-queues"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDSC-M3",
+      "source": "23dc3pcdsc-array-representations-of-stacks",
+      "target": "23dc3pcdsc-stack-and-queue-implementation-using-"
     },
     {
       "relation": "prerequisite",
@@ -1267,163 +3304,499 @@
     },
     {
       "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "unit order in 23DC3PCDSC",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDSC-M4",
       "source": "23dc3pcdsc-tree-representation",
-      "target": "23dc3pcdsc-balanced-trees"
+      "target": "23dc3pcdsc-binary-tree-representation"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "taught together in 23DC3PCDSC-M5",
-      "source": "23dc3pcdsc-balanced-trees",
+      "note": "taught together in 23DC3PCDSC-M4",
+      "source": "23dc3pcdsc-tree-representation",
+      "target": "23dc3pcdsc-binary-tree-properties"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDSC-M4",
+      "source": "23dc3pcdsc-tree-representation",
+      "target": "23dc3pcdsc-binary-tree-traversals"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDSC-M4",
+      "source": "23dc3pcdsc-tree-representation",
+      "target": "23dc3pcdsc-binary-tree-implementation"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDSC-M4",
+      "source": "23dc3pcdsc-tree-representation",
+      "target": "23dc3pcdsc-binary-search-tree-operations-and-its"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDSC-M4",
+      "source": "23dc3pcdsc-tree-representation",
+      "target": "23dc3pcdsc-applications-of-trees"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 3.0,
+      "note": "unit order in 23DC3PCDSC",
+      "source": "23dc3pcdsc-tree-representation",
       "target": "23dc3pcdsc-avl-trees"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
       "note": "taught together in 23DC3PCDSC-M5",
-      "source": "23dc3pcdsc-balanced-trees",
+      "source": "23dc3pcdsc-avl-trees",
       "target": "23dc3pcdsc-splay-trees"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "taught together in 23DC3PCDBM-M1",
-      "source": "23dc3pcdbm-introduction-to-database-systems",
-      "target": "23dc3pcdbm-an-example"
+      "note": "taught together in 23DC3PCDSC-M5",
+      "source": "23dc3pcdsc-avl-trees",
+      "target": "23dc3pcdsc-red-black-trees-definitions"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDSC-M5",
+      "source": "23dc3pcdsc-avl-trees",
+      "target": "23dc3pcdsc-rotation-and-other-basic-operations"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDSC-M5",
+      "source": "23dc3pcdsc-avl-trees",
+      "target": "23dc3pcdsc-bengaluru-19-autonomous-institute"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDSC-M5",
+      "source": "23dc3pcdsc-avl-trees",
+      "target": "23dc3pcdsc-fundamentals-of-data-structures-in-c-"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
       "note": "taught together in 23DC3PCDBM-M1",
-      "source": "23dc3pcdbm-introduction-to-database-systems",
-      "target": "23dc3pcdbm-characteristics-of-database-approach"
+      "source": "23dc3pcdbm-characteristics-of-database-approach",
+      "target": "23dc3pcdbm-advantages-of-using-dbms-approach"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDBM-M1",
+      "source": "23dc3pcdbm-characteristics-of-database-approach",
+      "target": "23dc3pcdbm-database-system-concepts-and-architec"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDBM-M1",
+      "source": "23dc3pcdbm-characteristics-of-database-approach",
+      "target": "23dc3pcdbm-data-models"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDBM-M1",
+      "source": "23dc3pcdbm-characteristics-of-database-approach",
+      "target": "23dc3pcdbm-schemas-and-instances"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDBM-M1",
+      "source": "23dc3pcdbm-characteristics-of-database-approach",
+      "target": "23dc3pcdbm-three-schema-architecture"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDBM-M1",
+      "source": "23dc3pcdbm-characteristics-of-database-approach",
+      "target": "23dc3pcdbm-basic-retrieval-queries-in-sql"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDBM-M1",
+      "source": "23dc3pcdbm-characteristics-of-database-approach",
+      "target": "23dc3pcdbm-delete-and-update-statements-in-sql"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDBM-M1",
+      "source": "23dc3pcdbm-characteristics-of-database-approach",
+      "target": "23dc3pcdbm-additional-features-of-sql"
     },
     {
       "relation": "prerequisite",
       "weight": 3.0,
       "note": "unit order in 23DC3PCDBM",
-      "source": "23dc3pcdbm-introduction-to-database-systems",
-      "target": "23dc3pcdbm-entity-relation-model"
-    },
-    {
-      "relation": "prerequisite",
-      "weight": 2.0,
-      "note": "taught together in 23DC3PCDBM-M2",
-      "source": "23dc3pcdbm-entity-relation-model",
-      "target": "23dc3pcdbm-a-sample-database-application"
-    },
-    {
-      "relation": "prerequisite",
-      "weight": 2.0,
-      "note": "taught together in 23DC3PCDBM-M2",
-      "source": "23dc3pcdbm-entity-relation-model",
+      "source": "23dc3pcdbm-characteristics-of-database-approach",
       "target": "23dc3pcdbm-entity-types"
     },
     {
       "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "unit order in 23DC3PCDBM",
-      "source": "23dc3pcdbm-entity-relation-model",
-      "target": "23dc3pcdbm-relation-algebra"
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDBM-M2",
+      "source": "23dc3pcdbm-entity-types",
+      "target": "23dc3pcdbm-entity-sets"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "taught together in 23DC3PCDBM-M3",
-      "source": "23dc3pcdbm-relation-algebra",
+      "note": "taught together in 23DC3PCDBM-M2",
+      "source": "23dc3pcdbm-entity-types",
+      "target": "23dc3pcdbm-attributes-and-keys"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDBM-M2",
+      "source": "23dc3pcdbm-entity-types",
+      "target": "23dc3pcdbm-relationship-types"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDBM-M2",
+      "source": "23dc3pcdbm-entity-types",
+      "target": "23dc3pcdbm-relationship-sets"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDBM-M2",
+      "source": "23dc3pcdbm-entity-types",
+      "target": "23dc3pcdbm-roles-and-structural-constraints"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDBM-M2",
+      "source": "23dc3pcdbm-entity-types",
+      "target": "23dc3pcdbm-weak-entity-types"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDBM-M2",
+      "source": "23dc3pcdbm-entity-types",
+      "target": "23dc3pcdbm-refining-the-er-design"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDBM-M2",
+      "source": "23dc3pcdbm-entity-types",
+      "target": "23dc3pcdbm-er-diagrams"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDBM-M2",
+      "source": "23dc3pcdbm-entity-types",
+      "target": "23dc3pcdbm-relationship-types-of-degree-higher-t"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 3.0,
+      "note": "unit order in 23DC3PCDBM",
+      "source": "23dc3pcdbm-entity-types",
       "target": "23dc3pcdbm-unary-relational-operations"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
       "note": "taught together in 23DC3PCDBM-M3",
-      "source": "23dc3pcdbm-relation-algebra",
+      "source": "23dc3pcdbm-unary-relational-operations",
       "target": "23dc3pcdbm-select-and-project"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDBM-M3",
+      "source": "23dc3pcdbm-unary-relational-operations",
+      "target": "23dc3pcdbm-relational-algebra-operations-from-se"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDBM-M3",
+      "source": "23dc3pcdbm-unary-relational-operations",
+      "target": "23dc3pcdbm-binary-relational-operations"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDBM-M3",
+      "source": "23dc3pcdbm-unary-relational-operations",
+      "target": "23dc3pcdbm-join-and-division"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDBM-M3",
+      "source": "23dc3pcdbm-unary-relational-operations",
+      "target": "23dc3pcdbm-additional-relational-operations"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDBM-M3",
+      "source": "23dc3pcdbm-unary-relational-operations",
+      "target": "23dc3pcdbm-examples-of-queries-in-relational-alg"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDBM-M3",
+      "source": "23dc3pcdbm-unary-relational-operations",
+      "target": "23dc3pcdbm-informal-design-guidelines-for-relati"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDBM-M3",
+      "source": "23dc3pcdbm-unary-relational-operations",
+      "target": "23dc3pcdbm-functional-dependencies"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDBM-M3",
+      "source": "23dc3pcdbm-unary-relational-operations",
+      "target": "23dc3pcdbm-normal-forms-based-on-primary-keys"
     },
     {
       "relation": "prerequisite",
       "weight": 3.0,
       "note": "unit order in 23DC3PCDBM",
-      "source": "23dc3pcdbm-relation-algebra",
-      "target": "23dc3pcdbm-transaction-processing-concepts"
-    },
-    {
-      "relation": "prerequisite",
-      "weight": 2.0,
-      "note": "taught together in 23DC3PCDBM-M4",
-      "source": "23dc3pcdbm-transaction-processing-concepts",
+      "source": "23dc3pcdbm-unary-relational-operations",
       "target": "23dc3pcdbm-introduction-to-transaction-processin"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
       "note": "taught together in 23DC3PCDBM-M4",
-      "source": "23dc3pcdbm-transaction-processing-concepts",
+      "source": "23dc3pcdbm-introduction-to-transaction-processin",
       "target": "23dc3pcdbm-transaction-and-system-concepts"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDBM-M4",
+      "source": "23dc3pcdbm-introduction-to-transaction-processin",
+      "target": "23dc3pcdbm-desirable-properties-of-transactions"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDBM-M4",
+      "source": "23dc3pcdbm-introduction-to-transaction-processin",
+      "target": "23dc3pcdbm-characterizing-schedules-based-on-rec"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDBM-M4",
+      "source": "23dc3pcdbm-introduction-to-transaction-processin",
+      "target": "23dc3pcdbm-characterizing-schedules-based-on-ser"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDBM-M4",
+      "source": "23dc3pcdbm-introduction-to-transaction-processin",
+      "target": "23dc3pcdbm-transaction-support-in-sql"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDBM-M4",
+      "source": "23dc3pcdbm-introduction-to-transaction-processin",
+      "target": "23dc3pcdbm-two-phase-locking-techniques-for-conc"
     },
     {
       "relation": "prerequisite",
       "weight": 3.0,
       "note": "unit order in 23DC3PCDBM",
-      "source": "23dc3pcdbm-transaction-processing-concepts",
-      "target": "23dc3pcdbm-storage-systems"
-    },
-    {
-      "relation": "prerequisite",
-      "weight": 2.0,
-      "note": "taught together in 23DC3PCDBM-M5",
-      "source": "23dc3pcdbm-storage-systems",
+      "source": "23dc3pcdbm-introduction-to-transaction-processin",
       "target": "23dc3pcdbm-overview-of-physical-storage-media"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
       "note": "taught together in 23DC3PCDBM-M5",
-      "source": "23dc3pcdbm-storage-systems",
+      "source": "23dc3pcdbm-overview-of-physical-storage-media",
       "target": "23dc3pcdbm-storage-interfaces"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "taught together in 23AI3PCIAI-M1",
-      "source": "23ai3pciai-introduction-to-ai",
-      "target": "23ai3pciai-foundations-of-artificial-intelligenc"
+      "note": "taught together in 23DC3PCDBM-M5",
+      "source": "23dc3pcdbm-overview-of-physical-storage-media",
+      "target": "23dc3pcdbm-magnetic-disks"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDBM-M5",
+      "source": "23dc3pcdbm-overview-of-physical-storage-media",
+      "target": "23dc3pcdbm-flash-memory"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDBM-M5",
+      "source": "23dc3pcdbm-overview-of-physical-storage-media",
+      "target": "23dc3pcdbm-disk-block-access"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDBM-M5",
+      "source": "23dc3pcdbm-overview-of-physical-storage-media",
+      "target": "23dc3pcdbm-ordered-indices"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDBM-M5",
+      "source": "23dc3pcdbm-overview-of-physical-storage-media",
+      "target": "23dc3pcdbm-b-tree-index-files"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDBM-M5",
+      "source": "23dc3pcdbm-overview-of-physical-storage-media",
+      "target": "23dc3pcdbm-b-tree-extensions"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDBM-M5",
+      "source": "23dc3pcdbm-overview-of-physical-storage-media",
+      "target": "23dc3pcdbm-hash-indices"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC3PCDBM-M5",
+      "source": "23dc3pcdbm-overview-of-physical-storage-media",
+      "target": "23dc3pcdbm-multiple-key-access"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
       "note": "taught together in 23AI3PCIAI-M1",
-      "source": "23ai3pciai-introduction-to-ai",
+      "source": "23ai3pciai-foundations-of-artificial-intelligenc",
       "target": "23ai3pciai-history-of-artificial-intelligence"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23AI3PCIAI-M1",
+      "source": "23ai3pciai-foundations-of-artificial-intelligenc",
+      "target": "23ai3pciai-intelligent-agents-agents-and-environ"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23AI3PCIAI-M1",
+      "source": "23ai3pciai-foundations-of-artificial-intelligenc",
+      "target": "23ai3pciai-concept-of-rationality"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23AI3PCIAI-M1",
+      "source": "23ai3pciai-foundations-of-artificial-intelligenc",
+      "target": "23ai3pciai-problems-solving-agents"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23AI3PCIAI-M1",
+      "source": "23ai3pciai-foundations-of-artificial-intelligenc",
+      "target": "23ai3pciai-example-problems"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23AI3PCIAI-M1",
+      "source": "23ai3pciai-foundations-of-artificial-intelligenc",
+      "target": "23ai3pciai-searching-for-solutions"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23AI3PCIAI-M1",
+      "source": "23ai3pciai-foundations-of-artificial-intelligenc",
+      "target": "23ai3pciai-uniformed-search-strategies-uniform-c"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23AI3PCIAI-M1",
+      "source": "23ai3pciai-foundations-of-artificial-intelligenc",
+      "target": "23ai3pciai-breadth-first-search"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23AI3PCIAI-M1",
+      "source": "23ai3pciai-foundations-of-artificial-intelligenc",
+      "target": "23ai3pciai-depth-first-search"
     },
     {
       "relation": "prerequisite",
       "weight": 3.0,
       "note": "unit order in 23AI3PCIAI",
-      "source": "23ai3pciai-introduction-to-ai",
-      "target": "23ai3pciai-heuristic-search-strategies"
-    },
-    {
-      "relation": "prerequisite",
-      "weight": 2.0,
-      "note": "taught together in 23AI3PCIAI-M2",
-      "source": "23ai3pciai-heuristic-search-strategies",
+      "source": "23ai3pciai-foundations-of-artificial-intelligenc",
       "target": "23ai3pciai-best-first-search"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
       "note": "taught together in 23AI3PCIAI-M2",
-      "source": "23ai3pciai-heuristic-search-strategies",
-      "target": "23ai3pciai-a-algorithm"
+      "source": "23ai3pciai-best-first-search",
+      "target": "23ai3pciai-heuristic-functions-local-search-opti"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23AI3PCIAI-M2",
+      "source": "23ai3pciai-best-first-search",
+      "target": "23ai3pciai-hill-climbing"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23AI3PCIAI-M2",
+      "source": "23ai3pciai-best-first-search",
+      "target": "23ai3pciai-genetic-algorithms"
     },
     {
       "relation": "prerequisite",
       "weight": 3.0,
       "note": "unit order in 23AI3PCIAI",
-      "source": "23ai3pciai-heuristic-search-strategies",
+      "source": "23ai3pciai-best-first-search",
       "target": "23ai3pciai-constraint-propagation"
     },
     {
@@ -1442,6 +3815,20 @@
     },
     {
       "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23AI3PCIAI-M3",
+      "source": "23ai3pciai-constraint-propagation",
+      "target": "23ai3pciai-stochastic-games"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23AI3PCIAI-M3",
+      "source": "23ai3pciai-constraint-propagation",
+      "target": "23ai3pciai-partially-observable-games"
+    },
+    {
+      "relation": "prerequisite",
       "weight": 3.0,
       "note": "unit order in 23AI3PCIAI",
       "source": "23ai3pciai-constraint-propagation",
@@ -1452,188 +3839,531 @@
       "weight": 2.0,
       "note": "taught together in 23AI3PCIAI-M4",
       "source": "23ai3pciai-logical-agents-knowledge-based-agents",
-      "target": "23ai3pciai-the-wumpus-world"
+      "target": "23ai3pciai-propositional-logic"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
       "note": "taught together in 23AI3PCIAI-M4",
       "source": "23ai3pciai-logical-agents-knowledge-based-agents",
-      "target": "23ai3pciai-propositional-logic"
+      "target": "23ai3pciai-reasoning-patterns-in-propositional-l"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23AI3PCIAI-M4",
+      "source": "23ai3pciai-logical-agents-knowledge-based-agents",
+      "target": "23ai3pciai-first-order-logic-representation-revi"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23AI3PCIAI-M4",
+      "source": "23ai3pciai-logical-agents-knowledge-based-agents",
+      "target": "23ai3pciai-syntax-and-semantics-of-first-order-l"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23AI3PCIAI-M4",
+      "source": "23ai3pciai-logical-agents-knowledge-based-agents",
+      "target": "23ai3pciai-using-first-order-logic"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23AI3PCIAI-M4",
+      "source": "23ai3pciai-logical-agents-knowledge-based-agents",
+      "target": "23ai3pciai-forward-chaining"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23AI3PCIAI-M4",
+      "source": "23ai3pciai-logical-agents-knowledge-based-agents",
+      "target": "23ai3pciai-backward-chaining"
     },
     {
       "relation": "prerequisite",
       "weight": 3.0,
       "note": "unit order in 23AI3PCIAI",
       "source": "23ai3pciai-logical-agents-knowledge-based-agents",
+      "target": "23ai3pciai-quantifying-uncertainty-acting-under-"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23AI3PCIAI-M5",
+      "source": "23ai3pciai-quantifying-uncertainty-acting-under-",
       "target": "23ai3pciai-basic-probability-notation"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
       "note": "taught together in 23AI3PCIAI-M5",
-      "source": "23ai3pciai-basic-probability-notation",
+      "source": "23ai3pciai-quantifying-uncertainty-acting-under-",
       "target": "23ai3pciai-inference-using-full-joint-distributi"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
       "note": "taught together in 23AI3PCIAI-M5",
-      "source": "23ai3pciai-basic-probability-notation",
+      "source": "23ai3pciai-quantifying-uncertainty-acting-under-",
       "target": "23ai3pciai-baye-s-rule-and-its-use"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "taught together in 23DS3PCFDS-M1",
-      "source": "23ds3pcfds-introduction-to-data-science",
-      "target": "23ds3pcfds-describing-data-science"
+      "note": "taught together in 23AI3PCIAI-M5",
+      "source": "23ai3pciai-quantifying-uncertainty-acting-under-",
+      "target": "23ai3pciai-wumpus-world-revisited"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23AI3PCIAI-M5",
+      "source": "23ai3pciai-quantifying-uncertainty-acting-under-",
+      "target": "23ai3pciai-bengaluru-19-autonomous-institute"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23AI3PCIAI-M5",
+      "source": "23ai3pciai-quantifying-uncertainty-acting-under-",
+      "target": "23ai3pciai-artificial-intelligence-stuart-j"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
       "note": "taught together in 23DS3PCFDS-M1",
-      "source": "23ds3pcfds-introduction-to-data-science",
-      "target": "23ds3pcfds-the-data-science-venn-diagram"
+      "source": "23ds3pcfds-describing-data-science",
+      "target": "23ds3pcfds-python-for-data-science"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M1",
+      "source": "23ds3pcfds-describing-data-science",
+      "target": "23ds3pcfds-data-science-case-studies-types-of-da"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M1",
+      "source": "23ds3pcfds-describing-data-science",
+      "target": "23ds3pcfds-structured-versus-unstructured-data"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M1",
+      "source": "23ds3pcfds-describing-data-science",
+      "target": "23ds3pcfds-quantitative-versus-qualitative-data"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M1",
+      "source": "23ds3pcfds-describing-data-science",
+      "target": "23ds3pcfds-interval-and-ratio-total-information-"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M1",
+      "source": "23ds3pcfds-describing-data-science",
+      "target": "23ds3pcfds-bonferroni-s-principle"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M1",
+      "source": "23ds3pcfds-describing-data-science",
+      "target": "23ds3pcfds-rhine-s-paradox"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M1",
+      "source": "23ds3pcfds-describing-data-science",
+      "target": "23ds3pcfds-defining-research-goals"
     },
     {
       "relation": "prerequisite",
       "weight": 3.0,
       "note": "unit order in 23DS3PCFDS",
-      "source": "23ds3pcfds-introduction-to-data-science",
-      "target": "23ds3pcfds-statistics-probability"
-    },
-    {
-      "relation": "prerequisite",
-      "weight": 2.0,
-      "note": "taught together in 23DS3PCFDS-M2",
-      "source": "23ds3pcfds-statistics-probability",
+      "source": "23ds3pcfds-describing-data-science",
       "target": "23ds3pcfds-obtaining-data"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
       "note": "taught together in 23DS3PCFDS-M2",
-      "source": "23ds3pcfds-statistics-probability",
+      "source": "23ds3pcfds-obtaining-data",
       "target": "23ds3pcfds-sampling-data"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M2",
+      "source": "23ds3pcfds-obtaining-data",
+      "target": "23ds3pcfds-statistical-measures"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M2",
+      "source": "23ds3pcfds-obtaining-data",
+      "target": "23ds3pcfds-empirical-rule"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M2",
+      "source": "23ds3pcfds-obtaining-data",
+      "target": "23ds3pcfds-points-estimates"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M2",
+      "source": "23ds3pcfds-obtaining-data",
+      "target": "23ds3pcfds-sampling-distributions"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M2",
+      "source": "23ds3pcfds-obtaining-data",
+      "target": "23ds3pcfds-confidence-intervals"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M2",
+      "source": "23ds3pcfds-obtaining-data",
+      "target": "23ds3pcfds-hypothesis-tests"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M2",
+      "source": "23ds3pcfds-obtaining-data",
+      "target": "23ds3pcfds-conducting-a-hypothesis-test"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M2",
+      "source": "23ds3pcfds-obtaining-data",
+      "target": "23ds3pcfds-one-sample-t-tests"
     },
     {
       "relation": "prerequisite",
       "weight": 3.0,
       "note": "unit order in 23DS3PCFDS",
-      "source": "23ds3pcfds-statistics-probability",
-      "target": "23ds3pcfds-correlation-analysis"
-    },
-    {
-      "relation": "prerequisite",
-      "weight": 2.0,
-      "note": "taught together in 23DS3PCFDS-M3",
-      "source": "23ds3pcfds-correlation-analysis",
+      "source": "23ds3pcfds-obtaining-data",
       "target": "23ds3pcfds-types-of-correlation"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
       "note": "taught together in 23DS3PCFDS-M3",
-      "source": "23ds3pcfds-correlation-analysis",
+      "source": "23ds3pcfds-types-of-correlation",
       "target": "23ds3pcfds-correlation-coefficient"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M3",
+      "source": "23ds3pcfds-types-of-correlation",
+      "target": "23ds3pcfds-regression-analysis"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M3",
+      "source": "23ds3pcfds-types-of-correlation",
+      "target": "23ds3pcfds-linear-regression"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M3",
+      "source": "23ds3pcfds-types-of-correlation",
+      "target": "23ds3pcfds-simple-linear-regression"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M3",
+      "source": "23ds3pcfds-types-of-correlation",
+      "target": "23ds3pcfds-multilinear-regression-p-values"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M3",
+      "source": "23ds3pcfds-types-of-correlation",
+      "target": "23ds3pcfds-logistic-regression"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M3",
+      "source": "23ds3pcfds-types-of-correlation",
+      "target": "23ds3pcfds-multinomial-logistic-regression"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M3",
+      "source": "23ds3pcfds-types-of-correlation",
+      "target": "23ds3pcfds-time-series-model"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M3",
+      "source": "23ds3pcfds-types-of-correlation",
+      "target": "23ds3pcfds-receiver-operating-characteristic"
     },
     {
       "relation": "prerequisite",
       "weight": 3.0,
       "note": "unit order in 23DS3PCFDS",
-      "source": "23ds3pcfds-correlation-analysis",
-      "target": "23ds3pcfds-dealing-with-missing-data"
-    },
-    {
-      "relation": "prerequisite",
-      "weight": 2.0,
-      "note": "taught together in 23DS3PCFDS-M4",
-      "source": "23ds3pcfds-dealing-with-missing-data",
+      "source": "23ds3pcfds-types-of-correlation",
       "target": "23ds3pcfds-single-and-multiple-data-imputation"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
       "note": "taught together in 23DS3PCFDS-M4",
-      "source": "23ds3pcfds-dealing-with-missing-data",
+      "source": "23ds3pcfds-single-and-multiple-data-imputation",
       "target": "23ds3pcfds-entropy-based-techniques"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M4",
+      "source": "23ds3pcfds-single-and-multiple-data-imputation",
+      "target": "23ds3pcfds-monte-carlo-and-mcmc-simulations"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M4",
+      "source": "23ds3pcfds-single-and-multiple-data-imputation",
+      "target": "23ds3pcfds-correcting-inconsistent-data"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M4",
+      "source": "23ds3pcfds-single-and-multiple-data-imputation",
+      "target": "23ds3pcfds-entity-resolution"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M4",
+      "source": "23ds3pcfds-single-and-multiple-data-imputation",
+      "target": "23ds3pcfds-pairwise-matching"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M4",
+      "source": "23ds3pcfds-single-and-multiple-data-imputation",
+      "target": "23ds3pcfds-fellegi-sunter-model-dimensionality-r"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M4",
+      "source": "23ds3pcfds-single-and-multiple-data-imputation",
+      "target": "23ds3pcfds-eigenvalues-and-eigenvectors-of-symme"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M4",
+      "source": "23ds3pcfds-single-and-multiple-data-imputation",
+      "target": "23ds3pcfds-computing-eigenvalues-and-eigenvector"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M4",
+      "source": "23ds3pcfds-single-and-multiple-data-imputation",
+      "target": "23ds3pcfds-finding-eigenpairs-by-power-iteration"
     },
     {
       "relation": "prerequisite",
       "weight": 3.0,
       "note": "unit order in 23DS3PCFDS",
-      "source": "23ds3pcfds-dealing-with-missing-data",
-      "target": "23ds3pcfds-data-analytics-on-text"
-    },
-    {
-      "relation": "prerequisite",
-      "weight": 2.0,
-      "note": "taught together in 23DS3PCFDS-M5",
-      "source": "23ds3pcfds-data-analytics-on-text",
+      "source": "23ds3pcfds-single-and-multiple-data-imputation",
       "target": "23ds3pcfds-cleaning-and-parsing"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
       "note": "taught together in 23DS3PCFDS-M5",
-      "source": "23ds3pcfds-data-analytics-on-text",
+      "source": "23ds3pcfds-cleaning-and-parsing",
       "target": "23ds3pcfds-text-mining"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M5",
+      "source": "23ds3pcfds-cleaning-and-parsing",
+      "target": "23ds3pcfds-part-of-speech-tagging"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M5",
+      "source": "23ds3pcfds-cleaning-and-parsing",
+      "target": "23ds3pcfds-text-analytics-pipeline"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M5",
+      "source": "23ds3pcfds-cleaning-and-parsing",
+      "target": "23ds3pcfds-major-components-of-nlp"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M5",
+      "source": "23ds3pcfds-cleaning-and-parsing",
+      "target": "23ds3pcfds-stages-of-nlp"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS3PCFDS-M5",
+      "source": "23ds3pcfds-cleaning-and-parsing",
+      "target": "23ds3pcfds-bengaluru-19-autonomous-institute"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
       "note": "taught together in 22CS3AEFWD-M1",
-      "source": "22cs3aefwd-a-introduction",
+      "source": "22cs3aefwd-integrate-with-databases-and-external",
       "target": "22cs3aefwd-under-this-project-work"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
       "note": "taught together in 22CS3AEFWD-M1",
-      "source": "22cs3aefwd-a-introduction",
+      "source": "22cs3aefwd-integrate-with-databases-and-external",
       "target": "22cs3aefwd-node-js"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "taught together in 23DC4ESTOC-M1",
-      "source": "23dc4estoc-introduction-to-finite-automata",
-      "target": "23dc4estoc-central-concepts-of-automata-theory"
+      "note": "taught together in 22CS3AEFWD-M1",
+      "source": "22cs3aefwd-integrate-with-databases-and-external",
+      "target": "22cs3aefwd-during-class-lab-hours-as-per-the-all"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 22CS3AEFWD-M1",
+      "source": "22cs3aefwd-integrate-with-databases-and-external",
+      "target": "22cs3aefwd-bengaluru-19-autonomous-institute"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 22CS3AEFWD-M1",
+      "source": "22cs3aefwd-integrate-with-databases-and-external",
+      "target": "22cs3aefwd-innovative-solutions"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
       "note": "taught together in 23DC4ESTOC-M1",
-      "source": "23dc4estoc-introduction-to-finite-automata",
+      "source": "23dc4estoc-central-concepts-of-automata-theory",
       "target": "23dc4estoc-deterministic-finite-automata-dfa"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4ESTOC-M1",
+      "source": "23dc4estoc-central-concepts-of-automata-theory",
+      "target": "23dc4estoc-nondeterministic-finite-automata-nfa"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4ESTOC-M1",
+      "source": "23dc4estoc-central-concepts-of-automata-theory",
+      "target": "23dc4estoc-finite-automata-with-epsilon-transiti"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4ESTOC-M1",
+      "source": "23dc4estoc-central-concepts-of-automata-theory",
+      "target": "23dc4estoc-np-problems-solvable-in-polynomial-ti"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4ESTOC-M1",
+      "source": "23dc4estoc-central-concepts-of-automata-theory",
+      "target": "23dc4estoc-satisfiability-problem"
     },
     {
       "relation": "prerequisite",
       "weight": 3.0,
       "note": "unit order in 23DC4ESTOC",
-      "source": "23dc4estoc-introduction-to-finite-automata",
-      "target": "23dc4estoc-regular-expressions-and-languages"
-    },
-    {
-      "relation": "prerequisite",
-      "weight": 2.0,
-      "note": "taught together in 23DC4ESTOC-M2",
-      "source": "23dc4estoc-regular-expressions-and-languages",
+      "source": "23dc4estoc-central-concepts-of-automata-theory",
       "target": "23dc4estoc-regular-expressions"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
       "note": "taught together in 23DC4ESTOC-M2",
-      "source": "23dc4estoc-regular-expressions-and-languages",
+      "source": "23dc4estoc-regular-expressions",
       "target": "23dc4estoc-finite-automata-and-regular-expressio"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4ESTOC-M2",
+      "source": "23dc4estoc-regular-expressions",
+      "target": "23dc4estoc-applications-of-regular-expressions"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4ESTOC-M2",
+      "source": "23dc4estoc-regular-expressions",
+      "target": "23dc4estoc-proving-languages-not-to-be-regular"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4ESTOC-M2",
+      "source": "23dc4estoc-regular-expressions",
+      "target": "23dc4estoc-closure-properties-of-regular-languag"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4ESTOC-M2",
+      "source": "23dc4estoc-regular-expressions",
+      "target": "23dc4estoc-equivalence-and-minimization-of-autom"
     },
     {
       "relation": "prerequisite",
       "weight": 3.0,
       "note": "unit order in 23DC4ESTOC",
-      "source": "23dc4estoc-regular-expressions-and-languages",
+      "source": "23dc4estoc-regular-expressions",
       "target": "23dc4estoc-context-free-grammars"
     },
     {
@@ -1652,65 +4382,219 @@
     },
     {
       "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "unit order in 23DC4ESTOC",
+      "weight": 2.0,
+      "note": "taught together in 23DC4ESTOC-M3",
       "source": "23dc4estoc-context-free-grammars",
-      "target": "23dc4estoc-pushdown-automata"
+      "target": "23dc4estoc-ambiguity-in-grammars-and-languages"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "taught together in 23DC4ESTOC-M4",
-      "source": "23dc4estoc-pushdown-automata",
+      "note": "taught together in 23DC4ESTOC-M3",
+      "source": "23dc4estoc-context-free-grammars",
+      "target": "23dc4estoc-eliminating-useless-symbols"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4ESTOC-M3",
+      "source": "23dc4estoc-context-free-grammars",
+      "target": "23dc4estoc-computing-the-generating-and-reachabl"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4ESTOC-M3",
+      "source": "23dc4estoc-context-free-grammars",
+      "target": "23dc4estoc-eliminating-epsilon-productions"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4ESTOC-M3",
+      "source": "23dc4estoc-context-free-grammars",
+      "target": "23dc4estoc-eliminating-unit-productions"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4ESTOC-M3",
+      "source": "23dc4estoc-context-free-grammars",
+      "target": "23dc4estoc-chomsky-normal-form"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4ESTOC-M3",
+      "source": "23dc4estoc-context-free-grammars",
+      "target": "23dc4estoc-greibach-normal-form"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 3.0,
+      "note": "unit order in 23DC4ESTOC",
+      "source": "23dc4estoc-context-free-grammars",
       "target": "23dc4estoc-definition-of-the-pushdown-automaton"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
       "note": "taught together in 23DC4ESTOC-M4",
-      "source": "23dc4estoc-pushdown-automata",
-      "target": "23dc4estoc-the-languages-of-a-pda"
+      "source": "23dc4estoc-definition-of-the-pushdown-automaton",
+      "target": "23dc4estoc-equivalence-of-pda-s-and-cfg-s"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4ESTOC-M4",
+      "source": "23dc4estoc-definition-of-the-pushdown-automaton",
+      "target": "23dc4estoc-deterministic-pushdown-automata"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4ESTOC-M4",
+      "source": "23dc4estoc-definition-of-the-pushdown-automaton",
+      "target": "23dc4estoc-closure-properties-of-context-free-la"
     },
     {
       "relation": "prerequisite",
       "weight": 3.0,
       "note": "unit order in 23DC4ESTOC",
-      "source": "23dc4estoc-pushdown-automata",
-      "target": "23dc4estoc-introduction-to-turing-machine"
-    },
-    {
-      "relation": "prerequisite",
-      "weight": 2.0,
-      "note": "taught together in 23DC4ESTOC-M5",
-      "source": "23dc4estoc-introduction-to-turing-machine",
+      "source": "23dc4estoc-definition-of-the-pushdown-automaton",
       "target": "23dc4estoc-problems-that-computers-cannot-solve"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
       "note": "taught together in 23DC4ESTOC-M5",
-      "source": "23dc4estoc-introduction-to-turing-machine",
-      "target": "23dc4estoc-the-turing-machine"
+      "source": "23dc4estoc-problems-that-computers-cannot-solve",
+      "target": "23dc4estoc-programming-techniques-for-turing-mac"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4ESTOC-M5",
+      "source": "23dc4estoc-problems-that-computers-cannot-solve",
+      "target": "23dc4estoc-extensions-to-the-basic-turing-machin"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4ESTOC-M5",
+      "source": "23dc4estoc-problems-that-computers-cannot-solve",
+      "target": "23dc4estoc-restricted-turing-machines"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4ESTOC-M5",
+      "source": "23dc4estoc-problems-that-computers-cannot-solve",
+      "target": "23dc4estoc-turing-machines-and-computers"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4ESTOC-M5",
+      "source": "23dc4estoc-problems-that-computers-cannot-solve",
+      "target": "23dc4estoc-definition-of-post-correspondence-pro"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4ESTOC-M5",
+      "source": "23dc4estoc-problems-that-computers-cannot-solve",
+      "target": "23dc4estoc-introduction-to-automata-theory"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4ESTOC-M5",
+      "source": "23dc4estoc-problems-that-computers-cannot-solve",
+      "target": "23dc4estoc-languages-and-computation-john-e"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4ESTOC-M5",
+      "source": "23dc4estoc-problems-that-computers-cannot-solve",
+      "target": "23dc4estoc-hop-croft"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4ESTOC-M5",
+      "source": "23dc4estoc-problems-that-computers-cannot-solve",
+      "target": "23dc4estoc-rajeev-motwani"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
       "note": "taught together in 23DC4PCOPS-M1",
-      "source": "23dc4pcops-introduction-to-operating-systems",
-      "target": "23dc4pcops-what-operating-systems-do"
-    },
-    {
-      "relation": "prerequisite",
-      "weight": 2.0,
-      "note": "taught together in 23DC4PCOPS-M1",
-      "source": "23dc4pcops-introduction-to-operating-systems",
+      "source": "23dc4pcops-what-operating-systems-do",
       "target": "23dc4pcops-operating-system-operations"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCOPS-M1",
+      "source": "23dc4pcops-what-operating-systems-do",
+      "target": "23dc4pcops-process-management"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCOPS-M1",
+      "source": "23dc4pcops-what-operating-systems-do",
+      "target": "23dc4pcops-memory-management"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCOPS-M1",
+      "source": "23dc4pcops-what-operating-systems-do",
+      "target": "23dc4pcops-storage-management"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCOPS-M1",
+      "source": "23dc4pcops-what-operating-systems-do",
+      "target": "23dc4pcops-protection-and-security-system-struct"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCOPS-M1",
+      "source": "23dc4pcops-what-operating-systems-do",
+      "target": "23dc4pcops-operating-system-services"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCOPS-M1",
+      "source": "23dc4pcops-what-operating-systems-do",
+      "target": "23dc4pcops-system-calls"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCOPS-M1",
+      "source": "23dc4pcops-what-operating-systems-do",
+      "target": "23dc4pcops-operating-system-design-and-implement"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCOPS-M1",
+      "source": "23dc4pcops-what-operating-systems-do",
+      "target": "23dc4pcops-operating-system-structure"
     },
     {
       "relation": "prerequisite",
       "weight": 3.0,
       "note": "unit order in 23DC4PCOPS",
-      "source": "23dc4pcops-introduction-to-operating-systems",
+      "source": "23dc4pcops-what-operating-systems-do",
       "target": "23dc4pcops-process-concept"
     },
     {
@@ -1726,6 +4610,55 @@
       "note": "taught together in 23DC4PCOPS-M2",
       "source": "23dc4pcops-process-concept",
       "target": "23dc4pcops-operations-on-processes"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCOPS-M2",
+      "source": "23dc4pcops-process-concept",
+      "target": "23dc4pcops-inter-process-communication"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCOPS-M2",
+      "source": "23dc4pcops-process-concept",
+      "target": "23dc4pcops-multi-core-programming"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCOPS-M2",
+      "source": "23dc4pcops-process-concept",
+      "target": "23dc4pcops-multithreading-models"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCOPS-M2",
+      "source": "23dc4pcops-process-concept",
+      "target": "23dc4pcops-implicit-threading"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCOPS-M2",
+      "source": "23dc4pcops-process-concept",
+      "target": "23dc4pcops-threading-issues"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCOPS-M2",
+      "source": "23dc4pcops-process-concept",
+      "target": "23dc4pcops-process-synchronization-background"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCOPS-M2",
+      "source": "23dc4pcops-process-concept",
+      "target": "23dc4pcops-synchronization-hardware"
     },
     {
       "relation": "prerequisite",
@@ -1750,45 +4683,150 @@
     },
     {
       "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "unit order in 23DC4PCOPS",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCOPS-M3",
       "source": "23dc4pcops-cpu-scheduling-basic-concepts",
-      "target": "23dc4pcops-memory-management-strategies"
+      "target": "23dc4pcops-multiple-processor-scheduling"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "taught together in 23DC4PCOPS-M4",
-      "source": "23dc4pcops-memory-management-strategies",
+      "note": "taught together in 23DC4PCOPS-M3",
+      "source": "23dc4pcops-cpu-scheduling-basic-concepts",
+      "target": "23dc4pcops-system-model"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCOPS-M3",
+      "source": "23dc4pcops-cpu-scheduling-basic-concepts",
+      "target": "23dc4pcops-deadlock-characterization"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCOPS-M3",
+      "source": "23dc4pcops-cpu-scheduling-basic-concepts",
+      "target": "23dc4pcops-methods-for-handling-deadlocks"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCOPS-M3",
+      "source": "23dc4pcops-cpu-scheduling-basic-concepts",
+      "target": "23dc4pcops-deadlock-prevention"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCOPS-M3",
+      "source": "23dc4pcops-cpu-scheduling-basic-concepts",
+      "target": "23dc4pcops-deadlock-avoidance"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCOPS-M3",
+      "source": "23dc4pcops-cpu-scheduling-basic-concepts",
+      "target": "23dc4pcops-deadlock-detection-and-recovery-from-"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 3.0,
+      "note": "unit order in 23DC4PCOPS",
+      "source": "23dc4pcops-cpu-scheduling-basic-concepts",
       "target": "23dc4pcops-contiguous-memory-allocation"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
       "note": "taught together in 23DC4PCOPS-M4",
-      "source": "23dc4pcops-memory-management-strategies",
+      "source": "23dc4pcops-contiguous-memory-allocation",
       "target": "23dc4pcops-structure-of-page-table"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCOPS-M4",
+      "source": "23dc4pcops-contiguous-memory-allocation",
+      "target": "23dc4pcops-virtual-memory-management-background"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCOPS-M4",
+      "source": "23dc4pcops-contiguous-memory-allocation",
+      "target": "23dc4pcops-demand-paging"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCOPS-M4",
+      "source": "23dc4pcops-contiguous-memory-allocation",
+      "target": "23dc4pcops-page-replacement"
     },
     {
       "relation": "prerequisite",
       "weight": 3.0,
       "note": "unit order in 23DC4PCOPS",
-      "source": "23dc4pcops-memory-management-strategies",
-      "target": "23dc4pcops-virtual-machines"
-    },
-    {
-      "relation": "prerequisite",
-      "weight": 2.0,
-      "note": "taught together in 23DC4PCOPS-M5",
-      "source": "23dc4pcops-virtual-machines",
+      "source": "23dc4pcops-contiguous-memory-allocation",
       "target": "23dc4pcops-benefits-and-features"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
       "note": "taught together in 23DC4PCOPS-M5",
-      "source": "23dc4pcops-virtual-machines",
+      "source": "23dc4pcops-benefits-and-features",
       "target": "23dc4pcops-building-blocks"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCOPS-M5",
+      "source": "23dc4pcops-benefits-and-features",
+      "target": "23dc4pcops-types-of-virtual-machines-and-their-i"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCOPS-M5",
+      "source": "23dc4pcops-benefits-and-features",
+      "target": "23dc4pcops-virtualization-and-operating-system-c"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCOPS-M5",
+      "source": "23dc4pcops-benefits-and-features",
+      "target": "23dc4pcops-protection-rings-case-study"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCOPS-M5",
+      "source": "23dc4pcops-benefits-and-features",
+      "target": "23dc4pcops-operating-system-concepts-abraham-sil"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCOPS-M5",
+      "source": "23dc4pcops-benefits-and-features",
+      "target": "23dc4pcops-bengaluru-19-autonomous-institute"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCOPS-M5",
+      "source": "23dc4pcops-benefits-and-features",
+      "target": "23dc4pcops-greg-gagne-2"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCOPS-M5",
+      "source": "23dc4pcops-benefits-and-features",
+      "target": "23dc4pcops-operating-system"
     },
     {
       "relation": "prerequisite",
@@ -1806,185 +4844,465 @@
     },
     {
       "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "unit order in 23DS4PCCON",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCCON-M1",
       "source": "23ds4pccon-data-communications",
-      "target": "23ds4pccon-data-link-layer"
+      "target": "23ds4pccon-protocol-layering"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "taught together in 23DS4PCCON-M2",
-      "source": "23ds4pccon-data-link-layer",
-      "target": "23ds4pccon-link-layer-addressing"
+      "note": "taught together in 23DS4PCCON-M1",
+      "source": "23ds4pccon-data-communications",
+      "target": "23ds4pccon-reference-models"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "taught together in 23DS4PCCON-M2",
-      "source": "23ds4pccon-data-link-layer",
-      "target": "23ds4pccon-error-detection-and-correction"
-    },
-    {
-      "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "unit order in 23DS4PCCON",
-      "source": "23ds4pccon-data-link-layer",
-      "target": "23ds4pccon-network-layer"
+      "note": "taught together in 23DS4PCCON-M1",
+      "source": "23ds4pccon-data-communications",
+      "target": "23ds4pccon-physical-layer"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "taught together in 23DS4PCCON-M3",
-      "source": "23ds4pccon-network-layer",
-      "target": "23ds4pccon-network-layer-services"
+      "note": "taught together in 23DS4PCCON-M1",
+      "source": "23ds4pccon-data-communications",
+      "target": "23ds4pccon-data-and-signals-digital-transmission"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "taught together in 23DS4PCCON-M3",
-      "source": "23ds4pccon-network-layer",
+      "note": "taught together in 23DS4PCCON-M1",
+      "source": "23ds4pccon-data-communications",
+      "target": "23ds4pccon-circuit-switched-networks"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCCON-M1",
+      "source": "23ds4pccon-data-communications",
       "target": "23ds4pccon-packet-switching"
     },
     {
       "relation": "prerequisite",
       "weight": 3.0,
       "note": "unit order in 23DS4PCCON",
-      "source": "23ds4pccon-network-layer",
-      "target": "23ds4pccon-transport-layer"
+      "source": "23ds4pccon-data-communications",
+      "target": "23ds4pccon-link-layer-addressing"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "taught together in 23DS4PCCON-M4",
-      "source": "23ds4pccon-transport-layer",
+      "note": "taught together in 23DS4PCCON-M2",
+      "source": "23ds4pccon-link-layer-addressing",
+      "target": "23ds4pccon-error-detection-and-correction"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCCON-M2",
+      "source": "23ds4pccon-link-layer-addressing",
+      "target": "23ds4pccon-block-coding"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCCON-M2",
+      "source": "23ds4pccon-link-layer-addressing",
+      "target": "23ds4pccon-cyclic-codes"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCCON-M2",
+      "source": "23ds4pccon-link-layer-addressing",
+      "target": "23ds4pccon-data-link-control"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCCON-M2",
+      "source": "23ds4pccon-link-layer-addressing",
+      "target": "23ds4pccon-dlc-services"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCCON-M2",
+      "source": "23ds4pccon-link-layer-addressing",
+      "target": "23ds4pccon-data-link-layer-protocols"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCCON-M2",
+      "source": "23ds4pccon-link-layer-addressing",
+      "target": "23ds4pccon-media-access-control"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 3.0,
+      "note": "unit order in 23DS4PCCON",
+      "source": "23ds4pccon-link-layer-addressing",
+      "target": "23ds4pccon-network-layer-services"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCCON-M3",
+      "source": "23ds4pccon-network-layer-services",
+      "target": "23ds4pccon-network-layer-performance"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCCON-M3",
+      "source": "23ds4pccon-network-layer-services",
+      "target": "23ds4pccon-ipv4-addresses"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCCON-M3",
+      "source": "23ds4pccon-network-layer-services",
+      "target": "23ds4pccon-network-layer-protocols"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCCON-M3",
+      "source": "23ds4pccon-network-layer-services",
+      "target": "23ds4pccon-internet-protocol"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCCON-M3",
+      "source": "23ds4pccon-network-layer-services",
+      "target": "23ds4pccon-unicast-routing"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCCON-M3",
+      "source": "23ds4pccon-network-layer-services",
+      "target": "23ds4pccon-routing-algorithms"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCCON-M3",
+      "source": "23ds4pccon-network-layer-services",
+      "target": "23ds4pccon-unicast-routing-protocols"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCCON-M3",
+      "source": "23ds4pccon-network-layer-services",
+      "target": "23ds4pccon-internet-structure"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 3.0,
+      "note": "unit order in 23DS4PCCON",
+      "source": "23ds4pccon-network-layer-services",
       "target": "23ds4pccon-transport-layer-protocols"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
       "note": "taught together in 23DS4PCCON-M4",
-      "source": "23ds4pccon-transport-layer",
+      "source": "23ds4pccon-transport-layer-protocols",
       "target": "23ds4pccon-user-datagram-protocol"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCCON-M4",
+      "source": "23ds4pccon-transport-layer-protocols",
+      "target": "23ds4pccon-transmission-control-protocol"
     },
     {
       "relation": "prerequisite",
       "weight": 3.0,
       "note": "unit order in 23DS4PCCON",
-      "source": "23ds4pccon-transport-layer",
-      "target": "23ds4pccon-application-layer"
-    },
-    {
-      "relation": "prerequisite",
-      "weight": 2.0,
-      "note": "taught together in 23DS4PCCON-M5",
-      "source": "23ds4pccon-application-layer",
+      "source": "23ds4pccon-transport-layer-protocols",
       "target": "23ds4pccon-standard-client-server-protocols"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
       "note": "taught together in 23DS4PCCON-M5",
-      "source": "23ds4pccon-application-layer",
+      "source": "23ds4pccon-standard-client-server-protocols",
       "target": "23ds4pccon-dns-the-internet-s-directory-service"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "taught together in 23DS4PCMLG-M1",
-      "source": "23ds4pcmlg-machine-learning-landscape",
-      "target": "23ds4pcmlg-types-of-machine-learning"
+      "note": "taught together in 23DS4PCCON-M5",
+      "source": "23ds4pccon-standard-client-server-protocols",
+      "target": "23ds4pccon-computer-networks-andrew-s"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCCON-M5",
+      "source": "23ds4pccon-standard-client-server-protocols",
+      "target": "23ds4pccon-david-j"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCCON-M5",
+      "source": "23ds4pccon-standard-client-server-protocols",
+      "target": "23ds4pccon-peterson-and-bruce-s"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
       "note": "taught together in 23DS4PCMLG-M1",
-      "source": "23ds4pcmlg-machine-learning-landscape",
+      "source": "23ds4pcmlg-types-of-machine-learning",
       "target": "23ds4pcmlg-challenges-of-machine-learning"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCMLG-M1",
+      "source": "23ds4pcmlg-types-of-machine-learning",
+      "target": "23ds4pcmlg-testing-and-validating"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCMLG-M1",
+      "source": "23ds4pcmlg-types-of-machine-learning",
+      "target": "23ds4pcmlg-supervised-learning-decision-tree-lea"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCMLG-M1",
+      "source": "23ds4pcmlg-types-of-machine-learning",
+      "target": "23ds4pcmlg-decision-tree-representation"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCMLG-M1",
+      "source": "23ds4pcmlg-types-of-machine-learning",
+      "target": "23ds4pcmlg-appropriate-problems-for-decision-tre"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCMLG-M1",
+      "source": "23ds4pcmlg-types-of-machine-learning",
+      "target": "23ds4pcmlg-basic-decision-tree-learning-algorith"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCMLG-M1",
+      "source": "23ds4pcmlg-types-of-machine-learning",
+      "target": "23ds4pcmlg-issues-in-decision-tree-learning"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCMLG-M1",
+      "source": "23ds4pcmlg-types-of-machine-learning",
+      "target": "23ds4pcmlg-cart-training-algorithm"
     },
     {
       "relation": "prerequisite",
       "weight": 3.0,
       "note": "unit order in 23DS4PCMLG",
-      "source": "23ds4pcmlg-machine-learning-landscape",
-      "target": "23ds4pcmlg-support-vector-machines"
-    },
-    {
-      "relation": "prerequisite",
-      "weight": 2.0,
-      "note": "taught together in 23DS4PCMLG-M2",
-      "source": "23ds4pcmlg-support-vector-machines",
+      "source": "23ds4pcmlg-types-of-machine-learning",
       "target": "23ds4pcmlg-linear-svm"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
       "note": "taught together in 23DS4PCMLG-M2",
-      "source": "23ds4pcmlg-support-vector-machines",
+      "source": "23ds4pcmlg-linear-svm",
       "target": "23ds4pcmlg-non-linear-svm"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCMLG-M2",
+      "source": "23ds4pcmlg-linear-svm",
+      "target": "23ds4pcmlg-svm-regression"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCMLG-M2",
+      "source": "23ds4pcmlg-linear-svm",
+      "target": "23ds4pcmlg-under-the-hood"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCMLG-M2",
+      "source": "23ds4pcmlg-linear-svm",
+      "target": "23ds4pcmlg-instance-based-learning"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCMLG-M2",
+      "source": "23ds4pcmlg-linear-svm",
+      "target": "23ds4pcmlg-k-nearest-neighbor-learning"
     },
     {
       "relation": "prerequisite",
       "weight": 3.0,
       "note": "unit order in 23DS4PCMLG",
-      "source": "23ds4pcmlg-support-vector-machines",
-      "target": "23ds4pcmlg-probabilistic-learning-bayesian-learn"
-    },
-    {
-      "relation": "prerequisite",
-      "weight": 2.0,
-      "note": "taught together in 23DS4PCMLG-M3",
-      "source": "23ds4pcmlg-probabilistic-learning-bayesian-learn",
+      "source": "23ds4pcmlg-linear-svm",
       "target": "23ds4pcmlg-bayes-theorem-and-concept-learning"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
       "note": "taught together in 23DS4PCMLG-M3",
-      "source": "23ds4pcmlg-probabilistic-learning-bayesian-learn",
+      "source": "23ds4pcmlg-bayes-theorem-and-concept-learning",
       "target": "23ds4pcmlg-maximum-likelihood"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCMLG-M3",
+      "source": "23ds4pcmlg-bayes-theorem-and-concept-learning",
+      "target": "23ds4pcmlg-minimum-description-length-principle"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCMLG-M3",
+      "source": "23ds4pcmlg-bayes-theorem-and-concept-learning",
+      "target": "23ds4pcmlg-bayes-optimal-classifier"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCMLG-M3",
+      "source": "23ds4pcmlg-bayes-theorem-and-concept-learning",
+      "target": "23ds4pcmlg-gibbs-algorithm"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCMLG-M3",
+      "source": "23ds4pcmlg-bayes-theorem-and-concept-learning",
+      "target": "23ds4pcmlg-na-ve-bayes-classifier"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCMLG-M3",
+      "source": "23ds4pcmlg-bayes-theorem-and-concept-learning",
+      "target": "23ds4pcmlg-bayesian-belief-network"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCMLG-M3",
+      "source": "23ds4pcmlg-bayes-theorem-and-concept-learning",
+      "target": "23ds4pcmlg-em-algorithm"
     },
     {
       "relation": "prerequisite",
       "weight": 3.0,
       "note": "unit order in 23DS4PCMLG",
-      "source": "23ds4pcmlg-probabilistic-learning-bayesian-learn",
-      "target": "23ds4pcmlg-ensemble-learning-and-random-forests"
-    },
-    {
-      "relation": "prerequisite",
-      "weight": 2.0,
-      "note": "taught together in 23DS4PCMLG-M4",
-      "source": "23ds4pcmlg-ensemble-learning-and-random-forests",
+      "source": "23ds4pcmlg-bayes-theorem-and-concept-learning",
       "target": "23ds4pcmlg-voting-classifiers"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
       "note": "taught together in 23DS4PCMLG-M4",
-      "source": "23ds4pcmlg-ensemble-learning-and-random-forests",
+      "source": "23ds4pcmlg-voting-classifiers",
       "target": "23ds4pcmlg-bagging-and-pasting"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCMLG-M4",
+      "source": "23ds4pcmlg-voting-classifiers",
+      "target": "23ds4pcmlg-random-patches-and-random-subspaces"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCMLG-M4",
+      "source": "23ds4pcmlg-voting-classifiers",
+      "target": "23ds4pcmlg-random-forests"
     },
     {
       "relation": "prerequisite",
       "weight": 3.0,
       "note": "unit order in 23DS4PCMLG",
-      "source": "23ds4pcmlg-ensemble-learning-and-random-forests",
+      "source": "23ds4pcmlg-voting-classifiers",
+      "target": "23ds4pcmlg-unsupervised-learning-techniques-clus"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCMLG-M5",
+      "source": "23ds4pcmlg-unsupervised-learning-techniques-clus",
       "target": "23ds4pcmlg-other-clustering-algorithms"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
       "note": "taught together in 23DS4PCMLG-M5",
-      "source": "23ds4pcmlg-other-clustering-algorithms",
+      "source": "23ds4pcmlg-unsupervised-learning-techniques-clus",
       "target": "23ds4pcmlg-gaussian-mixtures-anomaly-detection"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
       "note": "taught together in 23DS4PCMLG-M5",
-      "source": "23ds4pcmlg-other-clustering-algorithms",
+      "source": "23ds4pcmlg-unsupervised-learning-techniques-clus",
       "target": "23ds4pcmlg-selecting-clustering"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCMLG-M5",
+      "source": "23ds4pcmlg-unsupervised-learning-techniques-clus",
+      "target": "23ds4pcmlg-bayesian-gaussian-mixture-models"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCMLG-M5",
+      "source": "23ds4pcmlg-unsupervised-learning-techniques-clus",
+      "target": "23ds4pcmlg-markov-decision-process"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCMLG-M5",
+      "source": "23ds4pcmlg-unsupervised-learning-techniques-clus",
+      "target": "23ds4pcmlg-learning-task"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCMLG-M5",
+      "source": "23ds4pcmlg-unsupervised-learning-techniques-clus",
+      "target": "23ds4pcmlg-machine-learning-tom-m"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4PCMLG-M5",
+      "source": "23ds4pcmlg-unsupervised-learning-techniques-clus",
+      "target": "23ds4pcmlg-bengaluru-19-autonomous-institute"
     },
     {
       "relation": "prerequisite",
@@ -1999,6 +5317,27 @@
       "note": "taught together in 23DC4PCDAA-M1",
       "source": "23dc4pcdaa-introduction-to-algorithm",
       "target": "23dc4pcdaa-analysis-of-algorithm-efficiency"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCDAA-M1",
+      "source": "23dc4pcdaa-introduction-to-algorithm",
+      "target": "23dc4pcdaa-asymptotic-notations-and-basic-effici"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCDAA-M1",
+      "source": "23dc4pcdaa-introduction-to-algorithm",
+      "target": "23dc4pcdaa-mathematical-analysis-of-non-recursiv"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCDAA-M1",
+      "source": "23dc4pcdaa-introduction-to-algorithm",
+      "target": "23dc4pcdaa-mathematical-analysis-of-recursive-al"
     },
     {
       "relation": "prerequisite",
@@ -2023,6 +5362,55 @@
     },
     {
       "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCDAA-M2",
+      "source": "23dc4pcdaa-string-matching",
+      "target": "23dc4pcdaa-assignment-problem"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCDAA-M2",
+      "source": "23dc4pcdaa-string-matching",
+      "target": "23dc4pcdaa-depth-first-search-and-breadth-firsts"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCDAA-M2",
+      "source": "23dc4pcdaa-string-matching",
+      "target": "23dc4pcdaa-topological-sorting"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCDAA-M2",
+      "source": "23dc4pcdaa-string-matching",
+      "target": "23dc4pcdaa-algorithms-for-generating-combinatori"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCDAA-M2",
+      "source": "23dc4pcdaa-string-matching",
+      "target": "23dc4pcdaa-generating-permutations"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCDAA-M2",
+      "source": "23dc4pcdaa-string-matching",
+      "target": "23dc4pcdaa-decrease-by-a-constant-factor-algorit"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCDAA-M2",
+      "source": "23dc4pcdaa-string-matching",
+      "target": "23dc4pcdaa-binary-search"
+    },
+    {
+      "relation": "prerequisite",
       "weight": 3.0,
       "note": "unit order in 23DC4PCDAA",
       "source": "23dc4pcdaa-string-matching",
@@ -2044,30 +5432,72 @@
     },
     {
       "relation": "prerequisite",
-      "weight": 3.0,
-      "note": "unit order in 23DC4PCDAA",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCDAA-M3",
       "source": "23dc4pcdaa-merge-sort",
-      "target": "23dc4pcdaa-dynamic-programming"
+      "target": "23dc4pcdaa-space-and-time-tradeoffs"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "taught together in 23DC4PCDAA-M4",
-      "source": "23dc4pcdaa-dynamic-programming",
+      "note": "taught together in 23DC4PCDAA-M3",
+      "source": "23dc4pcdaa-merge-sort",
+      "target": "23dc4pcdaa-horspool-algorithm"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCDAA-M3",
+      "source": "23dc4pcdaa-merge-sort",
+      "target": "23dc4pcdaa-boyer-moore-algorithm"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 3.0,
+      "note": "unit order in 23DC4PCDAA",
+      "source": "23dc4pcdaa-merge-sort",
       "target": "23dc4pcdaa-coin-problem"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
       "note": "taught together in 23DC4PCDAA-M4",
-      "source": "23dc4pcdaa-dynamic-programming",
-      "target": "23dc4pcdaa-the-knapsack-problem"
+      "source": "23dc4pcdaa-coin-problem",
+      "target": "23dc4pcdaa-warshall-s-and-floyd-s-algorithms"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCDAA-M4",
+      "source": "23dc4pcdaa-coin-problem",
+      "target": "23dc4pcdaa-greedy-technique"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCDAA-M4",
+      "source": "23dc4pcdaa-coin-problem",
+      "target": "23dc4pcdaa-prim-s-algorithm"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCDAA-M4",
+      "source": "23dc4pcdaa-coin-problem",
+      "target": "23dc4pcdaa-dijkstra-s-algorithm"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCDAA-M4",
+      "source": "23dc4pcdaa-coin-problem",
+      "target": "23dc4pcdaa-huffman-trees"
     },
     {
       "relation": "prerequisite",
       "weight": 3.0,
       "note": "unit order in 23DC4PCDAA",
-      "source": "23dc4pcdaa-dynamic-programming",
+      "source": "23dc4pcdaa-coin-problem",
       "target": "23dc4pcdaa-n-queens-problem"
     },
     {
@@ -2080,16 +5510,100 @@
     {
       "relation": "prerequisite",
       "weight": 2.0,
-      "note": "taught together in 23DS4AEDVZ-M1",
-      "source": "23ds4aedvz-about-the-course",
-      "target": "23ds4aedvz-during-cycle-1"
+      "note": "taught together in 23DC4PCDAA-M5",
+      "source": "23dc4pcdaa-n-queens-problem",
+      "target": "23dc4pcdaa-traveling-salesman-problem"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCDAA-M5",
+      "source": "23dc4pcdaa-n-queens-problem",
+      "target": "23dc4pcdaa-polynomial-time"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCDAA-M5",
+      "source": "23dc4pcdaa-n-queens-problem",
+      "target": "23dc4pcdaa-polynomial-time-verification"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCDAA-M5",
+      "source": "23dc4pcdaa-n-queens-problem",
+      "target": "23dc4pcdaa-np-completeness-and-reducibility"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCDAA-M5",
+      "source": "23dc4pcdaa-n-queens-problem",
+      "target": "23dc4pcdaa-np-complete-problems"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DC4PCDAA-M5",
+      "source": "23dc4pcdaa-n-queens-problem",
+      "target": "23dc4pcdaa-approximation-algorithms"
     },
     {
       "relation": "prerequisite",
       "weight": 2.0,
       "note": "taught together in 23DS4AEDVZ-M1",
-      "source": "23ds4aedvz-about-the-course",
+      "source": "23ds4aedvz-during-cycle-1",
       "target": "23ds4aedvz-seaborn-etc"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4AEDVZ-M1",
+      "source": "23ds4aedvz-during-cycle-1",
+      "target": "23ds4aedvz-in-cycle-2"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4AEDVZ-M1",
+      "source": "23ds4aedvz-during-cycle-1",
+      "target": "23ds4aedvz-google-data-studio-etc"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4AEDVZ-M1",
+      "source": "23ds4aedvz-during-cycle-1",
+      "target": "23ds4aedvz-pro-tableau"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4AEDVZ-M1",
+      "source": "23ds4aedvz-during-cycle-1",
+      "target": "23ds4aedvz-data-analysis-and-visualization-using"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4AEDVZ-M1",
+      "source": "23ds4aedvz-during-cycle-1",
+      "target": "23ds4aedvz-sossama-embarak-apress-2018-2"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4AEDVZ-M1",
+      "source": "23ds4aedvz-during-cycle-1",
+      "target": "23ds4aedvz-python-data-visualization-cookbook-ig"
+    },
+    {
+      "relation": "prerequisite",
+      "weight": 2.0,
+      "note": "taught together in 23DS4AEDVZ-M1",
+      "source": "23ds4aedvz-during-cycle-1",
+      "target": "23ds4aedvz-dimitry-foures"
     }
   ]
 }

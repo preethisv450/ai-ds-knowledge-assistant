@@ -1,156 +1,407 @@
 rank,concept_id,name,subject_code,module_id,prerequisites,leads_to,degree_centrality,betweenness
-1,23dc4pcops-cpu-scheduling-basic-concepts,CPU Scheduling- Basic concepts,23DC4PCOPS,23DC4PCOPS-M3,1,3,0.02597,0.00068
-2,23ai3pciai-constraint-propagation,Constraint propagation,23AI3PCIAI,23AI3PCIAI-M3,1,3,0.02597,0.00068
-3,23dc4estoc-context-free-grammars,Context Free Grammars,23DC4ESTOC,23DC4ESTOC-M3,1,3,0.02597,0.00068
-4,23ds3pcfds-correlation-analysis,Correlation Analysis,23DS3PCFDS,23DS3PCFDS-M3,1,3,0.02597,0.00068
-5,23dc3escoa-memory-system,Memory System,23DC3ESCOA,23DC3ESCOA-M3,1,3,0.02597,0.00068
-6,23ds4pccon-network-layer,Network Layer,23DS4PCCON,23DS4PCCON-M3,1,3,0.02597,0.00068
-7,23ds4pcmlg-probabilistic-learning-bayesian-learn,Probabilistic Learning Bayesian Learning,23DS4PCMLG,23DS4PCMLG-M3,1,3,0.02597,0.00068
-8,23dc3pcdbm-relation-algebra,Relation Algebra,23DC3PCDBM,23DC3PCDBM-M3,1,3,0.02597,0.00068
-9,23dc3pcdsc-array-representations-of-stacks,array representations of stacks,23DC3PCDSC,23DC3PCDSC-M3,1,3,0.02597,0.00068
-10,23ds3pcfds-dealing-with-missing-data,Dealing with missing data,23DS3PCFDS,23DS3PCFDS-M4,1,3,0.02597,0.00064
-11,23dc3escoa-design-of-fast-adders,Design of Fast Adders,23DC3ESCOA,23DC3ESCOA-M4,1,3,0.02597,0.00064
-12,23ds4pcmlg-ensemble-learning-and-random-forests,Ensemble Learning and Random Forests,23DS4PCMLG,23DS4PCMLG-M4,1,3,0.02597,0.00064
-13,23ai3pciai-logical-agents-knowledge-based-agents,Logical Agents - Knowledge–based agents,23AI3PCIAI,23AI3PCIAI-M4,1,3,0.02597,0.00064
-14,23dc4pcops-memory-management-strategies,Memory Management Strategies,23DC4PCOPS,23DC4PCOPS-M4,1,3,0.02597,0.00064
-15,23dc4estoc-pushdown-automata,Pushdown Automata,23DC4ESTOC,23DC4ESTOC-M4,1,3,0.02597,0.00064
-16,23dc3pcdbm-transaction-processing-concepts,Transaction Processing Concepts,23DC3PCDBM,23DC3PCDBM-M4,1,3,0.02597,0.00064
-17,23ds4pccon-transport-layer,Transport Layer,23DS4PCCON,23DS4PCCON-M4,1,3,0.02597,0.00064
-18,23dc3pcdsc-tree-representation,tree representation,23DC3PCDSC,23DC3PCDSC-M4,1,3,0.02597,0.00064
-19,23dc4pcdaa-merge-sort,Merge sort,23DC4PCDAA,23DC4PCDAA-M3,1,3,0.02597,0.00059
-20,23dc4pcdaa-dynamic-programming,Dynamic Programming,23DC4PCDAA,23DC4PCDAA-M4,1,3,0.02597,0.00051
-21,23ds4pccon-data-link-layer,Data Link Layer,23DS4PCCON,23DS4PCCON-M2,1,3,0.02597,0.00047
-22,23dc3pcdbm-entity-relation-model,Entity Relation Model,23DC3PCDBM,23DC3PCDBM-M2,1,3,0.02597,0.00047
-23,23ai3pciai-heuristic-search-strategies,Heuristic Search Strategies,23AI3PCIAI,23AI3PCIAI-M2,1,3,0.02597,0.00047
-24,23dc3escoa-introduction-to-assembly-language-con,Introduction to Assembly Language Concepts,23DC3ESCOA,23DC3ESCOA-M2,1,3,0.02597,0.00047
-25,23dc3pcdsc-linear-list,Linear list,23DC3PCDSC,23DC3PCDSC-M2,1,3,0.02597,0.00047
-26,23dc4pcops-process-concept,Process Concept,23DC4PCOPS,23DC4PCOPS-M2,1,3,0.02597,0.00047
-27,23dc4estoc-regular-expressions-and-languages,Regular Expressions and Languages,23DC4ESTOC,23DC4ESTOC-M2,1,3,0.02597,0.00047
-28,23ds3pcfds-statistics-probability,Statistics & Probability,23DS3PCFDS,23DS3PCFDS-M2,1,3,0.02597,0.00047
-29,23ds4pcmlg-support-vector-machines,Support Vector Machines,23DS4PCMLG,23DS4PCMLG-M2,1,3,0.02597,0.00047
-30,23dc4pcdaa-string-matching,String Matching,23DC4PCDAA,23DC4PCDAA-M2,1,3,0.02597,0.00042
-31,23ds4pccon-application-layer,Application Layer,23DS4PCCON,23DS4PCCON-M5,1,2,0.01948,0.00034
-32,23dc3pcdsc-balanced-trees,Balanced Trees,23DC3PCDSC,23DC3PCDSC-M5,1,2,0.01948,0.00034
-33,23ai3pciai-basic-probability-notation,Basic Probability Notation,23AI3PCIAI,23AI3PCIAI-M5,1,2,0.01948,0.00034
-34,23dc3escoa-basic-processing-unit,Basic Processing Unit,23DC3ESCOA,23DC3ESCOA-M5,1,2,0.01948,0.00034
-35,23ds3pcfds-data-analytics-on-text,Data Analytics on Text,23DS3PCFDS,23DS3PCFDS-M5,1,2,0.01948,0.00034
-36,23dc4estoc-introduction-to-turing-machine,Introduction to Turing Machine,23DC4ESTOC,23DC4ESTOC-M5,1,2,0.01948,0.00034
-37,23ds4pcmlg-other-clustering-algorithms,Other Clustering Algorithms,23DS4PCMLG,23DS4PCMLG-M5,1,2,0.01948,0.00034
-38,23dc3pcdbm-storage-systems,Storage Systems,23DC3PCDBM,23DC3PCDBM-M5,1,2,0.01948,0.00034
-39,23dc4pcops-virtual-machines,Virtual Machines,23DC4PCOPS,23DC4PCOPS-M5,1,2,0.01948,0.00034
-40,23dc4pcdaa-n-queens-problem,n-Queens Problem,23DC4PCDAA,23DC4PCDAA-M5,1,1,0.01299,0.00017
-41,23ds4pccon-data-communications,Data Communications,23DS4PCCON,23DS4PCCON-M1,0,3,0.01948,0.0
-42,23dc3escoa-functional-units,Functional Units,23DC3ESCOA,23DC3ESCOA-M1,0,3,0.01948,0.0
-43,23dc3pcdsc-introduction-to-data-structure,Introduction To Data Structure,23DC3PCDSC,23DC3PCDSC-M1,0,3,0.01948,0.0
-44,23ai3pciai-introduction-to-ai,Introduction to AI,23AI3PCIAI,23AI3PCIAI-M1,0,3,0.01948,0.0
-45,23dc4pcdaa-introduction-to-algorithm,Introduction to Algorithm,23DC4PCDAA,23DC4PCDAA-M1,0,3,0.01948,0.0
-46,23ds3pcfds-introduction-to-data-science,Introduction to Data Science,23DS3PCFDS,23DS3PCFDS-M1,0,3,0.01948,0.0
-47,23dc3pcdbm-introduction-to-database-systems,Introduction to Database Systems,23DC3PCDBM,23DC3PCDBM-M1,0,3,0.01948,0.0
-48,23dc4estoc-introduction-to-finite-automata,Introduction to Finite Automata,23DC4ESTOC,23DC4ESTOC-M1,0,3,0.01948,0.0
-49,23dc4pcops-introduction-to-operating-systems,Introduction to Operating Systems,23DC4PCOPS,23DC4PCOPS-M1,0,3,0.01948,0.0
-50,23ds4pcmlg-machine-learning-landscape,Machine Learning Landscape,23DS4PCMLG,23DS4PCMLG-M1,0,3,0.01948,0.0
-51,22cs3aefwd-a-introduction,A Introduction,22CS3AEFWD,22CS3AEFWD-M1,0,2,0.01299,0.0
-52,23ds4aedvz-about-the-course,About the course,23DS4AEDVZ,23DS4AEDVZ-M1,0,2,0.01299,0.0
-53,23ai3pciai-a-algorithm,A* algorithm,23AI3PCIAI,23AI3PCIAI-M2,1,0,0.00649,0.0
-54,23dc3pcdsc-avl-trees,AVL Trees,23DC3PCDSC,23DC3PCDSC-M5,1,0,0.00649,0.0
-55,23dc3escoa-additional-instructions,Additional Instructions,23DC3ESCOA,23DC3ESCOA-M2,1,0,0.00649,0.0
-56,23ai3pciai-alpha-beta-search,Alpha-Beta Search,23AI3PCIAI,23AI3PCIAI-M3,1,0,0.00649,0.0
-57,23dc3pcdbm-an-example,An Example,23DC3PCDBM,23DC3PCDBM-M1,1,0,0.00649,0.0
-58,23dc4pcdaa-analysis-of-algorithm-efficiency,Analysis of Algorithm Efficiency,23DC4PCDAA,23DC4PCDAA-M1,1,0,0.00649,0.0
-59,23dc4estoc-applications-of-context-free-grammars,Applications of Context Free Grammars,23DC4ESTOC,23DC4ESTOC-M3,1,0,0.00649,0.0
-60,23ai3pciai-back-tracking-search-for-csps,Back tracking search for CSPs,23AI3PCIAI,23AI3PCIAI-M3,1,0,0.00649,0.0
-61,23ds4pcmlg-bagging-and-pasting,Bagging and Pasting,23DS4PCMLG,23DS4PCMLG-M4,1,0,0.00649,0.0
-62,23dc3escoa-basic-concepts,Basic Concepts,23DC3ESCOA,23DC3ESCOA-M3,1,0,0.00649,0.0
-63,23dc3escoa-basic-input-output,Basic Input/Output,23DC3ESCOA,23DC3ESCOA-M2,1,0,0.00649,0.0
-64,23dc3escoa-basic-operational-concepts,Basic Operational Concepts,23DC3ESCOA,23DC3ESCOA-M1,1,0,0.00649,0.0
-65,23ds4pcmlg-bayes-theorem-and-concept-learning,Bayes Theorem and Concept Learning,23DS4PCMLG,23DS4PCMLG-M3,1,0,0.00649,0.0
-66,23ai3pciai-baye-s-rule-and-its-use,Baye’s Rule and its use,23AI3PCIAI,23AI3PCIAI-M5,1,0,0.00649,0.0
-67,23dc4pcops-benefits-and-features,Benefits and features,23DC4PCOPS,23DC4PCOPS-M5,1,0,0.00649,0.0
-68,23ai3pciai-best-first-search,Best-first Search,23AI3PCIAI,23AI3PCIAI-M2,1,0,0.00649,0.0
-69,23dc3pcdsc-binary-tree,Binary tree,23DC3PCDSC,23DC3PCDSC-M4,1,0,0.00649,0.0
-70,23dc3escoa-bit-pair-recoding-of-multipliers,Bit-Pair Recoding of Multipliers,23DC3ESCOA,23DC3ESCOA-M4,1,0,0.00649,0.0
-71,23dc4pcops-building-blocks,Building Blocks,23DC4PCOPS,23DC4PCOPS-M5,1,0,0.00649,0.0
-72,23dc4estoc-central-concepts-of-automata-theory,Central Concepts of Automata Theory,23DC4ESTOC,23DC4ESTOC-M1,1,0,0.00649,0.0
-73,23ds4pcmlg-challenges-of-machine-learning,Challenges of Machine Learning,23DS4PCMLG,23DS4PCMLG-M1,1,0,0.00649,0.0
-74,23dc3pcdbm-characteristics-of-database-approach,Characteristics of Database approach,23DC3PCDBM,23DC3PCDBM-M1,1,0,0.00649,0.0
-75,23ds3pcfds-cleaning-and-parsing,Cleaning and Parsing,23DS3PCFDS,23DS3PCFDS-M5,1,0,0.00649,0.0
-76,23dc4pcdaa-coin-problem,Coin Problem,23DC4PCDAA,23DC4PCDAA-M4,1,0,0.00649,0.0
-77,23dc4pcops-contiguous-memory-allocation,Contiguous memory allocation,23DC4PCOPS,23DC4PCOPS-M4,1,0,0.00649,0.0
-78,23ds4pccon-dns-the-internet-s-directory-service,DNS— The Internet’s Directory Service,23DS4PCCON,23DS4PCCON-M5,1,0,0.00649,0.0
-79,23dc3pcdsc-data-management-concepts,Data Management concepts,23DC3PCDSC,23DC3PCDSC-M1,1,0,0.00649,0.0
-80,23dc4estoc-definition-of-the-pushdown-automaton,Definition of the Pushdown Automaton,23DC4ESTOC,23DC4ESTOC-M4,1,0,0.00649,0.0
-81,23ds3pcfds-describing-data-science,Describing Data science,23DS3PCFDS,23DS3PCFDS-M1,1,0,0.00649,0.0
-82,23dc4estoc-deterministic-finite-automata-dfa,Deterministic Finite Automata (DFA),23DC4ESTOC,23DC4ESTOC-M1,1,0,0.00649,0.0
-83,23ds4aedvz-during-cycle-1,During Cycle 1,23DS4AEDVZ,23DS4AEDVZ-M1,1,0,0.00649,0.0
-84,23dc3pcdbm-entity-types,Entity types,23DC3PCDBM,23DC3PCDBM-M2,1,0,0.00649,0.0
-85,23ds3pcfds-entropy-based-techniques,Entropy based techniques,23DS3PCFDS,23DS3PCFDS-M4,1,0,0.00649,0.0
-86,23ds4pccon-error-detection-and-correction,Error Detection and Correction,23DS4PCCON,23DS4PCCON-M2,1,0,0.00649,0.0
-87,23dc4pcdaa-exhaustive-search,Exhaustive Search,23DC4PCDAA,23DC4PCDAA-M2,1,0,0.00649,0.0
-88,23dc4estoc-finite-automata-and-regular-expressio,Finite Automata and Regular Expressions,23DC4ESTOC,23DC4ESTOC-M2,1,0,0.00649,0.0
-89,23ai3pciai-foundations-of-artificial-intelligenc,Foundations of Artificial Intelligence,23AI3PCIAI,23AI3PCIAI-M1,1,0,0.00649,0.0
-90,23dc4pcdaa-fundamentals-of-algorithmic-problem-s,Fundamentals of Algorithmic Problem Solving,23DC4PCDAA,23DC4PCDAA-M1,1,0,0.00649,0.0
-91,23ds4pcmlg-gaussian-mixtures-anomaly-detection,Gaussian Mixtures – Anomaly Detection,23DS4PCMLG,23DS4PCMLG-M5,1,0,0.00649,0.0
-92,23dc4pcdaa-heaps-and-heap-sort,Heaps and Heap sort,23DC4PCDAA,23DC4PCDAA-M3,1,0,0.00649,0.0
-93,23ai3pciai-history-of-artificial-intelligence,History of Artificial Intelligence,23AI3PCIAI,23AI3PCIAI-M1,1,0,0.00649,0.0
-94,23dc4pcdaa-horner-s-rule,Horner’s Rule,23DC4PCDAA,23DC4PCDAA-M3,1,0,0.00649,0.0
-95,23ai3pciai-inference-using-full-joint-distributi,Inference using Full Joint Distributions,23AI3PCIAI,23AI3PCIAI-M5,1,0,0.00649,0.0
-96,23dc3escoa-instruction-execution,Instruction Execution,23DC3ESCOA,23DC3ESCOA-M5,1,0,0.00649,0.0
-97,23dc3pcdbm-introduction-to-transaction-processin,Introduction to Transaction Processing,23DC3PCDBM,23DC3PCDBM-M4,1,0,0.00649,0.0
-98,23dc4pcdaa-knapsack-problem,Knapsack Problem,23DC4PCDAA,23DC4PCDAA-M2,1,0,0.00649,0.0
-99,23ds4pcmlg-linear-svm,Linear SVM,23DS4PCMLG,23DS4PCMLG-M2,1,0,0.00649,0.0
-100,23ds4pccon-link-layer-addressing,Link Layer Addressing,23DS4PCCON,23DS4PCCON-M2,1,0,0.00649,0.0
-101,23ds4pcmlg-maximum-likelihood,Maximum Likelihood,23DS4PCMLG,23DS4PCMLG-M3,1,0,0.00649,0.0
-102,23dc3escoa-multiplication-of-unsigned-numbers,Multiplication of Unsigned Numbers,23DC3ESCOA,23DC3ESCOA-M4,1,0,0.00649,0.0
-103,23ds4pccon-network-layer-services,Network Layer Services,23DS4PCCON,23DS4PCCON-M3,1,0,0.00649,0.0
-104,23ds4pccon-network-models,Network Models,23DS4PCCON,23DS4PCCON-M1,1,0,0.00649,0.0
-105,23ds4pccon-network-types,Network Types,23DS4PCCON,23DS4PCCON-M1,1,0,0.00649,0.0
-106,22cs3aefwd-node-js,Node JS,22CS3AEFWD,22CS3AEFWD-M1,1,0,0.00649,0.0
-107,23ds4pcmlg-non-linear-svm,Non Linear SVM,23DS4PCMLG,23DS4PCMLG-M2,1,0,0.00649,0.0
-108,23dc3escoa-number-representation-and-arithmetic-,Number Representation and Arithmetic Operations,23DC3ESCOA,23DC3ESCOA-M1,1,0,0.00649,0.0
-109,23ds3pcfds-obtaining-data,Obtaining data,23DS3PCFDS,23DS3PCFDS-M2,1,0,0.00649,0.0
-110,23dc4pcops-operating-system-operations,Operating System operations,23DC4PCOPS,23DC4PCOPS-M1,1,0,0.00649,0.0
-111,23dc4pcops-operations-on-processes,Operations on Processes,23DC4PCOPS,23DC4PCOPS-M2,1,0,0.00649,0.0
-112,23dc3pcdbm-overview-of-physical-storage-media,Overview of Physical Storage Media,23DC3PCDBM,23DC3PCDBM-M5,1,0,0.00649,0.0
-113,23ds4pccon-packet-switching,Packet Switching,23DS4PCCON,23DS4PCCON-M3,1,0,0.00649,0.0
-114,23dc4estoc-parse-trees,Parse trees,23DC4ESTOC,23DC4ESTOC-M3,1,0,0.00649,0.0
-115,23dc4estoc-problems-that-computers-cannot-solve,Problems That Computers Cannot Solve,23DC4ESTOC,23DC4ESTOC-M5,1,0,0.00649,0.0
-116,23dc4pcops-process-scheduling,Process Scheduling,23DC4PCOPS,23DC4PCOPS-M2,1,0,0.00649,0.0
-117,23ai3pciai-propositional-logic,Propositional logic,23AI3PCIAI,23AI3PCIAI-M4,1,0,0.00649,0.0
-118,23dc4estoc-regular-expressions,Regular Expressions,23DC4ESTOC,23DC4ESTOC-M2,1,0,0.00649,0.0
-119,23dc3pcdbm-select-and-project,SELECT and PROJECT,23DC3PCDBM,23DC3PCDBM-M3,1,0,0.00649,0.0
-120,23ds3pcfds-sampling-data,Sampling Data,23DS3PCFDS,23DS3PCFDS-M2,1,0,0.00649,0.0
-121,23dc4pcops-scheduling-algorithms,Scheduling algorithms,23DC4PCOPS,23DC4PCOPS-M3,1,0,0.00649,0.0
-122,23dc4pcops-scheduling-criteria,Scheduling criteria,23DC4PCOPS,23DC4PCOPS-M3,1,0,0.00649,0.0
-123,23ds4aedvz-seaborn-etc,Seaborn etc,23DS4AEDVZ,23DS4AEDVZ-M1,1,0,0.00649,0.0
-124,23ds4pcmlg-selecting-clustering,Selecting Clustering,23DS4PCMLG,23DS4PCMLG-M5,1,0,0.00649,0.0
-125,23dc3escoa-semiconductor-ram-memories,Semiconductor RAM Memories,23DC3ESCOA,23DC3ESCOA-M3,1,0,0.00649,0.0
-126,23dc3pcdsc-singly-linked-list-implementation,Singly linked list implementation,23DC3PCDSC,23DC3PCDSC-M2,1,0,0.00649,0.0
-127,23dc3escoa-some-fundamental-concepts,Some Fundamental Concepts,23DC3ESCOA,23DC3ESCOA-M5,1,0,0.00649,0.0
-128,23dc3pcdsc-splay-trees,Splay trees,23DC3PCDSC,23DC3PCDSC-M5,1,0,0.00649,0.0
-129,23ds4pccon-standard-client-server-protocols,Standard Client Server Protocols,23DS4PCCON,23DS4PCCON-M5,1,0,0.00649,0.0
-130,23dc3pcdbm-storage-interfaces,Storage Interfaces,23DC3PCDBM,23DC3PCDBM-M5,1,0,0.00649,0.0
-131,23dc4pcops-structure-of-page-table,Structure of page table,23DC4PCOPS,23DC4PCOPS-M4,1,0,0.00649,0.0
-132,23dc4pcdaa-subset-sum-problem,Subset-Sum Problem,23DC4PCDAA,23DC4PCDAA-M5,1,0,0.00649,0.0
-133,23ds3pcfds-text-mining,Text Mining,23DS3PCFDS,23DS3PCFDS-M5,1,0,0.00649,0.0
-134,23dc4pcdaa-the-knapsack-problem,The Knapsack Problem,23DC4PCDAA,23DC4PCDAA-M4,1,0,0.00649,0.0
-135,23dc4estoc-the-languages-of-a-pda,The Languages of a PDA,23DC4ESTOC,23DC4ESTOC-M4,1,0,0.00649,0.0
-136,23dc4estoc-the-turing-machine,The Turing Machine,23DC4ESTOC,23DC4ESTOC-M5,1,0,0.00649,0.0
-137,23ai3pciai-the-wumpus-world,The Wumpus world,23AI3PCIAI,23AI3PCIAI-M4,1,0,0.00649,0.0
-138,23ds3pcfds-the-data-science-venn-diagram,The data science Venn diagram,23DS3PCFDS,23DS3PCFDS-M1,1,0,0.00649,0.0
-139,23dc3pcdbm-transaction-and-system-concepts,Transaction and System Concepts,23DC3PCDBM,23DC3PCDBM-M4,1,0,0.00649,0.0
-140,23ds4pccon-transport-layer-protocols,Transport Layer Protocols,23DS4PCCON,23DS4PCCON-M4,1,0,0.00649,0.0
-141,23ds4pcmlg-types-of-machine-learning,Types of Machine Learning,23DS4PCMLG,23DS4PCMLG-M1,1,0,0.00649,0.0
-142,23ds3pcfds-types-of-correlation,Types of correlation,23DS3PCFDS,23DS3PCFDS-M3,1,0,0.00649,0.0
-143,23dc3pcdbm-unary-relational-operations,Unary Relational Operations,23DC3PCDBM,23DC3PCDBM-M3,1,0,0.00649,0.0
-144,22cs3aefwd-under-this-project-work,Under this project work,22CS3AEFWD,22CS3AEFWD-M1,1,0,0.00649,0.0
-145,23ds4pccon-user-datagram-protocol,User Datagram Protocol,23DS4PCCON,23DS4PCCON-M4,1,0,0.00649,0.0
-146,23ds4pcmlg-voting-classifiers,Voting Classifiers,23DS4PCMLG,23DS4PCMLG-M4,1,0,0.00649,0.0
-147,23dc4pcops-what-operating-systems-do,What operating systems do,23DC4PCOPS,23DC4PCOPS-M1,1,0,0.00649,0.0
-148,23dc3pcdbm-a-sample-database-application,a sample Database Application,23DC3PCDBM,23DC3PCDBM-M2,1,0,0.00649,0.0
-149,23dc3pcdsc-allocating-a-block-of-memory,allocating a block of memory,23DC3PCDSC,23DC3PCDSC-M1,1,0,0.00649,0.0
-150,23dc3pcdsc-and-function-call-tracing,and function call tracing,23DC3PCDSC,23DC3PCDSC-M3,1,0,0.00649,0.0
-151,23dc3pcdsc-circularly-linked-lists-insertion,circularly linked lists- insertion,23DC3PCDSC,23DC3PCDSC-M2,1,0,0.00649,0.0
-152,23ds3pcfds-correlation-coefficient,correlation coefficient,23DS3PCFDS,23DS3PCFDS-M3,1,0,0.00649,0.0
-153,23dc3pcdsc-postfix-expression-evaluation,postfix expression evaluation,23DC3PCDSC,23DC3PCDSC-M3,1,0,0.00649,0.0
-154,23dc3pcdsc-properties-of-trees,properties of trees,23DC3PCDSC,23DC3PCDSC-M4,1,0,0.00649,0.0
-155,23ds3pcfds-single-and-multiple-data-imputation,single and multiple data imputation,23DS3PCFDS,23DS3PCFDS-M4,1,0,0.00649,0.0
+1,23dc3escoa-addition-and-subtraction-of-signed-nu,Addition and Subtraction of Signed Numbers,23DC3ESCOA,23DC3ESCOA-M4,1,10,0.02716,0.00035
+2,23ds3pcfds-types-of-correlation,Types of correlation,23DS3PCFDS,23DS3PCFDS-M3,1,10,0.02716,0.00032
+3,23dc3pcdbm-unary-relational-operations,Unary Relational Operations,23DC3PCDBM,23DC3PCDBM-M3,1,10,0.02716,0.00032
+4,23dc3escoa-semiconductor-ram-memories,Semiconductor RAM Memories,23DC3ESCOA,23DC3ESCOA-M3,1,7,0.01975,0.00032
+5,23ds3pcfds-single-and-multiple-data-imputation,single and multiple data imputation,23DS3PCFDS,23DS3PCFDS-M4,1,10,0.02716,0.00029
+6,23dc3pcdbm-introduction-to-transaction-processin,Introduction to Transaction Processing,23DC3PCDBM,23DC3PCDBM-M4,1,7,0.01975,0.00029
+7,23dc4pcops-cpu-scheduling-basic-concepts,CPU Scheduling- Basic concepts,23DC4PCOPS,23DC4PCOPS-M3,1,10,0.02716,0.00028
+8,23dc4estoc-context-free-grammars,Context Free Grammars,23DC4ESTOC,23DC4ESTOC-M3,1,10,0.02716,0.00028
+9,23dc3pcdsc-array-representations-of-stacks,array representations of stacks,23DC3PCDSC,23DC3PCDSC-M3,1,9,0.02469,0.00028
+10,23dc3pcdsc-tree-representation,tree representation,23DC3PCDSC,23DC3PCDSC-M4,1,9,0.02469,0.00026
+11,23ai3pciai-logical-agents-knowledge-based-agents,Logical Agents - Knowledge–based agents,23AI3PCIAI,23AI3PCIAI-M4,1,8,0.02222,0.00026
+12,23ds4pcmlg-bayes-theorem-and-concept-learning,Bayes Theorem and Concept Learning,23DS4PCMLG,23DS4PCMLG-M3,1,8,0.02222,0.00024
+13,23dc4pcdaa-coin-problem,Coin Problem,23DC4PCDAA,23DC4PCDAA-M4,1,6,0.01728,0.00024
+14,23dc4pcops-contiguous-memory-allocation,Contiguous memory allocation,23DC4PCOPS,23DC4PCOPS-M4,1,5,0.01481,0.00024
+15,23dc4estoc-definition-of-the-pushdown-automaton,Definition of the Pushdown Automaton,23DC4ESTOC,23DC4ESTOC-M4,1,4,0.01235,0.00024
+16,23dc4pcdaa-merge-sort,Merge sort,23DC4PCDAA,23DC4PCDAA-M3,1,6,0.01728,0.00023
+17,23ai3pciai-constraint-propagation,Constraint propagation,23AI3PCIAI,23AI3PCIAI-M3,1,5,0.01481,0.00023
+18,23dc3pcdbm-entity-types,Entity types,23DC3PCDBM,23DC3PCDBM-M2,1,10,0.02716,0.00022
+19,23ds3pcfds-obtaining-data,Obtaining data,23DS3PCFDS,23DS3PCFDS-M2,1,10,0.02716,0.00022
+20,23dc3escoa-instruction-execution,Instruction Execution,23DC3ESCOA,23DC3ESCOA-M5,1,9,0.02469,0.00022
+21,23dc3pcdbm-overview-of-physical-storage-media,Overview of Physical Storage Media,23DC3PCDBM,23DC3PCDBM-M5,1,9,0.02469,0.00022
+22,23dc4estoc-problems-that-computers-cannot-solve,Problems That Computers Cannot Solve,23DC4ESTOC,23DC4ESTOC-M5,1,9,0.02469,0.00022
+23,23ds4pcmlg-voting-classifiers,Voting Classifiers,23DS4PCMLG,23DS4PCMLG-M4,1,4,0.01235,0.00022
+24,23dc4pcops-process-concept,Process Concept,23DC4PCOPS,23DC4PCOPS-M2,1,10,0.02716,0.0002
+25,23ds4pccon-network-layer-services,Network Layer Services,23DS4PCCON,23DS4PCCON-M3,1,9,0.02469,0.0002
+26,23dc4pcops-benefits-and-features,Benefits and features,23DC4PCOPS,23DC4PCOPS-M5,1,8,0.02222,0.0002
+27,23ds4pcmlg-unsupervised-learning-techniques-clus,Unsupervised Learning Techniques Clustering – Kmeans,23DS4PCMLG,23DS4PCMLG-M5,1,8,0.02222,0.0002
+28,23dc3escoa-introduction-to-assembly-language-con,Introduction to Assembly Language Concepts,23DC3ESCOA,23DC3ESCOA-M2,1,6,0.01728,0.0002
+29,23dc3pcdsc-singly-linked-list-implementation,Singly linked list implementation,23DC3PCDSC,23DC3PCDSC-M2,1,8,0.02222,0.00019
+30,23dc4pcdaa-string-matching,String Matching,23DC4PCDAA,23DC4PCDAA-M2,1,10,0.02716,0.00018
+31,23dc4estoc-regular-expressions,Regular Expressions,23DC4ESTOC,23DC4ESTOC-M2,1,6,0.01728,0.00018
+32,23dc4pcdaa-n-queens-problem,n-Queens Problem,23DC4PCDAA,23DC4PCDAA-M5,1,7,0.01975,0.00017
+33,23ds4pcmlg-linear-svm,Linear SVM,23DS4PCMLG,23DS4PCMLG-M2,1,6,0.01728,0.00016
+34,23ds4pccon-link-layer-addressing,Link Layer Addressing,23DS4PCCON,23DS4PCCON-M2,1,8,0.02222,0.00015
+35,23ds3pcfds-cleaning-and-parsing,Cleaning and Parsing,23DS3PCFDS,23DS3PCFDS-M5,1,6,0.01728,0.00015
+36,23ai3pciai-quantifying-uncertainty-acting-under-,Quantifying Uncertainty - Acting under Uncertainty,23AI3PCIAI,23AI3PCIAI-M5,1,6,0.01728,0.00015
+37,23ai3pciai-best-first-search,Best-first Search,23AI3PCIAI,23AI3PCIAI-M2,1,4,0.01235,0.00014
+38,23ds4pccon-transport-layer-protocols,Transport Layer Protocols,23DS4PCCON,23DS4PCCON-M4,1,3,0.00988,0.00013
+39,23dc3pcdsc-avl-trees,AVL Trees,23DC3PCDSC,23DC3PCDSC-M5,1,5,0.01481,0.00012
+40,23ds4pccon-standard-client-server-protocols,Standard Client Server Protocols,23DS4PCCON,23DS4PCCON-M5,1,4,0.01235,0.0001
+41,23ai3pciai-foundations-of-artificial-intelligenc,Foundations of Artificial Intelligence,23AI3PCIAI,23AI3PCIAI-M1,0,10,0.02469,0.0
+42,23dc4pcops-what-operating-systems-do,What operating systems do,23DC4PCOPS,23DC4PCOPS-M1,0,10,0.02469,0.0
+43,23dc3pcdbm-characteristics-of-database-approach,Characteristics of Database approach,23DC3PCDBM,23DC3PCDBM-M1,0,9,0.02222,0.0
+44,23ds4pccon-data-communications,Data Communications,23DS4PCCON,23DS4PCCON-M1,0,9,0.02222,0.0
+45,23ds3pcfds-describing-data-science,Describing Data science,23DS3PCFDS,23DS3PCFDS-M1,0,9,0.02222,0.0
+46,23ds4pcmlg-types-of-machine-learning,Types of Machine Learning,23DS4PCMLG,23DS4PCMLG-M1,0,9,0.02222,0.0
+47,23ds4aedvz-during-cycle-1,During Cycle 1,23DS4AEDVZ,23DS4AEDVZ-M1,0,8,0.01975,0.0
+48,23dc3pcdsc-data-management-concepts,Data Management concepts,23DC3PCDSC,23DC3PCDSC-M1,0,7,0.01728,0.0
+49,23dc3escoa-functional-units,Functional Units,23DC3ESCOA,23DC3ESCOA-M1,0,7,0.01728,0.0
+50,23dc4estoc-central-concepts-of-automata-theory,Central Concepts of Automata Theory,23DC4ESTOC,23DC4ESTOC-M1,0,6,0.01481,0.0
+51,23dc4pcdaa-introduction-to-algorithm,Introduction to Algorithm,23DC4PCDAA,23DC4PCDAA-M1,0,6,0.01481,0.0
+52,22cs3aefwd-integrate-with-databases-and-external,integrate with databases and external services,22CS3AEFWD,22CS3AEFWD-M1,0,5,0.01235,0.0
+53,23dc3escoa-accessing-i-o-devices,Accessing I/O Devices,23DC3ESCOA,23DC3ESCOA-M2,1,0,0.00247,0.0
+54,23dc3escoa-additional-instructions,Additional Instructions,23DC3ESCOA,23DC3ESCOA-M2,1,0,0.00247,0.0
+55,23dc3pcdbm-additional-relational-operations,Additional Relational Operations,23DC3PCDBM,23DC3PCDBM-M3,1,0,0.00247,0.0
+56,23dc3pcdbm-additional-features-of-sql,Additional features of SQL,23DC3PCDBM,23DC3PCDBM-M1,1,0,0.00247,0.0
+57,23dc3escoa-addressing-modes,Addressing Modes,23DC3ESCOA,23DC3ESCOA-M1,1,0,0.00247,0.0
+58,23dc3pcdbm-advantages-of-using-dbms-approach,Advantages of using DBMS approach,23DC3PCDBM,23DC3PCDBM-M1,1,0,0.00247,0.0
+59,23dc4pcdaa-algorithms-for-generating-combinatori,Algorithms for Generating Combinatorial Objects,23DC4PCDAA,23DC4PCDAA-M2,1,0,0.00247,0.0
+60,23ai3pciai-alpha-beta-search,Alpha-Beta Search,23AI3PCIAI,23AI3PCIAI-M3,1,0,0.00247,0.0
+61,23dc4estoc-ambiguity-in-grammars-and-languages,Ambiguity in Grammars and Languages,23DC4ESTOC,23DC4ESTOC-M3,1,0,0.00247,0.0
+62,23dc4pcdaa-analysis-of-algorithm-efficiency,Analysis of Algorithm Efficiency,23DC4PCDAA,23DC4PCDAA-M1,1,0,0.00247,0.0
+63,23dc4estoc-applications-of-context-free-grammars,Applications of Context Free Grammars,23DC4ESTOC,23DC4ESTOC-M3,1,0,0.00247,0.0
+64,23dc3pcdsc-applications-of-queues,Applications of Queues,23DC3PCDSC,23DC3PCDSC-M3,1,0,0.00247,0.0
+65,23dc4estoc-applications-of-regular-expressions,Applications of Regular Expressions,23DC4ESTOC,23DC4ESTOC-M2,1,0,0.00247,0.0
+66,23ds4pcmlg-appropriate-problems-for-decision-tre,Appropriate problems for decision tree learning,23DS4PCMLG,23DS4PCMLG-M1,1,0,0.00247,0.0
+67,23dc4pcdaa-approximation-algorithms,Approximation Algorithms,23DC4PCDAA,23DC4PCDAA-M5,1,0,0.00247,0.0
+68,23dc3escoa-arithmetic-operations-on-floating-poi,Arithmetic Operations on Floating- Point Numbers,23DC3ESCOA,23DC3ESCOA-M4,1,0,0.00247,0.0
+69,23ai3pciai-artificial-intelligence-stuart-j,Artificial Intelligence Stuart J,23AI3PCIAI,23AI3PCIAI-M5,1,0,0.00247,0.0
+70,23dc4pcdaa-assignment-problem,Assignment Problem,23DC4PCDAA,23DC4PCDAA-M2,1,0,0.00247,0.0
+71,23dc4pcdaa-asymptotic-notations-and-basic-effici,Asymptotic Notations and Basic Efficiency Classes,23DC4PCDAA,23DC4PCDAA-M1,1,0,0.00247,0.0
+72,23dc3pcdbm-attributes-and-keys,Attributes and Keys,23DC3PCDBM,23DC3PCDBM-M2,1,0,0.00247,0.0
+73,23dc3pcdbm-b-tree-extensions,B+-Tree Extensions,23DC3PCDBM,23DC3PCDBM-M5,1,0,0.00247,0.0
+74,23dc3pcdbm-b-tree-index-files,B+-Tree Index Files,23DC3PCDBM,23DC3PCDBM-M5,1,0,0.00247,0.0
+75,23dc3pcdsc-bengaluru-19-autonomous-institute,BENGALURU-19 Autonomous Institute,23DC3PCDSC,23DC3PCDSC-M5,1,0,0.00247,0.0
+76,23ai3pciai-bengaluru-19-autonomous-institute,BENGALURU-19 Autonomous Institute,23AI3PCIAI,23AI3PCIAI-M5,1,0,0.00247,0.0
+77,23ds3pcfds-bengaluru-19-autonomous-institute,BENGALURU-19 Autonomous Institute,23DS3PCFDS,23DS3PCFDS-M5,1,0,0.00247,0.0
+78,22cs3aefwd-bengaluru-19-autonomous-institute,BENGALURU-19 Autonomous Institute,22CS3AEFWD,22CS3AEFWD-M1,1,0,0.00247,0.0
+79,23dc4pcops-bengaluru-19-autonomous-institute,BENGALURU-19 Autonomous Institute,23DC4PCOPS,23DC4PCOPS-M5,1,0,0.00247,0.0
+80,23ds4pcmlg-bengaluru-19-autonomous-institute,BENGALURU-19 Autonomous Institute,23DS4PCMLG,23DS4PCMLG-M5,1,0,0.00247,0.0
+81,23ai3pciai-back-tracking-search-for-csps,Back tracking search for CSPs,23AI3PCIAI,23AI3PCIAI-M3,1,0,0.00247,0.0
+82,23ai3pciai-backward-chaining,Backward Chaining,23AI3PCIAI,23AI3PCIAI-M4,1,0,0.00247,0.0
+83,23ds4pcmlg-bagging-and-pasting,Bagging and Pasting,23DS4PCMLG,23DS4PCMLG-M4,1,0,0.00247,0.0
+84,23dc3escoa-basic-input-output,Basic Input/Output,23DC3ESCOA,23DC3ESCOA-M2,1,0,0.00247,0.0
+85,23dc3escoa-basic-operational-concepts,Basic Operational Concepts,23DC3ESCOA,23DC3ESCOA-M1,1,0,0.00247,0.0
+86,23ai3pciai-basic-probability-notation,Basic Probability Notation,23AI3PCIAI,23AI3PCIAI-M5,1,0,0.00247,0.0
+87,23ds4pcmlg-basic-decision-tree-learning-algorith,Basic decision tree learning algorithm,23DS4PCMLG,23DS4PCMLG-M1,1,0,0.00247,0.0
+88,23dc3pcdbm-basic-retrieval-queries-in-sql,Basic retrieval queries in SQL,23DC3PCDBM,23DC3PCDBM-M1,1,0,0.00247,0.0
+89,23ds4pcmlg-bayes-optimal-classifier,Bayes Optimal Classifier,23DS4PCMLG,23DS4PCMLG-M3,1,0,0.00247,0.0
+90,23ds4pcmlg-bayesian-belief-network,Bayesian Belief Network,23DS4PCMLG,23DS4PCMLG-M3,1,0,0.00247,0.0
+91,23ds4pcmlg-bayesian-gaussian-mixture-models,Bayesian Gaussian Mixture Models,23DS4PCMLG,23DS4PCMLG-M5,1,0,0.00247,0.0
+92,23ai3pciai-baye-s-rule-and-its-use,Baye’s Rule and its use,23AI3PCIAI,23AI3PCIAI-M5,1,0,0.00247,0.0
+93,23dc3pcdbm-binary-relational-operations,Binary Relational Operations,23DC3PCDBM,23DC3PCDBM-M3,1,0,0.00247,0.0
+94,23dc4pcdaa-binary-search,Binary Search,23DC4PCDAA,23DC4PCDAA-M2,1,0,0.00247,0.0
+95,23dc3pcdsc-binary-search-tree-operations-and-its,Binary Search Tree operations and its implementation,23DC3PCDSC,23DC3PCDSC-M4,1,0,0.00247,0.0
+96,23dc3pcdsc-binary-tree,Binary tree,23DC3PCDSC,23DC3PCDSC-M4,1,0,0.00247,0.0
+97,23dc3pcdsc-binary-tree-representation,Binary tree representation,23DC3PCDSC,23DC3PCDSC-M4,1,0,0.00247,0.0
+98,23dc3escoa-bit-pair-recoding-of-multipliers,Bit-Pair Recoding of Multipliers,23DC3ESCOA,23DC3ESCOA-M4,1,0,0.00247,0.0
+99,23ds4pccon-block-coding,Block Coding,23DS4PCCON,23DS4PCCON-M2,1,0,0.00247,0.0
+100,23ds3pcfds-bonferroni-s-principle,Bonferroni’s Principle,23DS3PCFDS,23DS3PCFDS-M1,1,0,0.00247,0.0
+101,23dc4pcdaa-boyer-moore-algorithm,Boyer-Moore Algorithm,23DC4PCDAA,23DC4PCDAA-M3,1,0,0.00247,0.0
+102,23ai3pciai-breadth-first-search,Breadth First Search,23AI3PCIAI,23AI3PCIAI-M1,1,0,0.00247,0.0
+103,23dc4pcops-building-blocks,Building Blocks,23DC4PCOPS,23DC4PCOPS-M5,1,0,0.00247,0.0
+104,23dc3escoa-bus-operation,Bus Operation,23DC3ESCOA,23DC3ESCOA-M2,1,0,0.00247,0.0
+105,23dc3escoa-bus-structure,Bus Structure,23DC3ESCOA,23DC3ESCOA-M2,1,0,0.00247,0.0
+106,23ds4pcmlg-cart-training-algorithm,CART Training algorithm,23DS4PCMLG,23DS4PCMLG-M1,1,0,0.00247,0.0
+107,23dc3escoa-cache-memories,Cache Memories,23DC3ESCOA,23DC3ESCOA-M3,1,0,0.00247,0.0
+108,23dc3escoa-carry-save-addition-of-summands,Carry-Save Addition of Summands,23DC3ESCOA,23DC3ESCOA-M4,1,0,0.00247,0.0
+109,23ds4pcmlg-challenges-of-machine-learning,Challenges of Machine Learning,23DS4PCMLG,23DS4PCMLG-M1,1,0,0.00247,0.0
+110,23dc3pcdbm-characterizing-schedules-based-on-rec,Characterizing Schedules Based on Recoverability,23DC3PCDBM,23DC3PCDBM-M4,1,0,0.00247,0.0
+111,23dc3pcdbm-characterizing-schedules-based-on-ser,Characterizing Schedules Based on Serializability,23DC3PCDBM,23DC3PCDBM-M4,1,0,0.00247,0.0
+112,23dc4estoc-chomsky-normal-form,Chomsky Normal Form,23DC4ESTOC,23DC4ESTOC-M3,1,0,0.00247,0.0
+113,23ds4pccon-circuit-switched-networks,Circuit Switched Networks,23DS4PCCON,23DS4PCCON-M1,1,0,0.00247,0.0
+114,23dc4estoc-closure-properties-of-context-free-la,Closure Properties of Context Free Languages,23DC4ESTOC,23DC4ESTOC-M4,1,0,0.00247,0.0
+115,23dc4estoc-closure-properties-of-regular-languag,Closure Properties of Regular Languages,23DC4ESTOC,23DC4ESTOC-M2,1,0,0.00247,0.0
+116,23ds4pccon-computer-networks-andrew-s,Computer Networks Andrew S,23DS4PCCON,23DS4PCCON-M5,1,0,0.00247,0.0
+117,23dc3escoa-computers-with-distributed-memory-org,Computers with Distributed Memory Organization,23DC3ESCOA,23DC3ESCOA-M5,1,0,0.00247,0.0
+118,23dc3escoa-computers-with-shared-memory-organiza,Computers with Shared Memory Organization,23DC3ESCOA,23DC3ESCOA-M5,1,0,0.00247,0.0
+119,23ds3pcfds-computing-eigenvalues-and-eigenvector,Computing Eigenvalues and Eigenvectors,23DS3PCFDS,23DS3PCFDS-M4,1,0,0.00247,0.0
+120,23dc4estoc-computing-the-generating-and-reachabl,Computing the Generating and Reachable Symbols,23DC4ESTOC,23DC4ESTOC-M3,1,0,0.00247,0.0
+121,23ai3pciai-concept-of-rationality,Concept of rationality,23AI3PCIAI,23AI3PCIAI-M1,1,0,0.00247,0.0
+122,23ds3pcfds-conducting-a-hypothesis-test,Conducting a hypothesis test,23DS3PCFDS,23DS3PCFDS-M2,1,0,0.00247,0.0
+123,23ds3pcfds-confidence-intervals,Confidence intervals,23DS3PCFDS,23DS3PCFDS-M2,1,0,0.00247,0.0
+124,23ds3pcfds-correcting-inconsistent-data,Correcting inconsistent data,23DS3PCFDS,23DS3PCFDS-M4,1,0,0.00247,0.0
+125,23ds4pccon-cyclic-codes,Cyclic Codes,23DS4PCCON,23DS4PCCON-M2,1,0,0.00247,0.0
+126,23ds4pccon-dlc-services,DLC Services,23DS4PCCON,23DS4PCCON-M2,1,0,0.00247,0.0
+127,23ds4pccon-dns-the-internet-s-directory-service,DNS— The Internet’s Directory Service,23DS4PCCON,23DS4PCCON-M5,1,0,0.00247,0.0
+128,23ds4aedvz-data-analysis-and-visualization-using,Data Analysis and Visualization Using Python,23DS4AEDVZ,23DS4AEDVZ-M1,1,0,0.00247,0.0
+129,23ds4pccon-data-link-control,Data Link Control,23DS4PCCON,23DS4PCCON-M2,1,0,0.00247,0.0
+130,23ds4pccon-data-and-signals-digital-transmission,Data and signals Digital Transmission,23DS4PCCON,23DS4PCCON-M1,1,0,0.00247,0.0
+131,23dc3pcdbm-data-models,Data models,23DC3PCDBM,23DC3PCDBM-M1,1,0,0.00247,0.0
+132,23ds3pcfds-data-science-case-studies-types-of-da,Data science case studies Types of Data,23DS3PCFDS,23DS3PCFDS-M1,1,0,0.00247,0.0
+133,23dc3pcdsc-data-types-primitive-and-non-primitiv,Data types – primitive and non-primitive,23DC3PCDSC,23DC3PCDSC-M1,1,0,0.00247,0.0
+134,23ds4pccon-data-link-layer-protocols,Data-Link Layer Protocols,23DS4PCCON,23DS4PCCON-M2,1,0,0.00247,0.0
+135,23dc3pcdbm-database-system-concepts-and-architec,Database System Concepts and Architecture,23DC3PCDBM,23DC3PCDBM-M1,1,0,0.00247,0.0
+136,23ds4pccon-david-j,David J,23DS4PCCON,23DS4PCCON-M5,1,0,0.00247,0.0
+137,23dc4pcops-deadlock-avoidance,Deadlock avoidance,23DC4PCOPS,23DC4PCOPS-M3,1,0,0.00247,0.0
+138,23dc4pcops-deadlock-characterization,Deadlock characterization,23DC4PCOPS,23DC4PCOPS-M3,1,0,0.00247,0.0
+139,23dc4pcops-deadlock-detection-and-recovery-from-,Deadlock detection and recovery from deadlock,23DC4PCOPS,23DC4PCOPS-M3,1,0,0.00247,0.0
+140,23dc4pcops-deadlock-prevention,Deadlock prevention,23DC4PCOPS,23DC4PCOPS-M3,1,0,0.00247,0.0
+141,23ds4pcmlg-decision-tree-representation,Decision tree representation,23DS4PCMLG,23DS4PCMLG-M1,1,0,0.00247,0.0
+142,23dc4pcdaa-decrease-by-a-constant-factor-algorit,Decrease by-a- Constant-Factor Algorithms,23DC4PCDAA,23DC4PCDAA-M2,1,0,0.00247,0.0
+143,23ds3pcfds-defining-research-goals,Defining research goals,23DS3PCFDS,23DS3PCFDS-M1,1,0,0.00247,0.0
+144,23dc4estoc-definition-of-post-correspondence-pro,Definition of Post Correspondence Problem,23DC4ESTOC,23DC4ESTOC-M5,1,0,0.00247,0.0
+145,23dc3pcdbm-delete-and-update-statements-in-sql,Delete and Update statements in SQL,23DC3PCDBM,23DC3PCDBM-M1,1,0,0.00247,0.0
+146,23dc4pcops-demand-paging,Demand paging,23DC4PCOPS,23DC4PCOPS-M4,1,0,0.00247,0.0
+147,23ai3pciai-depth-first-search,Depth First Search,23AI3PCIAI,23AI3PCIAI-M1,1,0,0.00247,0.0
+148,23dc4pcdaa-depth-first-search-and-breadth-firsts,Depth-First Search and Breadth- FirstSearch,23DC4PCDAA,23DC4PCDAA-M2,1,0,0.00247,0.0
+149,23dc3escoa-design-of-fast-adders,Design of Fast Adders,23DC3ESCOA,23DC3ESCOA-M4,1,0,0.00247,0.0
+150,23dc3pcdbm-desirable-properties-of-transactions,Desirable Properties of Transactions,23DC3PCDBM,23DC3PCDBM-M4,1,0,0.00247,0.0
+151,23dc4estoc-deterministic-finite-automata-dfa,Deterministic Finite Automata (DFA),23DC4ESTOC,23DC4ESTOC-M1,1,0,0.00247,0.0
+152,23dc4estoc-deterministic-pushdown-automata,Deterministic Pushdown Automata,23DC4ESTOC,23DC4ESTOC-M4,1,0,0.00247,0.0
+153,23dc4pcdaa-dijkstra-s-algorithm,Dijkstra’s Algorithm,23DC4PCDAA,23DC4PCDAA-M4,1,0,0.00247,0.0
+154,23ds4aedvz-dimitry-foures,Dimitry Foures,23DS4AEDVZ,23DS4AEDVZ-M1,1,0,0.00247,0.0
+155,23dc3escoa-direct-memory-access,Direct Memory Access,23DC3ESCOA,23DC3ESCOA-M3,1,0,0.00247,0.0
+156,23dc3pcdbm-disk-block-access,Disk-Block Access,23DC3PCDBM,23DC3PCDBM-M5,1,0,0.00247,0.0
+157,23ds4pcmlg-em-algorithm,EM Algorithm,23DS4PCMLG,23DS4PCMLG-M3,1,0,0.00247,0.0
+158,23dc3pcdbm-er-diagrams,ER Diagrams,23DC3PCDBM,23DC3PCDBM-M2,1,0,0.00247,0.0
+159,23ds3pcfds-eigenvalues-and-eigenvectors-of-symme,Eigenvalues and Eigenvectors of Symmetric Matrices:Definitions,23DS3PCFDS,23DS3PCFDS-M4,1,0,0.00247,0.0
+160,23dc4estoc-eliminating-epsilon-productions,Eliminating Epsilon Productions,23DC4ESTOC,23DC4ESTOC-M3,1,0,0.00247,0.0
+161,23dc4estoc-eliminating-unit-productions,Eliminating Unit Productions,23DC4ESTOC,23DC4ESTOC-M3,1,0,0.00247,0.0
+162,23dc4estoc-eliminating-useless-symbols,Eliminating Useless Symbols,23DC4ESTOC,23DC4ESTOC-M3,1,0,0.00247,0.0
+163,23dc3pcdbm-entity-sets,Entity Sets,23DC3PCDBM,23DC3PCDBM-M2,1,0,0.00247,0.0
+164,23ds3pcfds-entity-resolution,Entity resolution,23DS3PCFDS,23DS3PCFDS-M4,1,0,0.00247,0.0
+165,23ds3pcfds-entropy-based-techniques,Entropy based techniques,23DS3PCFDS,23DS3PCFDS-M4,1,0,0.00247,0.0
+166,23dc4estoc-equivalence-and-minimization-of-autom,Equivalence and Minimization of Automata,23DC4ESTOC,23DC4ESTOC-M2,1,0,0.00247,0.0
+167,23dc4estoc-equivalence-of-pda-s-and-cfg-s,Equivalence of PDA’s and CFG’s,23DC4ESTOC,23DC4ESTOC-M4,1,0,0.00247,0.0
+168,23ds4pccon-error-detection-and-correction,Error Detection and Correction,23DS4PCCON,23DS4PCCON-M2,1,0,0.00247,0.0
+169,23ai3pciai-example-problems,Example problems,23AI3PCIAI,23AI3PCIAI-M1,1,0,0.00247,0.0
+170,23dc3pcdbm-examples-of-queries-in-relational-alg,Examples of Queries in Relational Algebra,23DC3PCDBM,23DC3PCDBM-M3,1,0,0.00247,0.0
+171,23dc4pcdaa-exhaustive-search,Exhaustive Search,23DC4PCDAA,23DC4PCDAA-M2,1,0,0.00247,0.0
+172,23dc4estoc-extensions-to-the-basic-turing-machin,Extensions to the Basic Turing Machine,23DC4ESTOC,23DC4ESTOC-M5,1,0,0.00247,0.0
+173,23ds3pcfds-fellegi-sunter-model-dimensionality-r,Fellegi-Sunter Model Dimensionality Reduction,23DS3PCFDS,23DS3PCFDS-M4,1,0,0.00247,0.0
+174,23ds3pcfds-finding-eigenpairs-by-power-iteration,Finding Eigenpairs by Power Iteration,23DS3PCFDS,23DS3PCFDS-M4,1,0,0.00247,0.0
+175,23dc4estoc-finite-automata-and-regular-expressio,Finite Automata and Regular Expressions,23DC4ESTOC,23DC4ESTOC-M2,1,0,0.00247,0.0
+176,23dc4estoc-finite-automata-with-epsilon-transiti,Finite Automata with Epsilon Transition,23DC4ESTOC,23DC4ESTOC-M1,1,0,0.00247,0.0
+177,23ai3pciai-first-order-logic-representation-revi,First Order Logic - Representation Revisited,23AI3PCIAI,23AI3PCIAI-M4,1,0,0.00247,0.0
+178,23dc3pcdbm-flash-memory,Flash Memory,23DC3PCDBM,23DC3PCDBM-M5,1,0,0.00247,0.0
+179,23dc3escoa-floating-point-numbers-and-operations,Floating- Point Numbers and Operations,23DC3ESCOA,23DC3ESCOA-M4,1,0,0.00247,0.0
+180,23dc3escoa-flynn-s-taxonomy-of-parallel-architec,Flynn’s Taxonomy of Parallel Architectures,23DC3ESCOA,23DC3ESCOA-M5,1,0,0.00247,0.0
+181,23ai3pciai-forward-chaining,Forward Chaining,23AI3PCIAI,23AI3PCIAI-M4,1,0,0.00247,0.0
+182,23dc3pcdsc-free-altering-the-size-of-memory,Free Altering the size of memory,23DC3PCDSC,23DC3PCDSC-M1,1,0,0.00247,0.0
+183,23dc3pcdbm-functional-dependencies,Functional Dependencies,23DC3PCDBM,23DC3PCDBM-M3,1,0,0.00247,0.0
+184,23dc4pcdaa-fundamentals-of-algorithmic-problem-s,Fundamentals of Algorithmic Problem Solving,23DC4PCDAA,23DC4PCDAA-M1,1,0,0.00247,0.0
+185,23dc3pcdsc-fundamentals-of-data-structures-in-c-,Fundamentals of Data Structures in C Horowitz,23DC3PCDSC,23DC3PCDSC-M5,1,0,0.00247,0.0
+186,23ds4pcmlg-gaussian-mixtures-anomaly-detection,Gaussian Mixtures – Anomaly Detection,23DS4PCMLG,23DS4PCMLG-M5,1,0,0.00247,0.0
+187,23dc4pcdaa-generating-permutations,Generating Permutations,23DC4PCDAA,23DC4PCDAA-M2,1,0,0.00247,0.0
+188,23ai3pciai-genetic-algorithms,Genetic Algorithms,23AI3PCIAI,23AI3PCIAI-M2,1,0,0.00247,0.0
+189,23ds4pcmlg-gibbs-algorithm,Gibbs Algorithm,23DS4PCMLG,23DS4PCMLG-M3,1,0,0.00247,0.0
+190,23ds4aedvz-google-data-studio-etc,Google Data Studio etc,23DS4AEDVZ,23DS4AEDVZ-M1,1,0,0.00247,0.0
+191,23dc4pcdaa-greedy-technique,Greedy Technique,23DC4PCDAA,23DC4PCDAA-M4,1,0,0.00247,0.0
+192,23dc4pcops-greg-gagne-2,Greg Gagne 2,23DC4PCOPS,23DC4PCOPS-M5,1,0,0.00247,0.0
+193,23dc4estoc-greibach-normal-form,Greibach Normal form,23DC4ESTOC,23DC4ESTOC-M3,1,0,0.00247,0.0
+194,23dc3escoa-hardware-components,Hardware Components,23DC3ESCOA,23DC3ESCOA-M5,1,0,0.00247,0.0
+195,23dc3escoa-hardwired-control-parallel-computer-a,Hardwired Control Parallel Computer Architecture,23DC3ESCOA,23DC3ESCOA-M5,1,0,0.00247,0.0
+196,23dc3pcdbm-hash-indices,Hash Indices,23DC3PCDBM,23DC3PCDBM-M5,1,0,0.00247,0.0
+197,23dc4pcdaa-heaps-and-heap-sort,Heaps and Heap sort,23DC4PCDAA,23DC4PCDAA-M3,1,0,0.00247,0.0
+198,23ai3pciai-heuristic-functions-local-search-opti,Heuristic Functions Local Search & Optimization,23AI3PCIAI,23AI3PCIAI-M2,1,0,0.00247,0.0
+199,23ai3pciai-hill-climbing,Hill Climbing,23AI3PCIAI,23AI3PCIAI-M2,1,0,0.00247,0.0
+200,23ai3pciai-history-of-artificial-intelligence,History of Artificial Intelligence,23AI3PCIAI,23AI3PCIAI-M1,1,0,0.00247,0.0
+201,23dc4estoc-hop-croft,Hop croft,23DC4ESTOC,23DC4ESTOC-M5,1,0,0.00247,0.0
+202,23dc4pcdaa-horner-s-rule,Horner’s Rule,23DC4PCDAA,23DC4PCDAA-M3,1,0,0.00247,0.0
+203,23dc4pcdaa-horspool-algorithm,Horspool Algorithm,23DC4PCDAA,23DC4PCDAA-M3,1,0,0.00247,0.0
+204,23dc4pcdaa-huffman-trees,Huffman Trees,23DC4PCDAA,23DC4PCDAA-M4,1,0,0.00247,0.0
+205,23ds3pcfds-hypothesis-tests,Hypothesis Tests,23DS3PCFDS,23DS3PCFDS-M2,1,0,0.00247,0.0
+206,23ds4pccon-ipv4-addresses,IPV4 Addresses,23DS4PCCON,23DS4PCCON-M3,1,0,0.00247,0.0
+207,23dc4pcops-implicit-threading,Implicit Threading,23DC4PCOPS,23DC4PCOPS-M2,1,0,0.00247,0.0
+208,23ds4aedvz-in-cycle-2,In Cycle 2,23DS4AEDVZ,23DS4AEDVZ-M1,1,0,0.00247,0.0
+209,23ai3pciai-inference-using-full-joint-distributi,Inference using Full Joint Distributions,23AI3PCIAI,23AI3PCIAI-M5,1,0,0.00247,0.0
+210,23dc3pcdbm-informal-design-guidelines-for-relati,Informal Design Guidelines for Relation Schemas,23DC3PCDBM,23DC3PCDBM-M3,1,0,0.00247,0.0
+211,23ds4pcmlg-instance-based-learning,Instance Based Learning,23DS4PCMLG,23DS4PCMLG-M2,1,0,0.00247,0.0
+212,23dc3escoa-instruction-fetch-and-execution-steps,Instruction Fetch and Execution Steps,23DC3ESCOA,23DC3ESCOA-M5,1,0,0.00247,0.0
+213,23dc3escoa-integer-division,Integer Division,23DC3ESCOA,23DC3ESCOA-M4,1,0,0.00247,0.0
+214,23ai3pciai-intelligent-agents-agents-and-environ,Intelligent Agents – Agents and Environments,23AI3PCIAI,23AI3PCIAI-M1,1,0,0.00247,0.0
+215,23dc4pcops-inter-process-communication,Inter-process Communication,23DC4PCOPS,23DC4PCOPS-M2,1,0,0.00247,0.0
+216,23ds4pccon-internet-protocol,Internet Protocol,23DS4PCCON,23DS4PCCON-M3,1,0,0.00247,0.0
+217,23ds4pccon-internet-structure,Internet Structure,23DS4PCCON,23DS4PCCON-M3,1,0,0.00247,0.0
+218,23dc4estoc-introduction-to-automata-theory,Introduction to Automata Theory,23DC4ESTOC,23DC4ESTOC-M5,1,0,0.00247,0.0
+219,23ds4pcmlg-issues-in-decision-tree-learning,Issues in Decision tree learning,23DS4PCMLG,23DS4PCMLG-M1,1,0,0.00247,0.0
+220,23dc3pcdbm-join-and-division,JOIN and DIVISION,23DC3PCDBM,23DC3PCDBM-M3,1,0,0.00247,0.0
+221,23dc4pcdaa-knapsack-problem,Knapsack Problem,23DC4PCDAA,23DC4PCDAA-M2,1,0,0.00247,0.0
+222,23dc4estoc-languages-and-computation-john-e,Languages and Computation John E,23DC4ESTOC,23DC4ESTOC-M5,1,0,0.00247,0.0
+223,23ds4pcmlg-learning-task,Learning Task,23DS4PCMLG,23DS4PCMLG-M5,1,0,0.00247,0.0
+224,23ds3pcfds-linear-regression,Linear Regression,23DS3PCFDS,23DS3PCFDS-M3,1,0,0.00247,0.0
+225,23ds3pcfds-logistic-regression,Logistic Regression,23DS3PCFDS,23DS3PCFDS-M3,1,0,0.00247,0.0
+226,23ds4pcmlg-machine-learning-tom-m,Machine Learning Tom M,23DS4PCMLG,23DS4PCMLG-M5,1,0,0.00247,0.0
+227,23dc3pcdbm-magnetic-disks,Magnetic Disks,23DC3PCDBM,23DC3PCDBM-M5,1,0,0.00247,0.0
+228,23ds3pcfds-major-components-of-nlp,Major components of NLP,23DS3PCFDS,23DS3PCFDS-M5,1,0,0.00247,0.0
+229,23dc3pcdsc-manipulation-of-polynomials-addition,Manipulation of polynomials (addition),23DC3PCDSC,23DC3PCDSC-M2,1,0,0.00247,0.0
+230,23dc3escoa-mapping-functions,Mapping Functions,23DC3ESCOA,23DC3ESCOA-M3,1,0,0.00247,0.0
+231,23ds4pcmlg-markov-decision-process,Markov Decision Process,23DS4PCMLG,23DS4PCMLG-M5,1,0,0.00247,0.0
+232,23dc4pcdaa-mathematical-analysis-of-non-recursiv,Mathematical Analysis of Non Recursive Algorithm,23DC4PCDAA,23DC4PCDAA-M1,1,0,0.00247,0.0
+233,23dc4pcdaa-mathematical-analysis-of-recursive-al,Mathematical Analysis of Recursive Algorithms,23DC4PCDAA,23DC4PCDAA-M1,1,0,0.00247,0.0
+234,23ds4pcmlg-maximum-likelihood,Maximum Likelihood,23DS4PCMLG,23DS4PCMLG-M3,1,0,0.00247,0.0
+235,23ds4pccon-media-access-control,Media Access Control,23DS4PCCON,23DS4PCCON-M2,1,0,0.00247,0.0
+236,23dc3escoa-memory-hierarchy,Memory Hierarchy,23DC3ESCOA,23DC3ESCOA-M3,1,0,0.00247,0.0
+237,23dc3escoa-memory-locations-and-addresses,Memory Locations and Addresses,23DC3ESCOA,23DC3ESCOA-M1,1,0,0.00247,0.0
+238,23dc3escoa-memory-operations,Memory Operations,23DC3ESCOA,23DC3ESCOA-M1,1,0,0.00247,0.0
+239,23dc3escoa-memory-organization-of-parallel-compu,Memory Organization of Parallel Computers,23DC3ESCOA,23DC3ESCOA-M5,1,0,0.00247,0.0
+240,23dc4pcops-memory-management,Memory management,23DC4PCOPS,23DC4PCOPS-M1,1,0,0.00247,0.0
+241,23dc4pcops-methods-for-handling-deadlocks,Methods for handling deadlocks,23DC4PCOPS,23DC4PCOPS-M3,1,0,0.00247,0.0
+242,23ds4pcmlg-minimum-description-length-principle,Minimum Description Length Principle,23DS4PCMLG,23DS4PCMLG-M3,1,0,0.00247,0.0
+243,23ds3pcfds-monte-carlo-and-mcmc-simulations,Monte Carlo and MCMC simulations,23DS3PCFDS,23DS3PCFDS-M4,1,0,0.00247,0.0
+244,23dc4pcops-multi-core-programming,Multi-core Programming,23DC4PCOPS,23DC4PCOPS-M2,1,0,0.00247,0.0
+245,23ds3pcfds-multilinear-regression-p-values,"Multilinear Regression,p-values",23DS3PCFDS,23DS3PCFDS-M3,1,0,0.00247,0.0
+246,23ds3pcfds-multinomial-logistic-regression,Multinomial logistic regression,23DS3PCFDS,23DS3PCFDS-M3,1,0,0.00247,0.0
+247,23dc3pcdbm-multiple-key-access,Multiple-Key Access,23DC3PCDBM,23DC3PCDBM-M5,1,0,0.00247,0.0
+248,23dc4pcops-multiple-processor-scheduling,Multiple-Processor scheduling,23DC4PCOPS,23DC4PCOPS-M3,1,0,0.00247,0.0
+249,23dc3escoa-multiplication-of-signed-numbers-fast,Multiplication of Signed Numbers Fast Multiplication,23DC3ESCOA,23DC3ESCOA-M4,1,0,0.00247,0.0
+250,23dc3escoa-multiplication-of-unsigned-numbers,Multiplication of Unsigned Numbers,23DC3ESCOA,23DC3ESCOA-M4,1,0,0.00247,0.0
+251,23dc4pcops-multithreading-models,Multithreading Models,23DC4PCOPS,23DC4PCOPS-M2,1,0,0.00247,0.0
+252,23dc4estoc-np-problems-solvable-in-polynomial-ti,NP Problems solvable in Polynomial Time,23DC4ESTOC,23DC4ESTOC-M1,1,0,0.00247,0.0
+253,23dc4pcdaa-np-completeness-and-reducibility,NP- completeness and reducibility,23DC4PCDAA,23DC4PCDAA-M5,1,0,0.00247,0.0
+254,23dc4pcdaa-np-complete-problems,NP-Complete Problems,23DC4PCDAA,23DC4PCDAA-M5,1,0,0.00247,0.0
+255,23ds4pcmlg-na-ve-bayes-classifier,Naïve Bayes Classifier,23DS4PCMLG,23DS4PCMLG-M3,1,0,0.00247,0.0
+256,23ds4pccon-network-layer-performance,Network Layer Performance,23DS4PCCON,23DS4PCCON-M3,1,0,0.00247,0.0
+257,23ds4pccon-network-layer-protocols,Network Layer Protocols,23DS4PCCON,23DS4PCCON-M3,1,0,0.00247,0.0
+258,23ds4pccon-network-models,Network Models,23DS4PCCON,23DS4PCCON-M1,1,0,0.00247,0.0
+259,23ds4pccon-network-types,Network Types,23DS4PCCON,23DS4PCCON-M1,1,0,0.00247,0.0
+260,22cs3aefwd-node-js,Node JS,22CS3AEFWD,22CS3AEFWD-M1,1,0,0.00247,0.0
+261,23ds4pcmlg-non-linear-svm,Non Linear SVM,23DS4PCMLG,23DS4PCMLG-M2,1,0,0.00247,0.0
+262,23dc4estoc-nondeterministic-finite-automata-nfa,Nondeterministic Finite Automata (NFA),23DC4ESTOC,23DC4ESTOC-M1,1,0,0.00247,0.0
+263,23dc3pcdbm-normal-forms-based-on-primary-keys,Normal Forms Based on Primary Keys,23DC3PCDBM,23DC3PCDBM-M3,1,0,0.00247,0.0
+264,23dc3escoa-number-representation-and-arithmetic-,Number Representation and Arithmetic Operations,23DC3ESCOA,23DC3ESCOA-M1,1,0,0.00247,0.0
+265,23ds3pcfds-one-sample-t-tests,One sample t-tests,23DS3PCFDS,23DS3PCFDS-M2,1,0,0.00247,0.0
+266,23dc4pcops-operating-system,Operating System,23DC4PCOPS,23DC4PCOPS-M5,1,0,0.00247,0.0
+267,23dc4pcops-operating-system-concepts-abraham-sil,Operating System Concepts Abraham Silberschatz,23DC4PCOPS,23DC4PCOPS-M5,1,0,0.00247,0.0
+268,23dc4pcops-operating-system-services,Operating System Services,23DC4PCOPS,23DC4PCOPS-M1,1,0,0.00247,0.0
+269,23dc4pcops-operating-system-design-and-implement,Operating System design and implementation,23DC4PCOPS,23DC4PCOPS-M1,1,0,0.00247,0.0
+270,23dc4pcops-operating-system-operations,Operating System operations,23DC4PCOPS,23DC4PCOPS-M1,1,0,0.00247,0.0
+271,23dc4pcops-operating-system-structure,Operating System structure,23DC4PCOPS,23DC4PCOPS-M1,1,0,0.00247,0.0
+272,23dc4pcops-operations-on-processes,Operations on Processes,23DC4PCOPS,23DC4PCOPS-M2,1,0,0.00247,0.0
+273,23dc3pcdbm-ordered-indices,Ordered Indices,23DC3PCDBM,23DC3PCDBM-M5,1,0,0.00247,0.0
+274,23ds4pcmlg-other-clustering-algorithms,Other Clustering Algorithms,23DS4PCMLG,23DS4PCMLG-M5,1,0,0.00247,0.0
+275,23ds4pccon-packet-switching,Packet Switching,23DS4PCCON,23DS4PCCON-M1,1,0,0.00247,0.0
+276,23dc4pcops-page-replacement,Page replacement,23DC4PCOPS,23DC4PCOPS-M4,1,0,0.00247,0.0
+277,23ds3pcfds-pairwise-matching,Pairwise Matching,23DS3PCFDS,23DS3PCFDS-M4,1,0,0.00247,0.0
+278,23dc4estoc-parse-trees,Parse trees,23DC4ESTOC,23DC4ESTOC-M3,1,0,0.00247,0.0
+279,23ds3pcfds-part-of-speech-tagging,Part-of-Speech Tagging,23DS3PCFDS,23DS3PCFDS-M5,1,0,0.00247,0.0
+280,23ai3pciai-partially-observable-games,Partially observable games,23AI3PCIAI,23AI3PCIAI-M3,1,0,0.00247,0.0
+281,23ds4pccon-peterson-and-bruce-s,Peterson and Bruce S,23DS4PCCON,23DS4PCCON-M5,1,0,0.00247,0.0
+282,23ds4pccon-physical-layer,Physical Layer,23DS4PCCON,23DS4PCCON-M1,1,0,0.00247,0.0
+283,23ds3pcfds-points-estimates,Points estimates,23DS3PCFDS,23DS3PCFDS-M2,1,0,0.00247,0.0
+284,23dc4pcdaa-polynomial-time,Polynomial time,23DC4PCDAA,23DC4PCDAA-M5,1,0,0.00247,0.0
+285,23dc4pcdaa-polynomial-time-verification,Polynomial-time verification,23DC4PCDAA,23DC4PCDAA-M5,1,0,0.00247,0.0
+286,23dc4pcdaa-prim-s-algorithm,Prim’s Algorithm,23DC4PCDAA,23DC4PCDAA-M4,1,0,0.00247,0.0
+287,23ds4aedvz-pro-tableau,Pro Tableau,23DS4AEDVZ,23DS4AEDVZ-M1,1,0,0.00247,0.0
+288,23ai3pciai-problems-solving-agents,Problems solving Agents,23AI3PCIAI,23AI3PCIAI-M1,1,0,0.00247,0.0
+289,23dc4pcops-process-scheduling,Process Scheduling,23DC4PCOPS,23DC4PCOPS-M2,1,0,0.00247,0.0
+290,23dc4pcops-process-synchronization-background,Process Synchronization-Background,23DC4PCOPS,23DC4PCOPS-M2,1,0,0.00247,0.0
+291,23dc4pcops-process-management,Process management,23DC4PCOPS,23DC4PCOPS-M1,1,0,0.00247,0.0
+292,23dc3escoa-processor-architecture-and-technology,Processor Architecture and Technology Trends,23DC3ESCOA,23DC3ESCOA-M5,1,0,0.00247,0.0
+293,23dc4estoc-programming-techniques-for-turing-mac,Programming Techniques for Turing Machines,23DC4ESTOC,23DC4ESTOC-M5,1,0,0.00247,0.0
+294,23ai3pciai-propositional-logic,Propositional logic,23AI3PCIAI,23AI3PCIAI-M4,1,0,0.00247,0.0
+295,23dc4pcops-protection-rings-case-study,Protection Rings Case Study,23DC4PCOPS,23DC4PCOPS-M5,1,0,0.00247,0.0
+296,23dc4pcops-protection-and-security-system-struct,Protection and security System Structures,23DC4PCOPS,23DC4PCOPS-M1,1,0,0.00247,0.0
+297,23ds4pccon-protocol-layering,Protocol Layering,23DS4PCCON,23DS4PCCON-M1,1,0,0.00247,0.0
+298,23dc4estoc-proving-languages-not-to-be-regular,Proving Languages Not to Be Regular,23DC4ESTOC,23DC4ESTOC-M2,1,0,0.00247,0.0
+299,23ds4aedvz-python-data-visualization-cookbook-ig,Python Data Visualization Cookbook Igor Milovanović,23DS4AEDVZ,23DS4AEDVZ-M1,1,0,0.00247,0.0
+300,23ds3pcfds-python-for-data-science,Python for Data Science,23DS3PCFDS,23DS3PCFDS-M1,1,0,0.00247,0.0
+301,23dc4estoc-rajeev-motwani,Rajeev Motwani,23DC4ESTOC,23DC4ESTOC-M5,1,0,0.00247,0.0
+302,23ds4pcmlg-random-forests,Random Forests,23DS4PCMLG,23DS4PCMLG-M4,1,0,0.00247,0.0
+303,23ds4pcmlg-random-patches-and-random-subspaces,Random Patches and Random Subspaces,23DS4PCMLG,23DS4PCMLG-M4,1,0,0.00247,0.0
+304,23dc3escoa-read-only-memories,Read- only Memories,23DC3ESCOA,23DC3ESCOA-M3,1,0,0.00247,0.0
+305,23ai3pciai-reasoning-patterns-in-propositional-l,Reasoning patterns in Propositional Logic,23AI3PCIAI,23AI3PCIAI-M4,1,0,0.00247,0.0
+306,23ds3pcfds-receiver-operating-characteristic,Receiver Operating Characteristic,23DS3PCFDS,23DS3PCFDS-M3,1,0,0.00247,0.0
+307,23dc3pcdsc-red-black-trees-definitions,Red- Black Trees – Definitions,23DC3PCDSC,23DC3PCDSC-M5,1,0,0.00247,0.0
+308,23ds4pccon-reference-models,Reference Models,23DS4PCCON,23DS4PCCON-M1,1,0,0.00247,0.0
+309,23dc3pcdbm-refining-the-er-design,Refining the ER Design,23DC3PCDBM,23DC3PCDBM-M2,1,0,0.00247,0.0
+310,23ds3pcfds-regression-analysis,Regression Analysis,23DS3PCFDS,23DS3PCFDS-M3,1,0,0.00247,0.0
+311,23dc3pcdbm-relational-algebra-operations-from-se,Relational Algebra Operations from Set Theory,23DC3PCDBM,23DC3PCDBM-M3,1,0,0.00247,0.0
+312,23dc3pcdbm-relationship-sets,Relationship Sets,23DC3PCDBM,23DC3PCDBM-M2,1,0,0.00247,0.0
+313,23dc3pcdbm-relationship-types,Relationship Types,23DC3PCDBM,23DC3PCDBM-M2,1,0,0.00247,0.0
+314,23dc3pcdbm-relationship-types-of-degree-higher-t,Relationship Types of Degree Higher than two,23DC3PCDBM,23DC3PCDBM-M2,1,0,0.00247,0.0
+315,23dc3pcdsc-releasing-the-used-space,Releasing the used space,23DC3PCDSC,23DC3PCDSC-M1,1,0,0.00247,0.0
+316,23dc4estoc-restricted-turing-machines,Restricted Turing Machines,23DC4ESTOC,23DC4ESTOC-M5,1,0,0.00247,0.0
+317,23ds3pcfds-rhine-s-paradox,Rhine’s paradox,23DS3PCFDS,23DS3PCFDS-M1,1,0,0.00247,0.0
+318,23dc3pcdbm-roles-and-structural-constraints,Roles and Structural Constraints,23DC3PCDBM,23DC3PCDBM-M2,1,0,0.00247,0.0
+319,23dc3pcdsc-rotation-and-other-basic-operations,Rotation and other basic operations,23DC3PCDSC,23DC3PCDSC-M5,1,0,0.00247,0.0
+320,23ds4pccon-routing-algorithms,Routing algorithms,23DS4PCCON,23DS4PCCON-M3,1,0,0.00247,0.0
+321,23dc3pcdbm-select-and-project,SELECT and PROJECT,23DC3PCDBM,23DC3PCDBM-M3,1,0,0.00247,0.0
+322,23ds4pcmlg-svm-regression,SVM Regression,23DS4PCMLG,23DS4PCMLG-M2,1,0,0.00247,0.0
+323,23ds3pcfds-sampling-data,Sampling Data,23DS3PCFDS,23DS3PCFDS-M2,1,0,0.00247,0.0
+324,23ds3pcfds-sampling-distributions,Sampling distributions,23DS3PCFDS,23DS3PCFDS-M2,1,0,0.00247,0.0
+325,23dc4estoc-satisfiability-problem,Satisfiability Problem,23DC4ESTOC,23DC4ESTOC-M1,1,0,0.00247,0.0
+326,23dc4pcops-scheduling-algorithms,Scheduling algorithms,23DC4PCOPS,23DC4PCOPS-M3,1,0,0.00247,0.0
+327,23dc4pcops-scheduling-criteria,Scheduling criteria,23DC4PCOPS,23DC4PCOPS-M3,1,0,0.00247,0.0
+328,23dc3pcdbm-schemas-and-instances,Schemas and instances,23DC3PCDBM,23DC3PCDBM-M1,1,0,0.00247,0.0
+329,23ds4aedvz-seaborn-etc,Seaborn etc,23DS4AEDVZ,23DS4AEDVZ-M1,1,0,0.00247,0.0
+330,23ai3pciai-searching-for-solutions,Searching for solutions,23AI3PCIAI,23AI3PCIAI-M1,1,0,0.00247,0.0
+331,23ds4pcmlg-selecting-clustering,Selecting Clustering,23DS4PCMLG,23DS4PCMLG-M5,1,0,0.00247,0.0
+332,23ds3pcfds-simple-linear-regression,Simple Linear Regression,23DS3PCFDS,23DS3PCFDS-M3,1,0,0.00247,0.0
+333,23ds4aedvz-sossama-embarak-apress-2018-2,Sossama Embarak Apress 2018 2,23DS4AEDVZ,23DS4AEDVZ-M1,1,0,0.00247,0.0
+334,23dc4pcdaa-space-and-time-tradeoffs,Space and Time Tradeoffs,23DC4PCDAA,23DC4PCDAA-M3,1,0,0.00247,0.0
+335,23dc3pcdsc-splay-trees,Splay trees,23DC3PCDSC,23DC3PCDSC-M5,1,0,0.00247,0.0
+336,23dc3pcdsc-stack-and-queue-implementation-using-,Stack and queue implementation using linked lists,23DC3PCDSC,23DC3PCDSC-M3,1,0,0.00247,0.0
+337,23ds3pcfds-statistical-measures,Statistical measures,23DS3PCFDS,23DS3PCFDS-M2,1,0,0.00247,0.0
+338,23ai3pciai-stochastic-games,Stochastic games,23AI3PCIAI,23AI3PCIAI-M3,1,0,0.00247,0.0
+339,23dc3pcdbm-storage-interfaces,Storage Interfaces,23DC3PCDBM,23DC3PCDBM-M5,1,0,0.00247,0.0
+340,23dc4pcops-storage-management,Storage management,23DC4PCOPS,23DC4PCOPS-M1,1,0,0.00247,0.0
+341,23dc3escoa-stored-program-concept,Stored program concept,23DC3ESCOA,23DC3ESCOA-M1,1,0,0.00247,0.0
+342,23dc4pcops-structure-of-page-table,Structure of page table,23DC4PCOPS,23DC4PCOPS-M4,1,0,0.00247,0.0
+343,23dc3pcdsc-structures-and-pointers-dynamic-memor,Structures and pointers Dynamic memory allocation,23DC3PCDSC,23DC3PCDSC-M1,1,0,0.00247,0.0
+344,23dc4pcdaa-subset-sum-problem,Subset-Sum Problem,23DC4PCDAA,23DC4PCDAA-M5,1,0,0.00247,0.0
+345,23dc3escoa-summand-addition-tree-using-3-2-reduc,Summand Addition Tree using 3-2 Reducers,23DC3ESCOA,23DC3ESCOA-M4,1,0,0.00247,0.0
+346,23ds4pcmlg-supervised-learning-decision-tree-lea,Supervised Learning Decision Tree Learning,23DS4PCMLG,23DS4PCMLG-M1,1,0,0.00247,0.0
+347,23dc4pcops-synchronization-hardware,Synchronization hardware,23DC4PCOPS,23DC4PCOPS-M2,1,0,0.00247,0.0
+348,23ai3pciai-syntax-and-semantics-of-first-order-l,Syntax and Semantics of First Order logic,23AI3PCIAI,23AI3PCIAI-M4,1,0,0.00247,0.0
+349,23dc4pcops-system-model,System Model,23DC4PCOPS,23DC4PCOPS-M3,1,0,0.00247,0.0
+350,23dc4pcops-system-calls,System calls,23DC4PCOPS,23DC4PCOPS-M1,1,0,0.00247,0.0
+351,23ds4pcmlg-testing-and-validating,Testing and Validating,23DS4PCMLG,23DS4PCMLG-M1,1,0,0.00247,0.0
+352,23ds3pcfds-text-analytics-pipeline,Text Analytics Pipeline,23DS3PCFDS,23DS3PCFDS-M5,1,0,0.00247,0.0
+353,23ds3pcfds-text-mining,Text Mining,23DS3PCFDS,23DS3PCFDS-M5,1,0,0.00247,0.0
+354,23dc3escoa-thread-level-parallelism,Thread-Level Parallelism,23DC3ESCOA,23DC3ESCOA-M5,1,0,0.00247,0.0
+355,23dc4pcops-threading-issues,Threading Issues,23DC4PCOPS,23DC4PCOPS-M2,1,0,0.00247,0.0
+356,23dc3pcdbm-three-schema-architecture,Three schema architecture,23DC3PCDBM,23DC3PCDBM-M1,1,0,0.00247,0.0
+357,23ds3pcfds-time-series-model,Time-Series Model,23DS3PCFDS,23DS3PCFDS-M3,1,0,0.00247,0.0
+358,23dc4pcdaa-topological-sorting,Topological Sorting,23DC4PCDAA,23DC4PCDAA-M2,1,0,0.00247,0.0
+359,23dc3pcdbm-transaction-support-in-sql,Transaction Support in SQL,23DC3PCDBM,23DC3PCDBM-M4,1,0,0.00247,0.0
+360,23dc3pcdbm-transaction-and-system-concepts,Transaction and System Concepts,23DC3PCDBM,23DC3PCDBM-M4,1,0,0.00247,0.0
+361,23ds4pccon-transmission-control-protocol,Transmission Control Protocol,23DS4PCCON,23DS4PCCON-M4,1,0,0.00247,0.0
+362,23dc4pcdaa-traveling-salesman-problem,Traveling Salesman Problem,23DC4PCDAA,23DC4PCDAA-M5,1,0,0.00247,0.0
+363,23dc4estoc-turing-machines-and-computers,Turing Machines and Computers,23DC4ESTOC,23DC4ESTOC-M5,1,0,0.00247,0.0
+364,23dc3pcdbm-two-phase-locking-techniques-for-conc,Two-Phase Locking Techniques for Concurrency Control,23DC3PCDBM,23DC3PCDBM-M4,1,0,0.00247,0.0
+365,23dc4pcops-types-of-virtual-machines-and-their-i,Types of Virtual Machines and their implementations,23DC4PCOPS,23DC4PCOPS-M5,1,0,0.00247,0.0
+366,23ds4pcmlg-under-the-hood,Under the Hood,23DS4PCMLG,23DS4PCMLG-M2,1,0,0.00247,0.0
+367,22cs3aefwd-under-this-project-work,Under this project work,22CS3AEFWD,22CS3AEFWD-M1,1,0,0.00247,0.0
+368,23ds4pccon-unicast-routing,Unicast Routing,23DS4PCCON,23DS4PCCON-M3,1,0,0.00247,0.0
+369,23ds4pccon-unicast-routing-protocols,Unicast routing protocols,23DS4PCCON,23DS4PCCON-M3,1,0,0.00247,0.0
+370,23ai3pciai-uniformed-search-strategies-uniform-c,Uniformed Search strategies – Uniform cost search,23AI3PCIAI,23AI3PCIAI-M1,1,0,0.00247,0.0
+371,23ds4pccon-user-datagram-protocol,User Datagram Protocol,23DS4PCCON,23DS4PCCON-M4,1,0,0.00247,0.0
+372,23ai3pciai-using-first-order-logic,Using First Order logic,23AI3PCIAI,23AI3PCIAI-M4,1,0,0.00247,0.0
+373,23dc3escoa-virtual-memory,Virtual Memory,23DC3ESCOA,23DC3ESCOA-M3,1,0,0.00247,0.0
+374,23dc4pcops-virtual-memory-management-background,Virtual Memory Management- Background,23DC4PCOPS,23DC4PCOPS-M4,1,0,0.00247,0.0
+375,23dc4pcops-virtualization-and-operating-system-c,Virtualization and Operating System Components,23DC4PCOPS,23DC4PCOPS-M5,1,0,0.00247,0.0
+376,23dc4pcdaa-warshall-s-and-floyd-s-algorithms,Warshall’s and Floyd’s Algorithms,23DC4PCDAA,23DC4PCDAA-M4,1,0,0.00247,0.0
+377,23dc3pcdbm-weak-entity-types,Weak Entity types,23DC3PCDBM,23DC3PCDBM-M2,1,0,0.00247,0.0
+378,23ai3pciai-wumpus-world-revisited,Wumpus World Revisited,23AI3PCIAI,23AI3PCIAI-M5,1,0,0.00247,0.0
+379,23dc3pcdsc-allocating-a-block-of-memory,allocating a block of memory,23DC3PCDSC,23DC3PCDSC-M1,1,0,0.00247,0.0
+380,23dc3pcdsc-allocating-multiple-blocks-of-memory,allocating multiple blocks of memory,23DC3PCDSC,23DC3PCDSC-M1,1,0,0.00247,0.0
+381,23dc3pcdsc-applications-of-trees,applications of trees,23DC3PCDSC,23DC3PCDSC-M4,1,0,0.00247,0.0
+382,23dc3pcdsc-binary-tree-implementation,binary tree implementation,23DC3PCDSC,23DC3PCDSC-M4,1,0,0.00247,0.0
+383,23dc3pcdsc-binary-tree-properties,binary tree properties,23DC3PCDSC,23DC3PCDSC-M4,1,0,0.00247,0.0
+384,23dc3pcdsc-binary-tree-traversals,binary tree traversals,23DC3PCDSC,23DC3PCDSC-M4,1,0,0.00247,0.0
+385,23dc3pcdsc-circular-queue,circular queue,23DC3PCDSC,23DC3PCDSC-M3,1,0,0.00247,0.0
+386,23dc3pcdsc-circularly-linked-lists-insertion,circularly linked lists- insertion,23DC3PCDSC,23DC3PCDSC-M2,1,0,0.00247,0.0
+387,23ds3pcfds-correlation-coefficient,correlation coefficient,23DS3PCFDS,23DS3PCFDS-M3,1,0,0.00247,0.0
+388,23dc3pcdsc-deletion-and-searching-operations,deletion and searching operations,23DC3PCDSC,23DC3PCDSC-M2,1,0,0.00247,0.0
+389,23dc3pcdsc-deletion-and-searching-operations-on-,deletion and searching operations on linear list,23DC3PCDSC,23DC3PCDSC-M2,1,0,0.00247,0.0
+390,23dc3pcdsc-double-ended-queues,double ended queues,23DC3PCDSC,23DC3PCDSC-M3,1,0,0.00247,0.0
+391,23dc3pcdsc-doubly-linked-list-implementation,doubly linked list implementation,23DC3PCDSC,23DC3PCDSC-M2,1,0,0.00247,0.0
+392,22cs3aefwd-during-class-lab-hours-as-per-the-all,during Class/Lab hours as per the allotment,22CS3AEFWD,22CS3AEFWD-M1,1,0,0.00247,0.0
+393,23ds3pcfds-empirical-rule,empirical rule,23DS3PCFDS,23DS3PCFDS-M2,1,0,0.00247,0.0
+394,22cs3aefwd-innovative-solutions,innovative solutions,22CS3AEFWD,22CS3AEFWD-M1,1,0,0.00247,0.0
+395,23ds3pcfds-interval-and-ratio-total-information-,interval and ratio Total information awareness,23DS3PCFDS,23DS3PCFDS-M1,1,0,0.00247,0.0
+396,23ds4pcmlg-k-nearest-neighbor-learning,k-Nearest Neighbor learning,23DS4PCMLG,23DS4PCMLG-M2,1,0,0.00247,0.0
+397,23dc3pcdsc-linear-queue-operations,linear queue operations,23DC3PCDSC,23DC3PCDSC-M3,1,0,0.00247,0.0
+398,23dc3pcdsc-maintaining-directory-of-names,maintaining directory of names,23DC3PCDSC,23DC3PCDSC-M2,1,0,0.00247,0.0
+399,23dc3pcdsc-postfix-expression-evaluation,postfix expression evaluation,23DC3PCDSC,23DC3PCDSC-M3,1,0,0.00247,0.0
+400,23dc3pcdsc-priority-queues,priority queues,23DC3PCDSC,23DC3PCDSC-M3,1,0,0.00247,0.0
+401,23dc3pcdsc-properties-of-trees,properties of trees,23DC3PCDSC,23DC3PCDSC-M4,1,0,0.00247,0.0
+402,23ds3pcfds-quantitative-versus-qualitative-data,quantitative versus qualitative data,23DS3PCFDS,23DS3PCFDS-M1,1,0,0.00247,0.0
+403,23dc3pcdsc-representing-sparse-matrices,representing sparse matrices,23DC3PCDSC,23DC3PCDSC-M2,1,0,0.00247,0.0
+404,23dc3pcdsc-stack-applications-infix-to-postfix-c,stack applications - infix to postfix conversion,23DC3PCDSC,23DC3PCDSC-M3,1,0,0.00247,0.0
+405,23ds3pcfds-stages-of-nlp,stages of NLP,23DS3PCFDS,23DS3PCFDS-M5,1,0,0.00247,0.0
+406,23ds3pcfds-structured-versus-unstructured-data,structured versus unstructured data,23DS3PCFDS,23DS3PCFDS-M1,1,0,0.00247,0.0
