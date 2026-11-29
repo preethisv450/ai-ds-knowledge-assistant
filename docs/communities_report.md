@@ -2,451 +2,451 @@
 
 Method: Louvain (Blondel et al. 2008), run with `networkx.community.louvain_communities` on the undirected form of the concept graph, weighted by relation strength, seed 42, resolution 1.0.
 
-- Communities found: **76**
-- Modularity: **0.982**
-- Concepts: 2033 across 1957 relations
+- Communities found: **77**
+- Modularity: **0.981**
+- Concepts: 1788 across 1711 relations
 
 Modularity above about 0.3 means the clustering found real structure rather than splitting an evenly connected graph at random.
 
 ## Communities
 
-### 1. Cloud Computing — core
+### 1. Database Management Systems — core
 
-49 concepts · 100% from its dominant module or subject · subjects: 23DS6PCCCT
+61 concepts · 100% from its dominant module or subject · subjects: 23DC3PCDBM
 
-Application Paradigms, Layering and virtualization, Policies and mechanisms for resource management, Cloud Infrastructure, Cloud security risks, Amazon web services, Architectural styles of cloud computing, BENGALURU-19 Autonomous Institute, and 41 more
+Overview of Physical Storage Media, Unary Relational Operations: SELECT and PROJECT, Using High-Level Conceptual Data Models for Database Design, Introduction to Transaction Processing, Normalization, Relational Databases, SQL, Characteristics of Database approach, and 53 more
 
-### 2. Introduction to PYTHON Programming — core
+### 2. Robotic Process Automation — core
 
-48 concepts · 100% from its dominant module or subject · subjects: 25CS1ESIPP
+50 concepts · 100% from its dominant module or subject · subjects: 23AI7PCRPA
 
-Dictionary as a set of counters, Managing Larger Programs, Traversal through a string with a loop, Character matching in regular expressions, Values and types, Advanced text parsing Tuples, Asking the user for input, Classes and Methods, and 40 more
+Project Organization, Data Manipulation, Finding and attaching windows, Assistant bots, Record and Play, Tame that Application with Plugins, Deploying and Maintaining the Bot, Techniques of automation. Robotic Process Automation, and 42 more
 
-### 3. Deep Learning — core
+### 3. Mathematical foundation for Civil, Electrical and — core
 
-48 concepts · 100% from its dominant module or subject · subjects: 23DS5PCDLG
+46 concepts · 100% from its dominant module or subject · subjects: 25MA2BSCEM
 
-Stacked Autoencoders, Vanishing/Exploding Gradients, Boltzmann Machines, Convolution Neural Networks(CNN), From Biological to Artificial Neurons, Applications of Autoencoders, Avoiding Overfitting Through Regularization, BENGALURU-19 Autonomous Institute, and 40 more
+vectors and its operations, Algebraic and transcendental functions, Partial Differential Equations (PDEs) Prerequisites, Basic differentiation and integration, Definite and indefinite integrals of single-variable functions, Solution of algebraic and transcendental equations, Applications, Multiple Integrals, and 38 more
 
-### 4. Cryptography And Network Security — core
+### 4. Entrepreneurship & Project Management — core
 
-47 concepts · 100% from its dominant module or subject · subjects: 23DS5PECNS
+46 concepts · 100% from its dominant module or subject · subjects: 23DC7PCEPM
 
-Principles of Public-Key Cryptosystems – Public-Key Cryptosystems, Symmetric Key Distribution using Symmetric Encryption, Computer Security Concepts, Digital Signatures – Properties, Motivation for the Feistel Cipher Structure, Alert Protocol, Applications for Public-Key Cryptosystems, Attacks and Forgeries, and 39 more
+Innovation, Principles of project identification, Project appraisal, concept of project management attributes of a project, Entrepreneursh ip, How Entrepreneurs Think, Project Formulations and Planning, Sources of New Ideas, and 38 more
 
-### 5. Database Management Systems — core
+### 5. Applied Chemistry for Advanced Metal Protection — core
 
-46 concepts · 100% from its dominant module or subject · subjects: 23DC3PCDBM
+45 concepts · 100% from its dominant module or subject · subjects: 25CY1BSCME
 
-Entity types, Unary Relational Operations, Overview of Physical Storage Media, Characteristics of Database approach, Introduction to Transaction Processing, Additional Relational Operations, Additional features of SQL, Advantages of using DBMS approach, and 38 more
+Polymer Composites, calorific value, Coating Technologies, Corrosion, Batteries - Introduction, Green Fuels, Nanomaterials, Reference electrode, and 37 more
 
-### 6. Foundations of Data Science — core
-
-46 concepts · 100% from its dominant module or subject · subjects: 23DS3PCFDS
-
-Obtaining data, Types of correlation, single and multiple data imputation, Describing Data science, Cleaning and Parsing, BENGALURU-19 Autonomous Institute, Bonferroni’s Principle, Computing Eigenvalues and Eigenvectors, and 38 more
-
-### 7. Video Analytics — core
-
-45 concepts · 100% from its dominant module or subject · subjects: 23AI6PEVAL
-
-Erosion / Dilation, Hough Transforms, Image segmentation using GrabCut, Introduction to computer vision, You Only Look Once Detector(YOLO), BENGALURU-19 Autonomous Institute, Basic image operations, Bitwise operations, and 37 more
-
-### 8. Applied Chemistry for Advanced Metal Protection — core
-
-44 concepts · 100% from its dominant module or subject · subjects: 25CY1BSCME
-
-calorific value, Batteries - Introduction, electrode potential, molecular weight of polymers - numerical problems, ideal properties and applications, Calomel electrode- construction and working, Carbon-fiber - preparation from polyacrylonitrile (PAN), Fuel cells - Introduction, and 36 more
-
-### 9. Introduction to Electronics and Communication — core
-
-44 concepts · 100% from its dominant module or subject · subjects: 25EC1ESIEL
-
-Operational amplifiers - Ideal op-amp, Binary numbers, PN junction, Embedded Systems – Definition, Modern communication system scheme, Axiomatic Definition of Boolean Algebra, BENGALURU-19 Autonomous Institute, Basic Theorems and Properties of Boolean Algebra, and 36 more
-
-### 10. Basics of Electrical Engineering — core
+### 6. Basics of Electrical Engineering — core
 
 44 concepts · 100% from its dominant module or subject · subjects: 25EE1PSBEE
 
-Generation of sinusoidal voltage, Generation of three-phase system, DC circuits, Domestic Electricity Bill, Thevenin’s theorem, Analysis of R, BENGALURU-19 Autonomous Institute, Calculation of electricity bill for domestic consumers, and 36 more
+DC circuits, Electromagnetism, Generation of sinusoidal voltage, Generation of three-phase system, Wiring for two-way and three-way control of load, Domestic Electricity Bill, Thevenin’s theorem, Equipment Safety Measures, and 36 more
 
-### 11. Applied Chemistry for Sustainable Structures & — core
+### 7. Video Analytics — core
 
-44 concepts · 100% from its dominant module or subject · subjects: 25CY2BSCCV
+44 concepts · 100% from its dominant module or subject · subjects: 23AI6PEVAL
 
-Calorific values, significance of water quality parameters-pH, classification of metals, electrode potential, molecular weight of polymers, Analytical Techniques, COD- definition, Determination of dissolved oxygen by Winkler’s method, and 36 more
+Erosion / Dilation, Geometric Transforms and Image Features, Hough Transforms, Image Enhancement and Filtering, Introduction to computer vision, Video Analysis, Image segmentation using GrabCut, You Only Look Once Detector(YOLO), and 36 more
 
-### 12. Operating Systems — core
+### 8. Applied Chemistry for Sustainable Structures & — core
 
-44 concepts · 100% from its dominant module or subject · subjects: 23DC4PCOPS
+43 concepts · 100% from its dominant module or subject · subjects: 25CY2BSCCV
 
-CPU Scheduling- Basic concepts, Process Concept, What operating systems do, Benefits and features, Contiguous memory allocation, BENGALURU-19 Autonomous Institute, Building Blocks, Deadlock avoidance, and 36 more
+Calorific values, Analytical Techniques, Corrosion, Energy systems, Nanomaterials, classification of metals: ferrous and non-ferrous, Cement, Metal Finishing, and 35 more
 
-### 13. Machine Learning Operations MLOps — core
+### 9. Cryptography And Network Security — core
 
-44 concepts · 100% from its dominant module or subject · subjects: 23DS8PEMLO
+42 concepts · 100% from its dominant module or subject · subjects: 23DS5PECNS
 
-Steps to get started, MLOps Hierarchy - Maslow’s hierarchy, Understanding Model Degradation, Container Runtime, Developing Models (Theory vs, AI Platforms on Kubernetes - Kubeflow, Actors in MLOps, Adaptation from Development to Production Environments, and 36 more
+Principles of Public-Key Cryptosystems – Public-Key Cryptosystems, Classical Encryption Techniques, Digital Signatures – Properties, Transport-Level Security, Computer Security Concepts, Motivation for the Feistel Cipher Structure, Symmetric Key Distribution using Symmetric Encryption, IP Security, and 34 more
 
-### 14. Time Series Analysis — core
+### 10. Applied Chemistry for Smart Systems — core
 
-43 concepts · 100% from its dominant module or subject · subjects: 23DS5PCTSA
+41 concepts · 100% from its dominant module or subject · subjects: 25CY1BSCCS
 
-White Noise, Moving Average models, Expectation and the ensemble, Simple and Weighted Index Numbers, Time series, ARCH Models, ARIMA Models, Autocorrelation and Partial Correlation, and 35 more
+Electrochemistry, Introduction and classification of batteries, Corrosion, Display systems, Resistive RAM (ReRAM) materials, Clean energy, E-waste, Quantum Dots, and 33 more
 
-### 15. Introduction to AI and Applications — core
+### 11. Applied Chemistry for Emerging Electronics and — core
 
-42 concepts · 100% from its dominant module or subject · subjects: 25CS1ETIAA
+41 concepts · 100% from its dominant module or subject · subjects: 25CY1BSCEE
 
-Machine Learning Foundations, BENGALURU-19 Autonomous Institute, Definition of AI, Uninformed Search, Knowledge-Based Agent, Advantages and Disadvantages of Artificial Intelligence, Affiliated to VTU 114 Introduction to ChatGPT, Application of AI in Agriculture, and 34 more
+Energy Storage Devices, Quantum Dot Materials, types of electrodes, Corrosion, Inorganic Quantum Dot Materials (IQDMs), Conducting polymers, Metal Finishing, Sensing Methods, and 33 more
 
-### 16. Environmental Studies — core
+### 12. Data Warehousing and Data Mining — core
 
-42 concepts · 100% from its dominant module or subject · subjects: 23DC5HSEVS
+40 concepts · 100% from its dominant module or subject · subjects: 23AI6PEDWD
 
-Introduction and its types, Introduction to Sustainable Information Systems, Unit No, Water resources – its availability, Sustainability Standards, About Earth i.e Atmosphere, Applying IT for Enhancing Environmental Sustainability, Carbon footprint, and 34 more
+STING: Statistical Information Grid, Data Lakes, Mining Frequent Patterns, Why data mining, Data mining trends and research frontiers, Data warehouse modeling, Enterprise Warehouse, What Is Cluster Analysis? Requirements for Cluster Analysis, and 32 more
 
-### 17. Digital Image Processing — core
+### 13. Design and Analysis of Algorithms — core
 
-42 concepts · 100% from its dominant module or subject · subjects: 23AI6PEDIP
+39 concepts · 100% from its dominant module or subject · subjects: 23DC4PCDAA
 
-Spatial Domain, Detection of isolated points, Fundamental Steps in Digital Image Processing, Morphological Image Processing, Noise models, Applications of Image Processing, Basics of Spatial Filtering, Boundary descriptors, and 34 more
+String Matching, Greedy Technique, Merge sort, n-Queens Problem, Analysis of Algorithm Efficiency, Coin Problem, Decrease-and-Conquer, NP-Completeness, and 31 more
 
-### 18. Design Patterns — core
+### 14. Mathematical Foundation for Computer Science Stream-2 — core
 
-42 concepts · 100% from its dominant module or subject · subjects: 23AI8PEDPT
+38 concepts · 100% from its dominant module or subject · subjects: 25MA2BSMCS
 
-Designing a Document Editor- Design Problems, Chain of Responsibility Pattern, Introduction to Behavioral Patterns, Importance of Modeling, What is a Design Pattern, Abstract Factory Pattern, Adapter Pattern, Architectural Modeling, and 34 more
+Algebraic and transcendental functions, Binary operations, Basic differentiation and integration, Definite and indefinite integrals of single-variable functions, matrix algebra, Applications, Multiple Integrals, Numerical integration, and 30 more
 
-### 19. Data Warehousing and Data Mining — core
+### 15. Foundations of Data Science — core
 
-41 concepts · 100% from its dominant module or subject · subjects: 23AI6PEDWD
+37 concepts · 100% from its dominant module or subject · subjects: 23DS3PCFDS
 
-Mining Frequent Patterns, Why data mining, Statistical Information Grid, Enterprise Warehouse, Partitioning methods, Agglomerative versus Divisive Hierarchical Clustering, Apriori Algorithm, Assessing Clustering Tendency, and 33 more
+Describing Data science, Obtaining data, Regression Analysis, single and multiple data imputation, Introducing Data Science, Text Mining, NLP, Types of correlation, and 29 more
 
-### 20. Entrepreneurship & Project Management — core
+### 16. Internet of Things — core
 
-41 concepts · 100% from its dominant module or subject · subjects: 23DC7PCEPM
+37 concepts · 100% from its dominant module or subject · subjects: 23DS5PEIOT
 
-Principles of project identification, Sources of New Ideas, Work Breakdown Structure, project management systems, How Entrepreneurs Think, Brief outline of social cost benefit analysis, Creative Problem Solving, Difference among Projects, and 33 more
+Embedded Computing Basics - Microcontrollers, Connecting smart things, IOT Enabling Technologies, Introduction: Definition and Characteristics of IoT, Differences between M2M and IoT, IP as the IoT Network Layer, Sensors and Actuators in IoT, Application Protocols for IoT, and 29 more
 
-### 21. Computer Organization and Architecture — core
+### 17. Essentials of Information Technology — core
 
-40 concepts · 100% from its dominant module or subject · subjects: 23DC3ESCOA
+36 concepts · 100% from its dominant module or subject · subjects: 25CS1ESEIT
 
-Addition and Subtraction of Signed Numbers, Instruction Execution, Semiconductor RAM Memories, Functional Units, Introduction to Assembly Language Concepts, Accessing I/O Devices, Additional Instructions, Addressing Modes, and 32 more
+Bits and Their Storage, Data Manipulation, Cybersecurity, Network Fundamentals, What is HTML?, Operating System Architecture, Software Engineering Methodologies, Algorithms, and 28 more
 
-### 22. Natural Language Processing and Generative AI — core
+### 18. Introduction to AI and Applications — core
 
-40 concepts · 100% from its dominant module or subject · subjects: 23DS6PCNLP
+36 concepts · 100% from its dominant module or subject · subjects: 25CS1ETIAA
 
-English Word Classes, Types of language models, What is Natural Language Processing (NLP), Teaching Machines to Paint, Building a VAE, Ambiguities in NLP, BENGALURU-19 Autonomous Institute, Byte Pair Encoding, and 32 more
+Machine Learning Foundations, Definition of AI, Industrial Applications of AI, Agents and Environments, Informed Search Algorithms, Uninformed Search: DFS, Prompt Engineering, Regression Analysis, and 28 more
 
-### 23. Mathematical Foundation for Computer Science Stream-2 — core
+### 19. Communication Skills — core
 
-39 concepts · 100% from its dominant module or subject · subjects: 25MA2BSMCS
+36 concepts · 100% from its dominant module or subject · subjects: 25MA1AECEN
 
-Algebraic and transcendental functions, Binary operations, Definite and indefinite integrals of single-variable functions, matrix algebra, Basic differentiation and integration, Area by double integral (polar curves), BENGALURU-19 Autonomous Institute, Beta and Gamma functions, and 31 more
+Speaking: Role Play Exercises Based on Workplace Contexts, Listening: TED Talks, Writing: Formal Letter writing (Enquiry, Glimpses of Essential English for Engineers (General Overview), Error Identification Exercises. Speaking, Speaking, Speaking & Listening, Vocabulary Development, and 28 more
 
-### 24. Data Structures — core
+### 20. Computer Organization and Architecture — core
 
-39 concepts · 100% from its dominant module or subject · subjects: 23DC3PCDSC
+36 concepts · 100% from its dominant module or subject · subjects: 23DC3ESCOA
 
-array representations of stacks, tree representation, Singly linked list implementation, Data Management concepts, AVL Trees, Applications of Queues, BENGALURU-19 Autonomous Institute, Binary Search Tree operations and its implementation, and 31 more
+Addition and Subtraction of Signed Numbers, Classes of Computers, Functional Units, Introduction to Assembly Language Concepts, Semiconductor RAM Memories, Instruction Execution, Memory Locations, Addresses, and Operations, Basic Operational Concepts, and 28 more
 
-### 25. Internet of Things — core
+### 21. Deep Learning — core
 
-39 concepts · 100% from its dominant module or subject · subjects: 23DS5PEIOT
+36 concepts · 100% from its dominant module or subject · subjects: 23DS5PCDLG
 
-Embedded Computing Basics - Microcontrollers, Definition and Characteristics of IoT, Differences between M2M and IoT, Home Automation, IP as the IoT Network Layer, Air Pollution Monitoring, Application Protocols for IoT, Case Studies – Home Intrusion Detection, and 31 more
+Stacked Autoencoders, Recurrent Neural Networks(RNN), Vanishing/Exploding Gradients, Boltzmann Machines, Convolution Neural Networks(CNN), Learning Deep Learning, From Biological to Artificial Neurons: Biological Neurons, Generative Adversarial Networks(GANs), and 28 more
 
-### 26. Next Gen Databases — core
+### 22. Design Patterns — core
 
-39 concepts · 100% from its dominant module or subject · subjects: 23DS6PCNGD
+36 concepts · 100% from its dominant module or subject · subjects: 23AI8PEDPT
 
-Introduction and its types, properties and applications, features and advantages Redis, Introduction and its architecture Neo4J, Pioneer of Big Data, Accessing Documents Through Views, Advanced Usage, Advanced queries, and 31 more
+Chain of Responsibility Pattern, Creational Patterns, Design Patterns, Designing a Document Editor- Design Problems, Introduction to Behavioral Patterns, What is a Design Pattern, Importance of Modeling, Abstract Factory Pattern, and 28 more
 
-### 27. Building Science and Mechanics — core
+### 23. Basic Data Visualization
 
-36 concepts · 100% from its dominant module or subject · subjects: 25CV1ESBSM
+35 concepts · 74% from its dominant module or subject · subjects: 23DS5PCPWR
 
-Green Buildings- Features, Resultant of coplanar forces Concept of idealization, Structural Engineering, Equilibrium of coplanar forces Free body diagram, Availability and Applications of Green Materials, Basic Materials of Construction, Burnt Clay bricks, Carbon footprint, and 28 more
+bar plot, Advanced Data Manipulation using dplyr, Data Visualization using ggplot2, Introduction to Machine Learning with R, Basic Data Analysis, Design an R program to calculate mean, Descriptive Statistics and Data Summary, Design an R program to create and manipulate vectors, and 27 more
 
-### 28. Mathematical foundation for Civil, Electrical and — core
+### 24. Digital Image Processing — core
 
-36 concepts · 100% from its dominant module or subject · subjects: 25MA2BSCEM
+34 concepts · 100% from its dominant module or subject · subjects: 23AI6PEDIP
 
-Algebraic and transcendental functions, Definite and indefinite integrals of single-variable functions, vectors and its operations, Basic differentiation and integration, Partial Differential Equations (PDEs) Prerequisites, Affiliated to VTU 141, Area by double integral (polar curves), BENGALURU-19 Autonomous Institute, and 28 more
+Spatial Domain: Some Basic Gray Level Transformations, Fundamental Steps in Digital Image Processing, Morphological Image Processing: Preliminaries, Noise models, Detection of isolated points, Colour Image Processing, Frequency Domain, Representation and Description, and 26 more
 
-### 29. Introduction to Artificial Intelligence — core
+### 25. Computer Networks — core
 
-36 concepts · 100% from its dominant module or subject · subjects: 23AI3PCIAI
+33 concepts · 100% from its dominant module or subject · subjects: 23DS4PCCON
 
-Foundations of Artificial Intelligence, Logical Agents - Knowledge–based agents, Quantifying Uncertainty - Acting under Uncertainty, Constraint propagation, Best-first Search, Alpha-Beta Search, Artificial Intelligenc e Stuart J, Artificial Intelligence Elaine Rich, and 28 more
+Link Layer Addressing, Network Layer Protocols, Network Layer Services, Data Communications, Data Link Control, NOC, Standard Client Server Protocols, Transport Layer Protocols, and 25 more
 
-### 30. Theory of Computation — core
+### 26. Operating Systems — core
 
-36 concepts · 100% from its dominant module or subject · subjects: 23DC4ESTOC
+32 concepts · 100% from its dominant module or subject · subjects: 23DC4PCOPS
 
-Context Free Grammars, Problems That Computers Cannot Solve, Regular Expressions, Central Concepts of Automata Theory, Definition of the Pushdown Automaton, Ambiguity in Grammars and Languages, Applications of Context Free Grammars, Applications of Regular Expressions, and 28 more
+Deadlocks, Process Concept, Threads, Benefits and features, Operating System, What operating systems do, Contiguous memory allocation, Building Blocks, and 24 more
 
-### 31. Design and Analysis of Algorithms — core
+### 27. Cloud Computing — core
 
-36 concepts · 100% from its dominant module or subject · subjects: 23DC4PCDAA
+32 concepts · 100% from its dominant module or subject · subjects: 23DS6PCCCT
 
-String Matching, n-Queens Problem, Coin Problem, Merge sort, Introduction to Algorithm, Algorithms for Generating Combinatorial Objects, Analysis of Algorithm Efficiency, Approximation Algorithms, and 28 more
+Cloud security risks, Layering and virtualization, Policies and mechanisms for resource management, Application Paradigms: Challenges of cloud computing, Cloud Infrastructure: Cloud computing, Cloud Computin g, Andrzej Goscinsk, Architectural styles of cloud computing, and 24 more
+
+### 28. Block Chain Technology — core
+
+32 concepts · 100% from its dominant module or subject · subjects: 23DS8PEBCT
+
+Cryptographic primitives- Hash function, Cryptographic Keys, Ethereum Network, Applications of Cryptographic Hash Functions, Consensus Algorithms, Projects under Hyperledger, Blockchain- Definition, Decentralization, and 24 more
+
+### 29. Introduction to Electronics and Communication — core
+
+31 concepts · 100% from its dominant module or subject · subjects: 25EC1ESIEL
+
+Embedded Systems – Definition, Operational amplifiers - Ideal op-amp, PN junction, Transistor, Binary numbers, Modern communication system scheme, Modulation Schemes, Amplifiers – Definition, and 23 more
+
+### 30. Data Structures — core
+
+31 concepts · 100% from its dominant module or subject · subjects: 23DC3PCDSC
+
+AVL Trees, Singly linked list implementation, tree representation, Queues, array representations of stacks, Data Management concepts, Structures and pointers Dynamic memory allocation, Anderson Freed Second Universities Press 2008 2, and 23 more
+
+### 31. Machine Learning Operations MLOps — core
+
+30 concepts · 100% from its dominant module or subject · subjects: 23DS8PEMLO
+
+MLOps Industrial Revolution The MLOps Toolchain, Steps to get started, Creating and Running Container Edge Devices : Coral, Developing Models (Theory vs, MLOps Hierarchy - Maslow’s hierarchy, Understanding Model Degradation, Case Study 2, Actors in MLOps, and 22 more
 
 ### 32. Machine Learning — core
 
-36 concepts · 100% from its dominant module or subject · subjects: 23DS4PCMLG
+29 concepts · 100% from its dominant module or subject · subjects: 23DS4PCMLG
 
-Bayes Theorem and Concept Learning, Types of Machine Learning, Unsupervised Learning Techniques Clustering – Kmeans, Linear SVM, Voting Classifiers, Appropriate problems for decision tree learning, BENGALURU-19 Autonomous Institute, Bagging and Pasting, and 28 more
+Bayes Theorem and Concept Learning, Linear SVM, Supervised Learning Decision Tree Learning, Unsupervised Learning Techniques Clustering – Kmeans, Voting Classifiers, Types of Machine Learning, Instance Based Learning, Appropriate problems for decision tree learning, and 21 more
 
-### 33. Block Chain Technology — core
+### 33. Environmental Studies — core
 
-36 concepts · 100% from its dominant module or subject · subjects: 23DS8PEBCT
+29 concepts · 100% from its dominant module or subject · subjects: 23DC5HSEVS
 
-Cryptographic primitives- Hash function, Cryptographic Keys, Projects under Hyperledger, Blockchain- Definition, Ethereum Network, Alternative coins- Introduction, Antonopoulos and Dr, Applications of Cryptographic Hash Functions, and 28 more
+Current environmental issues & importance, Introduction and its types, Introduction to Sustainable Information Systems, Sustainability Standards, Water resources – its availability, About Earth i.e Atmosphere, TEXT BOOKS, Acid rain, and 21 more
 
-### 34. Applied Chemistry for Emerging Electronics and — core
+### 34. Mathematical Foundation for Civil, Electrical and — core
 
-35 concepts · 100% from its dominant module or subject · subjects: 25CY1BSCEE
+28 concepts · 100% from its dominant module or subject · subjects: 25MA1BSCEM
 
-Energy – Sources, optical and electrical properties, types of electrodes, Conducting polymers, Sensing Methods, Calorific values, Conversion and Storage Chemical fuel, Corrosion penetration rate (CPR)- definition, and 27 more
+Higher-order derivatives, Trigonometric functions and identities, Operations on matrices and determinants, solvable for p, Applications, Self-Study, BENGALURU-19 Autonomous Institute, Balancing chemical equations, and 20 more
 
-### 35. Applied Chemistry for Smart Systems — core
+### 35. Quantum Machine Learning — core
 
-34 concepts · 100% from its dominant module or subject · subjects: 25CY1BSCCS
+28 concepts · 100% from its dominant module or subject · subjects: 23DS8PEQML
 
-Electrochemistry of corrosion and sensors Smart systems-introduction, difference between organic and inorganic memory devices, Introduction and classification of batteries, Structure-property relationship of polymers, composition of e-waste, Clean energy, Conducting polymers- Introduction, Direct recycling method of lithium-ion batteries, and 26 more
+Quantum Enhanced Machine Learning, History of quantum computation, Tang’s Quantum-Inspired Algorithm for Recommendation Systems, Quantum Finance, Quantum support vector machines in PennyLane, Setting things up for a binary classification problem, Quantum Algorithms, Quantum Feature maps, and 20 more
 
-### 36. Computer Networks — core
+### 36. Theory of Computation — core
 
-34 concepts · 100% from its dominant module or subject · subjects: 23DS4PCCON
+27 concepts · 100% from its dominant module or subject · subjects: 23DC4ESTOC
 
-Network Layer Services, Data Communications, Link Layer Addressing, Standard Client Server Protocols, Transport Layer Protocols, Block Coding, Circuit Switched Networks, Computer Networks Andrew S, and 26 more
+Context Free Grammars, Problems That Computers Cannot Solve, Regular Expressions, Central Concepts of Automata Theory, Definition of the Pushdown Automaton, Ullman, Ambiguity in Grammars and Languages, Applications of Context Free Grammars, and 19 more
 
 ### 37. Responsible AI — core
 
-34 concepts · 100% from its dominant module or subject · subjects: 23DS5PERAI
+27 concepts · 100% from its dominant module or subject · subjects: 23DS5PERAI
 
-Attack models, Responsible AI :Need for ethics in AI, seven essential factors From What to How, Interpretability through simplification and visualization, principles and Recommendations, AI and Workforce, AI for Society and Humanity, AI in HealthCare, and 26 more
+Attack models, Interpretability through simplification and visualization, Responsible AI :Need for ethics in AI, Human-AI Relationship, Responsible Artificial Intelligence, What the near future of AI could be, principles and Recommendations, AI and Workforce, and 19 more
 
-### 38. Quantum Machine Learning — core
+### 38. Building Science and Mechanics — core
 
-34 concepts · 100% from its dominant module or subject · subjects: 23DS8PEQML
+25 concepts · 100% from its dominant module or subject · subjects: 25CV1ESBSM
 
-Tang’s Quantum-Inspired Algorithm for Recommendation Systems, History of quantum computation, Quantum Feature maps, Quantum Finance, Training the model, Algorithms for Classification, Algorithms for Clustering, Algorithms for Linear Algebra, and 26 more
+Green Materials, Basic Materials of Construction, Equilibrium of coplanar forces Free body diagram, Resultant of coplanar forces Concept of idealization, Locating the centroid of rectangle, Applications of Mortar, Burnt Clay bricks, Carbon footprint, and 17 more
 
-### 39. Essentials of Information Technology — core
+### 39. Big Data Analytics — core
 
-33 concepts · 100% from its dominant module or subject · subjects: 25CS1ESEIT
+24 concepts · 100% from its dominant module or subject · subjects: 23DS5PCBDA
 
-Bits and Their Storage, Network Fundamentals, What is HTML?, Operating System Architecture, Software Engineering Methodologies, Algorithm Discovery, Algorithm Representation, Arithmetic/Logic Instructions, and 25 more
+Data Store and Characteristic features, Introduction - Need of Big Data, Designing Data Architecture, HDFS Concepts, Hadoop and its Ecosystem – Zookeeper, Spark basic architecture, Architecture reference model, Big Data Stack, and 16 more
 
-### 40. Mathematical Foundation for Civil, Electrical and — core
+### 40. Time Series Analysis — core
 
-33 concepts · 100% from its dominant module or subject · subjects: 25MA1BSCEM
+24 concepts · 100% from its dominant module or subject · subjects: 23DS5PCTSA
 
-Basic integration, Trigonometric functions and identities, Higher-order derivatives, Operations on matrices and determinants, method of variation of parameters, Affiliated to VTU, BENGALURU-19 Autonomous Institute, Balancing chemical equations, and 25 more
+Expectation and the ensemble, White Noise, Moving Average models, Forecasting Strategies, Time series: Plots, Simple and Weighted Index Numbers, ARIMA Models: Autoregressive Moving Average Models, Autocorrelation and Partial Correlation, and 16 more
 
-### 41. Optimization Techniques for Machine Learning — core
+### 41. Course content
 
-32 concepts · 100% from its dominant module or subject · subjects: 23AI5PEOTM
+23 concepts · 100% from its dominant module or subject · subjects: 25PH1BSPCV
 
-Batch Normalization, Particle Swarm Optimization (PSO) Algorithm, Need for optimization algorithms, Continuous versus Discrete Optimization, Variants of Gradient Descent, Algorithms for Optimization Mykel J, Ant Colonies and Clustering, Ant Colonies and Optimization, and 24 more
+Oscillations Theory of free vibrations, Theory of damped vibrations, Problems. Self-study, Resonance, Theory of forced vibrations, Coupled vibrations, ESR and NMR, Equation of motion-expression for amplitude and Phase, and 15 more
 
-### 42. Big Data Analytics — core
+### 42. Course content
 
-32 concepts · 100% from its dominant module or subject · subjects: 23DS5PCBDA
+23 concepts · 100% from its dominant module or subject · subjects: 25PH2BSPME
 
-Data Store and Characteristic features, Introduction - Need of Big Data, Spark basic architecture, Hadoop and its Ecosystem – Zookeeper, HDFS Concepts, Anatomy of MapReduce Job Run, Architecture reference model, Big Data Stack, and 24 more
+Oscillations Theory of free vibrations, Theory of damped vibrations, Problems. Self-study, Resonance, Theory of forced vibrations, Coupled vibrations, ESR and NMR, Equation of motion-expression for amplitude and phase, and 15 more
 
-### 43. Communication Skills — core
+### 43. Natural Language Processing and Generative AI — core
 
-31 concepts · 100% from its dominant module or subject · subjects: 25MA1AECEN
+23 concepts · 100% from its dominant module or subject · subjects: 23DS6PCNLP
 
-TED Talks, Role Play Exercises Based on Workplace Contexts, Formal Letter writing (Enquiry, Verbal and Non-Verbal, ENGLISH IN DIGITAL WORLD, AI-based grammar and writing tools (e.g, Blog Writing, Chronemics and Barriers, and 23 more
+English Word Classes, Types of language models, What is Natural Language Processing (NLP), Using VAE to generate faces, Parsing, Speech and Language Processing, Ambiguities in NLP, BENGALURU-19 Autonomous Institute, and 15 more
 
-### 44. IDEA Lab (Multidisciplinary) — core
+### 44. Introduction to Artificial Intelligence — core
 
-31 concepts · 100% from its dominant module or subject · subjects: 25ME1AEIDL
+22 concepts · 100% from its dominant module or subject · subjects: 23AI3PCIAI
 
-Working with physics (rigid body, from concept to 3D printed model, motor driver, Drones and UAV Technology Understanding drone mechanics, Assembling and disassembling of drones, Assembly and Testing, Basic Scripting with C# (movement and rotation), Basics of Arduino programming, and 23 more
+Constraint propagation, Logical Agents - Knowledge–based agents, Quantifying Uncertainty - Acting under Uncertainty, Best-first Search, Foundations of Artificial Intelligence, Alpha-Beta Search, Back tracking search for CSPs, Basic Probability Notation, and 14 more
 
-### 45. Soft Skills — core
+### 45. Optimization Techniques for Machine Learning — core
 
-26 concepts · 100% from its dominant module or subject · subjects: 25MA1HSSSK
+22 concepts · 100% from its dominant module or subject · subjects: 23AI5PEOTM
 
-Recognizing and managing emotions, Identifying root causes, Defining personal and professional aspirations, Techniques to influence and convince through logical, Working effectively in diverse teams, Active Listening, BENGALURU-19 Autonomous Institute, Building consistency, and 18 more
+Grid Search, Continuous versus Discrete Optimization, Need for optimization algorithms, Particle Swarm Optimization (PSO) Algorithm, Variants of Gradient Descent: Projected, Ant colony Optimization, Ant Colonies and Clustering, Ant Colonies and Optimization, and 14 more
 
-### 46. Indian Constitution and Engineering Ethics — core
+### 46. Introduction to PYTHON Programming — core
 
-24 concepts · 100% from its dominant module or subject · subjects: 25MA1HSICE
+21 concepts · 100% from its dominant module or subject · subjects: 25CS1ESIPP
 
-Election Commission, Union Executive - President, Ethics & Values, Directive Principles of State Policy (DPSP), Affiliated to VTU 133, BENGALURU-19 Autonomous Institute, Chief Minister, Clash of Ethics, and 16 more
+Dictionary as a set of counters, Getting the length of a string using len, Managing Larger Programs, Character matching in regular expressions, Advanced text parsing Tuples: Immutable, Dictionaries and files, Escape character Files: Persistence, Getting Started, and 13 more
 
-### 47. Programming With R — core
+### 47. Course content
 
-20 concepts · 100% from its dominant module or subject · subjects: 23DS5PCPWR
+19 concepts · 100% from its dominant module or subject · subjects: 23DS4AEDVZ
 
-bar plot, Design an R program to calculate mean, Include operations such as indexing, Module 1 SI no Lab Program No, summarize its contents, BENGALURU-19 Autonomous Institute, Create a data frame from scratch, Install R and RStudio, and 12 more
+About the course, Data Analysis and Visualization Using Python, Jumpstart Tableau, Use different color for each bar. Sample data, Analyze Data to Create Visualizations for BI Systems, BENGALURU-19 Autonomous Institute, Dev Sale: 5.2,19.6, Dimitry Foures, and 11 more
 
-### 48. Innovation and Design Thinking — core
+### 48. Next Gen Databases — core
 
-19 concepts · 100% from its dominant module or subject · subjects: 25ME1AEIDT
+19 concepts · 100% from its dominant module or subject · subjects: 23DS6PCNGD
 
-Creativity and innovation-scope and importance, Prototyping and Testing- virtual, Scope and importance, Skills needed to implement design thinking, Application of Design Thinking in IT, Prototype and Test with examples, conventional and 3D printing, defining the problem, and 11 more
+Introduction and its types, Introduction and its architecture Neo4J: Graphs, features and advantages Redis: Data Structure Server Store, properties and applications, Questions, Hadoop: Open-Source Google Stack, BENGALURU-19 Autonomous Institute, CRUD and Datatypes, and 11 more
 
-### 49. Course content
+### 49. Indian Constitution and Engineering Ethics — core
 
-10 concepts · 100% from its dominant module or subject · subjects: 25CS1ESICP
+18 concepts · 100% from its dominant module or subject · subjects: 25MA1HSICE
 
-Program Design Tools (Algorithms, Basic Data Types in C, C Tokens, Compiling and Executing C Programs, Evaluating Expressions, Introduction to C, Operators in C, Structure of C program, and 2 more
+Constitutional Amendments, Union Executive - President, Ethics & Values, Fundamental Duties, Affiliated to VTU 133, BENGALURU-19 Autonomous Institute, Clash of Ethics, Emergency Provisions, and 10 more
 
 ### 50. Course content
 
-10 concepts · 100% from its dominant module or subject · subjects: 25EC1PSECE
+12 concepts · 100% from its dominant module or subject · subjects: 25MA1BSMCS
 
-Semiconductor Diode & Applications Diode, Application as Voltage Regulator, Half-Wave and Bridge Rectifier, Parameters and Specifications, Peak Inverse Voltage, Shockley’s Equation, Working principle Characteristics, Zener Diode, and 2 more
+Module-1, CO 2, Applications, Self-Study, Balancing chemical equations, Eigenvalues and eigenvectors, Elementary row transformation of a matrix Echelon form, Maxima and minima for a function of two variables, and 4 more
 
-### 51. Course content
+### 51. Innovation and Design Thinking — core
 
-10 concepts · 100% from its dominant module or subject · subjects: 25EE1ESIEE
+12 concepts · 100% from its dominant module or subject · subjects: 25ME1AEIDT
 
-Power Generation, Conventional and non-conventional energy sources, DC circuits, Definition of power grid, Kirchhoff’s laws, Ohm’s law and its limitations, Power and energy, analysis of series, and 2 more
+Creativity and innovation-scope and importance, Scope and importance, Testing, Skills needed to implement design thinking, Application of Design Thinking in IT, Prototype and Test with examples, defining the problem, ideation methods- mind mapping, and 4 more
 
 ### 52. Course content
 
-10 concepts · 100% from its dominant module or subject · subjects: 25PH1BSPCV
+11 concepts · 100% from its dominant module or subject · subjects: 25EC1PSECE
 
-Oscillations Theory of free vibrations, Periodic motion, Resistive forces, Theory of damped vibrations, energy considerations-total energy, equation of a simple harmonic oscillator, equation of motion-expression for decaying amplitude, expressions for period and frequency, and 2 more
+Semiconductor Diode & Applications Diode, Zener Diode, Half-Wave and Bridge Rectifier, Application as Voltage Regulator, Parameters and Specifications, Peak Inverse Voltage, Regulated Power Supply, Shockley’s Equation, and 3 more
 
-### 53. Course content
+### 53. IDEA Lab (Multidisciplinary) — core
 
-10 concepts · 100% from its dominant module or subject · subjects: 25PH2BSPME
+11 concepts · 100% from its dominant module or subject · subjects: 25ME1AEIDL
 
-Oscillations Theory of free vibrations, Periodic motion, Resistive forces, Theory of damped vibrations, energy considerations-total energy, equation of a simple harmonic oscillator, equation of motion-expression for decaying amplitude, expressions for period and frequency, and 2 more
+parameter setting, Assembling and disassembling of drones, Developing simple AR apps using mobile platforms, motor driver, Hands-on Project, Operating 3D printers: machine setup, Post-processing techniques: support removal, VR environments demo, and 3 more
 
 ### 54. Course content
 
-10 concepts · 100% from its dominant module or subject · subjects: 23DS4AEDVZ
+9 concepts · 100% from its dominant module or subject · subjects: 25EE1ESIEE
 
-About the course, Data Analysis and Visualization Using Python, Dimitry Foures, During Cycle 1, Google Data Studio etc, In Cycle 2, Pro Tableau, Python Data Visualization Cookbook Igor Milovanović, and 2 more
+Definition of power grid. DC circuits, Power Generation, Conventional and non-conventional energy sources, Kirchhoff’s laws, Ohm’s law and its limitations, Power and energy, analysis of series, parallel and series- parallel circuits, and 1 more
 
-### 55. Course content
+### 55. Soft Skills — core
 
-10 concepts · 100% from its dominant module or subject · subjects: 23DC5AERMI
+9 concepts · 100% from its dominant module or subject · subjects: 25MA1HSSSK
 
-Research Methodology, Criteria of Good Research, Objectives of Research, Research Approaches, Research Process, Research and scientific method, Research methods vs Methodology, Selecting the problem, and 2 more
+Active Listening, creating SMART goals, relationship management, analysing options, differentiating between the two, fostering trust, peer feedback, questioning techniques, and 1 more
 
 ### 56. Course content
-
-10 concepts · 100% from its dominant module or subject · subjects: 23DC6PCSEA
-
-Introduction - Software metrics, Agile Development Models, Agile vs, Comparison of Different Life Cycle Models, Essential Ideas Behind Agile Models, Other Models, Overview of Software Development Projects, Rapid Application Development, and 2 more
-
-### 57. Course content
-
-9 concepts · 100% from its dominant module or subject · subjects: 25CS1PSSPC
-
-Console I/O Algorithm and Flowchart, C Is a Middle-Level Language, C Is a Programmer's Language, C Is a Structured Language, C's Memory Map, Compilers Vs, Compiling a C Program, Modifying the Basic Types, and 1 more
-
-### 58. Course content
-
-9 concepts · 100% from its dominant module or subject · subjects: 25CV1PSENM
-
-Coplanar force system, Classification of force system, Composition and resolution of forces, Couple and Characteristics of couple, Free body diagrams, Numerical Examples, Principle of transmissibility of a force, Resultant of Forces Basic dimensions and units, and 1 more
-
-### 59. Course content
-
-9 concepts · 100% from its dominant module or subject · subjects: 25MA1BSMCS
-
-students will be able to, Balancing chemical equations, CO 1, CO 2, Eigenvalues and eigenvectors, Operations on matrices and determinants, Traffic flow, approximate solution by Gauss-Seidel method, and 1 more
-
-### 60. Course content
-
-9 concepts · 100% from its dominant module or subject · subjects: 25MA1HSBAK
-
-Necessity of learning a local language, Easy learning of a Kannada Language, Hints for correct and polite conservation, Interrogative words, Kannada Language Script, Key to Transcription, Listening and Speaking Activities, Methods to learn the Kannada language, and 1 more
-
-### 61. Course content
-
-9 concepts · 100% from its dominant module or subject · subjects: 25ME1ESCED
-
-Engineering Visualization, BIS Conventions, Introduction to CAD software, Orthographic Projections Introduction, Planes of projection, Principles of Engineering Graphics and their significance, line conventions, material conventions, and 1 more
-
-### 62. Course content
-
-9 concepts · 100% from its dominant module or subject · subjects: 25PH1BSPCS
-
-Definition of phase velocity and group velocity, Born Interpretation, Probability density and normalization of wave function, Relation between group velocity and phase velocity, Wave function-properties, expectation value, phase velocity and velocity of light (qualitative), physical significance, and 1 more
-
-### 63. Course content
-
-9 concepts · 100% from its dominant module or subject · subjects: 25PH1BSPEC
-
-Definition of phase velocity and group velocity, Born Interpretation, Probability density and normalization of wave function, Relation between group velocity and phase velocity, Wave function-properties, expectation value, phase velocity and velocity of light (qualitative), physical significance, and 1 more
-
-### 64. Course content
-
-9 concepts · 100% from its dominant module or subject · subjects: 25PH1BSPEE
-
-Definition of phase velocity and group velocity, Born Interpretation, Probability density and normalization of wave function, Relation between group velocity and phase velocity, Wave function-properties, expectation value, phase velocity and velocity of light (qualitative), physical significance, and 1 more
-
-### 65. Course content
-
-8 concepts · 100% from its dominant module or subject · subjects: 25CH2PSCHE
-
-Chemical Engineering in Everyday life, Emerging Technologies to implement sustainable development goals, History of Chemical Engineering, Major Chemical Engineering Contributions to Society, Significance of chemical engineering in food, Sustainable development framework, United Nations SDGs, energy and environment
-
-### 66. Course content
-
-8 concepts · 100% from its dominant module or subject · subjects: 25ME2PSEME
-
-Energy Sources and Power Plants, Classification of energy sources, Construction and working of Hydel power plant, Hydraulic turbines Classification of Hydraulic turbines, Hydrogen as fuel and list of applications, Solar power plant (Helio-thermal process, Wind power plant, flat and parabolic collectors)
-
-### 67. Course content
-
-6 concepts · 100% from its dominant module or subject · subjects: 25BT1PSEBB
-
-Proteins (examples of enzymes, Structure and types of DNA & RNA, regulatory proteins, structural proteins, transport proteins, vitamins and enzymes
-
-### 68. Course content
 
 6 concepts · 100% from its dominant module or subject · subjects: 25ME1ESIME
 
 Energy Sources and Power Plants, Construction and working of Hydel power plant, Introduction and application of energy sources, Solar power plant (Helio-thermal process, Wind power plant, flat and parabolic collectors)
 
-### 69. Course content
+### 57. Course content
+
+6 concepts · 100% from its dominant module or subject · subjects: 25ME2PSEME
+
+Energy Sources and Power Plants, Classification of energy sources, Construction and working of Hydel power plant, Solar power plant (Helio-thermal process, Wind power plant, flat and parabolic collectors)
+
+### 58. Course content
+
+6 concepts · 100% from its dominant module or subject · subjects: 23DC5AERMI
+
+Research Methodology, Objectives of Research, Research Approaches, Research methods vs Methodology, Significance of Research, Types of Research
+
+### 59. Course content
 
 6 concepts · 100% from its dominant module or subject · subjects: 23AI6PEAVR
 
-Introduction to Augmented Reality - Part 1, AR Scenarios, Applications of AR, Calibration and Registration, Coordinate Systems, History of AR
+Introduction to Augmented Reality - Part 1, Calibration and Registration, AR Scenarios, Applications of AR, Coordinate Systems, History of AR
 
-### 70. Course content
+### 60. Course content
 
-4 concepts · 100% from its dominant module or subject · subjects: 26IM2PSEIE
+5 concepts · 100% from its dominant module or subject · subjects: 25BT1PSEBB
 
-Historical development and growth of industrial engineering, key contributors and innovators in the field, major tools, meaning and scope of industrial engineering
+Central dogma of Biology (DNA to RNA to Protein), Biomolecules of life - Carbohydrates (examples of Mono, Proteins (examples of enzymes, structural proteins, transport proteins
 
-### 71. Course content
+### 61. Course content
 
-4 concepts · 100% from its dominant module or subject · subjects: 22CS3AEFWD
+5 concepts · 100% from its dominant module or subject · subjects: 25CS1ESICP
 
-integrate with databases and external services, Node JS, Under this project work, during Class/Lab hours as per the allotment
+Introduction to C Basic Organization of a Computer, Introduction to C, Program Design Tools (Algorithms, Structure of C program, Writing the first C Program
 
-### 72. Course content
+### 62. Course content
 
-4 concepts · 100% from its dominant module or subject · subjects: 23AI6AEOOJ
+5 concepts · 100% from its dominant module or subject · subjects: 25CS1PSSPC
 
-Account no, Account holder name, Address and Balance amount, deposit an amount
+Console I/O Algorithm and Flowchart, C Is a Middle-Level Language, C Is a Programmer's Language, C Is a Structured Language, Compilers Vs
 
-### 73. Course content
+### 63. Course content
+
+5 concepts · 100% from its dominant module or subject · subjects: 25CV1PSENM
+
+Coplanar force system, Classification of force system, Composition and resolution of forces, Principle of transmissibility of a force, Resultant of Forces Basic dimensions and units
+
+### 64. Course content
+
+5 concepts · 100% from its dominant module or subject · subjects: 25MA1HSBAK
+
+Easy learning of a Kannada Language, Hints for correct and polite conservation, Kannada Language Script, Key to Transcription, Listening and Speaking Activities
+
+### 65. Course content
+
+5 concepts · 100% from its dominant module or subject · subjects: 25ME1ESCED
+
+Principles of Engineering Graphics and their significance, BIS Conventions, Introduction to CAD software, line conventions, material conventions
+
+### 66. Course content
+
+5 concepts · 100% from its dominant module or subject · subjects: 25CH2PSCHE
+
+History of Chemical Engineering, Major Chemical Engineering Contributions to Society, Significance of chemical engineering in food, Sustainable development framework, energy and environment
+
+### 67. Course content
+
+5 concepts · 100% from its dominant module or subject · subjects: 26IM2PSEIE
+
+key contributors and innovators in the field, Employment opportunities and career pathways in industrial engineering, emerging trends and future prospects of the profession, major tools, meaning and scope of industrial engineering
+
+### 68. Course content
+
+5 concepts · 100% from its dominant module or subject · subjects: 23DC6PCSEA
+
+Introduction - Software metrics, Agile Development Models: Essential Ideas Behind Agile Models, Overview of Software Development Projects, Rapid Application Development, Waterfall Model and its Extensions
+
+### 69. Course content
 
 4 concepts · 100% from its dominant module or subject · subjects: 23DC7BSBIO
 
 Different Types of Optimization, Genetic Algorithms, Hill Climbing, Mathematical Models of Genetic Algorithms
+
+### 70. Course content
+
+3 concepts · 100% from its dominant module or subject · subjects: 25PH1BSPCS
+
+Problems. Self-study, Ehrenfest theorem, Quantum dots
+
+### 71. Course content
+
+3 concepts · 100% from its dominant module or subject · subjects: 25PH1BSPEC
+
+Problems. Self-study, Ehrenfest theorem, Quantum dots
+
+### 72. Course content
+
+3 concepts · 100% from its dominant module or subject · subjects: 25PH1BSPEE
+
+Problems. Self-study, Ehrenfest theorem, Quantum dots
+
+### 73. Course content
+
+3 concepts · 100% from its dominant module or subject · subjects: 22CS3AEFWD
+
+integrate with databases and external services, Node JS, Under this project work
 
 ### 74. Course content
 
@@ -454,24 +454,30 @@ Different Types of Optimization, Genetic Algorithms, Hill Climbing, Mathematical
 
 Add attributes to nodes (e.g, customer purchase history) and edges (e.g, frequency of interaction)
 
-### 75. Unit 1
+### 75. Course content
+
+3 concepts · 100% from its dominant module or subject · subjects: 23AI6AEOOJ
+
+Account holder name, Address and Balance amount, deposit an amount
+
+### 76. Unit 1
 
 1 concepts · 100% from its dominant module or subject · subjects: 25MA1HSSAK
 
 Unit 1
 
-### 76. Course content
+### 77. Course content
 
 1 concepts · 100% from its dominant module or subject · subjects: 23DS6AECPG
 
-Programming Fundamentals
+Course content
 
 ## Do the clusters make sense?
 
-- **Alignment with the syllabus.** 76 of 76 communities are at least 60% one module or subject, which is what you would expect if the hand-written relations follow the teaching order.
+- **Alignment with the syllabus.** 77 of 77 communities are at least 60% one module or subject, which is what you would expect if the hand-written relations follow the teaching order.
 - **Communities spanning subjects:** 0. None, so every cluster sits inside one subject.
 - **Single-concept communities:** 2. Each is a concept with no relations recorded yet; add edges or remove it.
 
 Re-run with `--resolution=0.8` for fewer, larger communities or `--resolution=1.4` for more, smaller ones, and `--seed=` to confirm the grouping is stable.
 
-Full assignment for all 2033 concepts: `data/processed/communities.csv`.
+Full assignment for all 1788 concepts: `data/processed/communities.csv`.

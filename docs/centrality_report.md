@@ -1,6 +1,6 @@
 # Concept centrality — D12
 
-Graph: 2033 concepts, 1957 relations, built by `scripts/build_concept_graph.py`.
+Graph: 1788 concepts, 1711 relations, built by `scripts/build_concept_graph.py`.
 Measures are Freeman's degree and betweenness centrality, both normalised, computed with NetworkX on the directed graph.
 
 - **prerequisites** — concepts that must come first (in-degree)
@@ -13,16 +13,16 @@ These carry the most traffic between topics. Skipping one blocks the largest num
 
 | Rank | Concept | Subject | Module | Betweenness | Leads to |
 |---|---|---|---|---|---|
-| 1 | Addition and Subtraction of Signed Numbers | 23DC3ESCOA | 23DC3ESCOA-M4 | 0.0000 | 10 |
-| 2 | Algebraic and transcendental functions | 25MA2BSCEM | 25MA2BSCEM-M4 | 0.0000 | 10 |
-| 3 | Algebraic and transcendental functions | 25MA2BSMCS | 25MA2BSMCS-M4 | 0.0000 | 10 |
-| 4 | Application Paradigms | 23DS6PCCCT | 23DS6PCCCT-M2 | 0.0000 | 10 |
-| 5 | Binary operations | 25MA2BSMCS | 25MA2BSMCS-M2 | 0.0000 | 10 |
-| 6 | CPU Scheduling- Basic concepts | 23DC4PCOPS | 23DC4PCOPS-M3 | 0.0000 | 10 |
-| 7 | Calorific values | 25CY2BSCCV | 25CY2BSCCV-M2 | 0.0000 | 10 |
-| 8 | Context Free Grammars | 23DC4ESTOC | 23DC4ESTOC-M3 | 0.0000 | 10 |
-| 9 | Cryptographic primitives- Hash function | 23DS8PEBCT | 23DS8PEBCT-M2 | 0.0000 | 10 |
-| 10 | Data Store and Characteristic features | 23DS5PCBDA | 23DS5PCBDA-M2 | 0.0000 | 10 |
+| 1 | Overview of Physical Storage Media | 23DC3PCDBM | 23DC3PCDBM-M5 | 0.0000 | 9 |
+| 2 | bar plot | 23DS5PCPWR | 23DS5PCPWR-M5 | 0.0000 | 8 |
+| 3 | Introduction to Transaction Processing | 23DC3PCDBM | 23DC3PCDBM-M4 | 0.0000 | 5 |
+| 4 | perform some basic cleaning (such as removing NA values) | 23DS5PCPWR | 23DS5PCPWR-M4 | 0.0000 | 2 |
+| 5 | Cloud security risks | 23DS6PCCCT | 23DS6PCCCT-M5 | 0.0000 | 9 |
+| 6 | Project Organization | 23AI7PCRPA | 23AI7PCRPA-M5 | 0.0000 | 9 |
+| 7 | Machine Learning Foundations | 25CS1ETIAA | 25CS1ETIAA-M4 | 0.0000 | 8 |
+| 8 | Algebraic and transcendental functions | 25MA2BSCEM | 25MA2BSCEM-M4 | 0.0000 | 6 |
+| 9 | Finding and attaching windows | 23AI7PCRPA | 23AI7PCRPA-M3 | 0.0000 | 6 |
+| 10 | Principles of Public-Key Cryptosystems – Public-Key Cryptosystems | 23DS5PECNS | 23DS5PECNS-M3 | 0.0000 | 6 |
 
 ## Top 20 by degree centrality
 
@@ -30,26 +30,26 @@ Degree centrality counts direct connections, so this is a measure of how densely
 
 | Concept | Subject | Prerequisites | Leads to | Degree |
 |---|---|---|---|---|
-| Addition and Subtraction of Signed Numbers | 23DC3ESCOA | 1 | 10 | 0.0054 |
-| Algebraic and transcendental functions | 25MA2BSCEM | 1 | 10 | 0.0054 |
-| Algebraic and transcendental functions | 25MA2BSMCS | 1 | 10 | 0.0054 |
-| Application Paradigms | 23DS6PCCCT | 1 | 10 | 0.0054 |
-| Binary operations | 25MA2BSMCS | 1 | 10 | 0.0054 |
-| CPU Scheduling- Basic concepts | 23DC4PCOPS | 1 | 10 | 0.0054 |
-| Calorific values | 25CY2BSCCV | 1 | 10 | 0.0054 |
-| Context Free Grammars | 23DC4ESTOC | 1 | 10 | 0.0054 |
-| Cryptographic primitives- Hash function | 23DS8PEBCT | 1 | 10 | 0.0054 |
-| Data Store and Characteristic features | 23DS5PCBDA | 1 | 10 | 0.0054 |
-| Designing a Document Editor- Design Problems | 23AI8PEDPT | 1 | 10 | 0.0054 |
-| Dictionary as a set of counters | 25CS1ESIPP | 1 | 10 | 0.0054 |
-| Embedded Computing Basics - Microcontrollers | 23DS5PEIOT | 1 | 10 | 0.0054 |
-| English Word Classes | 23DS6PCNLP | 1 | 10 | 0.0054 |
-| Entity types | 23DC3PCDBM | 1 | 10 | 0.0054 |
-| Erosion / Dilation | 23AI6PEVAL | 1 | 10 | 0.0054 |
-| Generation of sinusoidal voltage | 25EE1PSBEE | 1 | 10 | 0.0054 |
-| Generation of three-phase system | 25EE1PSBEE | 1 | 10 | 0.0054 |
-| Green Buildings- Features | 25CV1ESBSM | 1 | 10 | 0.0054 |
-| Hough Transforms | 23AI6PEVAL | 1 | 10 | 0.0054 |
+| Cloud security risks | 23DS6PCCCT | 1 | 9 | 0.0056 |
+| Overview of Physical Storage Media | 23DC3PCDBM | 1 | 9 | 0.0056 |
+| Project Organization | 23AI7PCRPA | 1 | 9 | 0.0056 |
+| About the course | 23DS4AEDVZ | 0 | 9 | 0.0050 |
+| Higher-order derivatives | 25MA1BSCEM | 1 | 8 | 0.0050 |
+| Machine Learning Foundations | 25CS1ETIAA | 1 | 8 | 0.0050 |
+| Oscillations Theory of free vibrations | 25PH1BSPCV | 0 | 9 | 0.0050 |
+| Oscillations Theory of free vibrations | 25PH2BSPME | 0 | 9 | 0.0050 |
+| bar plot | 23DS5PCPWR | 1 | 8 | 0.0050 |
+| Algebraic and transcendental functions | 25MA2BSMCS | 1 | 7 | 0.0045 |
+| Calorific values | 25CY2BSCCV | 1 | 7 | 0.0045 |
+| Electrochemistry | 25CY1BSCCS | 0 | 8 | 0.0045 |
+| Energy Storage Devices | 25CY1BSCEE | 1 | 7 | 0.0045 |
+| Green Materials | 25CV1ESBSM | 1 | 7 | 0.0045 |
+| Speaking: Role Play Exercises Based on Workplace Contexts | 25MA1AECEN | 1 | 7 | 0.0045 |
+| Trigonometric functions and identities | 25MA1BSCEM | 1 | 7 | 0.0045 |
+| vectors and its operations | 25MA2BSCEM | 1 | 7 | 0.0045 |
+| AVL Trees | 23DC3PCDSC | 1 | 6 | 0.0039 |
+| Algebraic and transcendental functions | 25MA2BSCEM | 1 | 6 | 0.0039 |
+| Binary operations | 25MA2BSMCS | 1 | 6 | 0.0039 |
 
 ## Starting points
 
@@ -57,16 +57,16 @@ Concepts with no prerequisites, ranked by how much follows from them. These are 
 
 | Concept | Subject | Module | Leads to |
 |---|---|---|---|
-| Bits and Their Storage | 25CS1ESEIT | 25CS1ESEIT-M1 | 10 |
-| Cloud Infrastructure | 23DS6PCCCT | 23DS6PCCCT-M1 | 10 |
-| Computer Security Concepts | 23DS5PECNS | 23DS5PECNS-M1 | 10 |
-| DC circuits | 25EE1PSBEE | 25EE1PSBEE-M1 | 10 |
-| Definite and indefinite integrals of single-variable functions | 25MA2BSCEM | 25MA2BSCEM-M1 | 10 |
-| Definite and indefinite integrals of single-variable functions | 25MA2BSMCS | 25MA2BSMCS-M1 | 10 |
-| Definition and Characteristics of IoT | 23DS5PEIOT | 23DS5PEIOT-M1 | 10 |
-| Definition of AI | 25CS1ETIAA | 25CS1ETIAA-M1 | 10 |
-| Electrochemistry of corrosion and sensors Smart systems-introduction | 25CY1BSCCS | 25CY1BSCCS-M1 | 10 |
-| Foundations of Artificial Intelligence | 23AI3PCIAI | 23AI3PCIAI-M1 | 10 |
+| About the course | 23DS4AEDVZ | 23DS4AEDVZ-M1 | 9 |
+| Oscillations Theory of free vibrations | 25PH1BSPCV | 25PH1BSPCV-M1 | 9 |
+| Oscillations Theory of free vibrations | 25PH2BSPME | 25PH2BSPME-M1 | 9 |
+| Electrochemistry | 25CY1BSCCS | 25CY1BSCCS-M1 | 8 |
+| DC circuits | 25EE1PSBEE | 25EE1PSBEE-M1 | 7 |
+| Describing Data science | 23DS3PCFDS | 23DS3PCFDS-M1 | 7 |
+| Basic Materials of Construction | 25CV1ESBSM | 25CV1ESBSM-M1 | 6 |
+| Bits and Their Storage | 25CS1ESEIT | 25CS1ESEIT-M1 | 6 |
+| Classes of Computers | 23DC3ESCOA | 23DC3ESCOA-M1 | 6 |
+| Corrosion | 25CY2BSCCV | 25CY2BSCCV-M1 | 6 |
 
 ## Links that cross subjects
 
@@ -74,4 +74,4 @@ Concepts with no prerequisites, ranked by how much follows from them. These are 
 
 _None._
 
-Full table for all 2033 concepts: `data/processed/centrality.csv`.
+Full table for all 1788 concepts: `data/processed/centrality.csv`.

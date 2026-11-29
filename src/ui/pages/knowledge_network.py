@@ -26,6 +26,7 @@ LOCATIONS_CACHE = ROOT / "data" / "processed" / "concept_locations.json"
 
 EVERYTHING = "All subjects"
 ALL_MODULES = "All modules"
+ALL_YEARS = "All years"
 
 ASSETS = Path(__file__).resolve().parents[1] / "assets"
 # Mirrored from mindmap.js so the legend beside the canvas shows the same
@@ -147,6 +148,22 @@ def load_descriptions():
 
 
 @st.cache_data(show_spinner=False)
+def subject_years():
+    """{'23DC3PCDBM': 'Year 2'} - which year each subject is taught in."""
+    out = {}
+    path = ROOT / "data" / "processed" / "curriculum.json"
+    try:
+        curriculum = json.loads(path.read_text())
+    except Exception:
+        return out
+    for year in curriculum.get("years", []):
+        for sem in year.get("semesters", []):
+            for subject in sem.get("subjects", []):
+                out[subject.get("code")] = year.get("year", "")
+    return out
+
+
+@st.cache_data(show_spinner=False)
 def curriculum_names():
     """{'AI201': 'Artificial Intelligence'}, {'AI201-M1': 'Introduction to AI'}."""
     subjects, modules = {}, {}
@@ -173,8 +190,19 @@ def _chains(graph, members):
     other links are still listed in the concept's card.
     """
     inside = set(members)
-    indegree = {n: sum(1 for s in graph.predecessors(n) if s in inside) for n in inside}
-    roots = [n for n in inside if indegree[n] == 0]
+
+    def children(nid):
+        # Only prerequisite edges nest. A related-to edge means two topics are
+        # taught together, so making one the parent of the other would invent a
+        # hierarchy the syllabus does not state.
+        return [t for t in graph.successors(nid)
+                if t in inside and graph.edges[nid, t].get("relation") == "prerequisite"]
+
+    parents = {n: 0 for n in inside}
+    for n in inside:
+        for t in children(n):
+            parents[t] += 1
+    roots = [n for n in inside if parents[n] == 0]
     if not roots:                      # a cycle with no way in
         roots = [sorted(inside)[0]]
 
@@ -183,8 +211,8 @@ def _chains(graph, members):
     def grow(nid):
         seen.add(nid)
         node = {"id": nid, "label": graph.nodes[nid]["label"], "children": []}
-        for child in sorted(graph.successors(nid), key=lambda n: graph.nodes[n]["label"]):
-            if child in inside and child not in seen:
+        for child in sorted(children(nid), key=lambda n: graph.nodes[n]["label"]):
+            if child not in seen:
                 node["children"].append(grow(child))
         return node
 
@@ -203,7 +231,7 @@ def _group(graph, key):
     return out
 
 
-def build_tree(graph, subject_names, module_names, chosen, module_choice):
+def build_tree(graph, subject_names, module_names, chosen, module_choice, centre="AI & DS"):
     """One centre with branches - never one flat level.
 
     All subjects  centre = the programme, branches = subjects, then modules.
@@ -224,7 +252,7 @@ def build_tree(graph, subject_names, module_names, chosen, module_choice):
                 "label": subject_names.get(code, code) or code,
                 "children": [as_module(m, ns) for m, ns in sorted(modules.items())],
             })
-        return {"id": "centre", "label": "AI & DS", "children": branches}
+        return {"id": "centre", "label": centre, "children": branches}
 
     if module_choice in (None, ALL_MODULES):
         modules = _group(graph, "module_id")
@@ -317,21 +345,36 @@ def show_knowledge_network():
     graph = bundle["graph"]
     subject_names, module_names = curriculum_names()
 
+    years = subject_years()
+    on_offer = {d["subject_code"] for _, d in graph.nodes(data=True) if d["subject_code"]}
+    year_options = [ALL_YEARS] + sorted({years.get(c) for c in on_offer if years.get(c)})
+
+    # Three boxes, narrowing left to right: a year, then one of its subjects,
+    # then one of that subject's modules. Fifty subjects in a single list is
+    # not something anyone can search by eye.
+    year_col, subject_col, module_col = st.columns([1, 2, 2])
+    with year_col:
+        year = st.selectbox("Year", year_options, key="network_year")
+
+    if year != ALL_YEARS:
+        keep = [n for n, d in graph.nodes(data=True) if years.get(d["subject_code"]) == year]
+        graph = graph.subgraph(keep).copy()
+
     codes = sorted({d["subject_code"] for _, d in graph.nodes(data=True) if d["subject_code"]})
     options = codes + [EVERYTHING]
     picked_elsewhere = (st.session_state.get("selection") or {}).get("subject_code")
     default = options.index(picked_elsewhere) if picked_elsewhere in options else 0
 
-    left, right = st.columns(2)
-    with left:
+    with subject_col:
         chosen = st.selectbox(
             "Subject",
             options,
             index=default,
             format_func=lambda c: EVERYTHING if c == EVERYTHING else f"{subject_names.get(c, c)} ({c})",
-            key="network_subject",
+            key=f"network_subject|{year}",
         )
 
+    right = module_col
     module_choice = ALL_MODULES
     if chosen != EVERYTHING:
         keep = [n for n, d in graph.nodes(data=True) if d["subject_code"] == chosen]
@@ -359,7 +402,8 @@ def show_knowledge_network():
         st.session_state["network_bridges"] = []
         return
 
-    tree = build_tree(graph, subject_names, module_names, chosen, module_choice)
+    tree = build_tree(graph, subject_names, module_names, chosen, module_choice,
+                      centre=(year if year != ALL_YEARS else "AI & DS"))
     st.session_state["network_legend"] = branch_labels(tree)
 
     # D15: what the side panels show. The table ranks what is on screen by how

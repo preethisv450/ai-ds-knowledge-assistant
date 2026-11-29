@@ -165,18 +165,57 @@ def unit_title(block, n):
     return head[:70] if ok else f"Unit {n}"
 
 
-def topics_of(block, limit=16):
-    """The comma- and semicolon-separated phrases inside a unit block."""
-    text = re.sub(r"\s{2,}", " ", " ".join(block))
-    parts = re.split(r"[,;.]\s+|:\s+", text)
+# A syllabus unit is written as "Heading: item, item, item. Next Heading: ...".
+# That colon is the only structure in the document, and it is what turns a flat
+# list of phrases into a module with topics and subtopics under them.
+# A heading may follow a full stop, a comma or a semicolon: syllabi punctuate
+# "Arrays: representation, Operations on arrays, Stacks: push, pop" freely, and
+# insisting on a full stop loses most of the inner headings.
+SECTION = re.compile(r"(?:(?<=[.,;])\s+|^)([A-Z][A-Za-z0-9&/()'\-\. ]{2,55}?)\s*:\s+")
+MAX_SECTIONS = 8
+MAX_ITEMS = 6
+
+
+def _phrases(text, limit):
     out = []
-    for p in parts:
+    for p in re.split(r"[,;]\s+|\.\s+", text):
         p = p.strip(" ,.;:-–")
         if 3 <= len(p) <= 70 and any(ch.isalpha() for ch in p) and not p.isdigit():
             out.append(p)
         if len(out) >= limit:
             break
     return out
+
+
+def sections_of(block):
+    """A unit's headings with the subtopics listed under each one."""
+    text = re.sub(r"\s{2,}", " ", " ".join(block)).strip()
+    cuts = [(m.start(), m.end(), m.group(1).strip(" .")) for m in SECTION.finditer(text)]
+    out = []
+    if not cuts:
+        # No headings in this unit: its phrases are the topics, with no depth.
+        items = _phrases(text, MAX_SECTIONS * 2)
+        return [{"heading": "", "items": items}] if items else []
+    for i, (begin, after, head) in enumerate(cuts):
+        stop = cuts[i + 1][0] if i + 1 < len(cuts) else len(text)
+        if len(head.split()) > 9:
+            continue
+        out.append({"heading": head, "items": _phrases(text[after:stop], MAX_ITEMS)})
+        if len(out) >= MAX_SECTIONS:
+            break
+    return out
+
+
+def topics_of(block, limit=16):
+    """The unit's phrases, flattened. Kept for anything that reads `topics`."""
+    out = []
+    for section in sections_of(block):
+        if section["heading"]:
+            out.append(section["heading"])
+        out.extend(section["items"])
+        if len(out) >= limit:
+            break
+    return out[:limit]
 
 
 def existing_subjects(exclude_file):
@@ -221,6 +260,7 @@ def build(pdf_path):
         for i, title in enumerate(titles, start=1):
             module = {"id": module_id_for(c["code"], i), "title": title}
             if i <= len(blocks):
+                module["sections"] = sections_of(blocks[i - 1])
                 module["topics"] = topics_of(blocks[i - 1])
             modules.append(module)
         if c["semester"] is None:
