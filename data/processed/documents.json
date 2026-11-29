@@ -216,5 +216,115 @@
         58
       ]
     }
+  },
+  {
+    "file": "ADS301_Unit1_Part1.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DS3PCFDS",
+    "modules": {
+      "23DS3PCFDS-M1": [
+        1,
+        41
+      ]
+    }
+  },
+  {
+    "file": "ADS301_Unit1_Part2.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DS3PCFDS",
+    "modules": {
+      "23DS3PCFDS-M1": [
+        1,
+        53
+      ]
+    }
+  },
+  {
+    "file": "ADS301_Module2_Statistics_Probability.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DS3PCFDS",
+    "modules": {
+      "23DS3PCFDS-M2": [
+        1,
+        174
+      ]
+    }
+  },
+  {
+    "file": "ADS301_Module2_Part1_Sampling.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DS3PCFDS",
+    "modules": {
+      "23DS3PCFDS-M2": [
+        1,
+        39
+      ]
+    }
+  },
+  {
+    "file": "ADS301_Module2_Lecture06_Continuous_RV.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DS3PCFDS",
+    "modules": {
+      "23DS3PCFDS-M2": [
+        1,
+        49
+      ]
+    }
+  },
+  {
+    "file": "ADS301_Module2_Probability_Problems.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DS3PCFDS",
+    "modules": {
+      "23DS3PCFDS-M2": [
+        1,
+        34
+      ]
+    }
+  },
+  {
+    "file": "DLC302_Module3_Computer_Structure.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DC3ESCOA",
+    "modules": {
+      "23DC3ESCOA-M1": [
+        1,
+        110
+      ]
+    }
+  },
+  {
+    "file": "DBM303_Module1_Intro_Database_Systems.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DC3PCDBM",
+    "modules": {
+      "23DC3PCDBM-M1": [
+        1,
+        80
+      ]
+    }
+  },
+  {
+    "file": "DBM303_Module1_SQL.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DC3PCDBM",
+    "modules": {
+      "23DC3PCDBM-M1": [
+        1,
+        274
+      ]
+    }
+  },
+  {
+    "file": "DBM303_Module2_ER_Diagram.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DC3PCDBM",
+    "modules": {
+      "23DC3PCDBM-M2": [
+        1,
+        97
+      ]
+    }
   }
 ]

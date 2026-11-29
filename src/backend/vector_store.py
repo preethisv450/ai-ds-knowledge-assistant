@@ -55,9 +55,9 @@ def save_index(index, chunks, index_dir=INDEX_DIR):
     d = Path(index_dir)
     d.mkdir(parents=True, exist_ok=True)
     faiss.write_index(index, str(d / INDEX_FILE))
-    (d / CHUNKS_FILE).write_text(json.dumps(chunks, ensure_ascii=False))
+    (d / CHUNKS_FILE).write_text(json.dumps(chunks, ensure_ascii=False), encoding="utf-8")
     (d / META_FILE).write_text(json.dumps(
-        {"model": EMBEDDING_MODEL, "dim": index.d, "count": index.ntotal}))
+        {"model": EMBEDDING_MODEL, "dim": index.d, "count": index.ntotal}), encoding="utf-8")
 
 
 def load_index(index_dir=INDEX_DIR):
@@ -66,8 +66,8 @@ def load_index(index_dir=INDEX_DIR):
     if not (d / INDEX_FILE).exists():
         raise FileNotFoundError(f"No index in {d}. Run: python scripts/build_index.py")
     index = faiss.read_index(str(d / INDEX_FILE))
-    chunks = json.loads((d / CHUNKS_FILE).read_text())
-    meta = json.loads((d / META_FILE).read_text())
+    chunks = json.loads((d / CHUNKS_FILE).read_text(encoding="utf-8"))
+    meta = json.loads((d / META_FILE).read_text(encoding="utf-8"))
     if meta["model"] != EMBEDDING_MODEL:
         raise RuntimeError(f"Index was built with {meta['model']} but config uses {EMBEDDING_MODEL}. Rebuild it.")
     if index.ntotal != len(chunks):
