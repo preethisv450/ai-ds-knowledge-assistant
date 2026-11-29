@@ -1,10 +1,13 @@
-"""Seed concepts.csv and relations.csv from the topics in curriculum.json.
+"""Seed concepts.csv and relations.csv from the headings in curriculum.json.
 
-Each unit's topic list becomes a few concepts, and the syllabus order becomes
-the prerequisite edges: within a unit the first topic leads to the others, and
-each unit leads into the next. The result is a starting graph grounded in the
-real syllabus, meant to be corrected by hand and checked by a teacher, not a
-finished claim about the curriculum.
+A syllabus unit reads "Heading: item, item, item. Next Heading: ...", so each
+unit already has two levels in it. The importer records them as `sections`, and
+this turns them into concepts: a heading becomes a topic, the phrases under it
+become its subtopics, and the units of a subject are chained in syllabus order.
+
+The result is a starting graph grounded in the real syllabus, meant to be
+corrected by hand and checked by a teacher, not a finished claim about the
+curriculum.
 
     python scripts/concepts_from_curriculum.py            preview
     python scripts/concepts_from_curriculum.py --write    save the two CSV files
@@ -21,22 +24,26 @@ from src.data.schema import iter_subjects
 
 ROOT = Path(__file__).resolve().parents[1]
 CURRICULUM = ROOT / "data" / "processed" / "curriculum.json"
+NOTE_OUTLINES = ROOT / "data" / "processed" / "note_outlines.json"
 CONCEPTS = ROOT / "data" / "concepts" / "concepts.csv"
 RELATIONS = ROOT / "data" / "concepts" / "relations.csv"
-PER_MODULE = 10
+
+MAX_TOPICS = 6          # headings kept per module
+MAX_SUBTOPICS = 5       # subtopics kept under each heading
+
 # Headings and filler that are not concepts in their own right.
 FILLER = {
     "introduction", "an example", "overview", "background", "definitions",
     "definition", "general", "basic concept", "basic concepts", "basics",
-    "some fundamental concepts", "unit", "course content", "etc",
-    "operations", "concepts",
+    "some fundamental concepts", "unit", "module", "course content", "etc",
+    "operations", "concepts", "topics", "contents",
 }
 # Lines that leak in from the page footer or the prescribed-textbook table.
 NOISE = re.compile(
     r"prescribed text|book title|publisher|edition|college of engineering|b\.m\.s"
     r"|course title|course code|contact hours|total credits|l-t-p|semester [ivx]+"
     r"|^\d+\s*hours|^\d-\d-\d", re.I)
-# A fragment that starts with one of these is the tail of the previous phrase.
+# A fragment starting with one of these is the tail of the previous phrase.
 LEAD = re.compile(r"^(and|or|when|its|the|a|an)\b", re.I)
 
 
@@ -45,68 +52,103 @@ def slug(text):
     return re.sub(r"-{2,}", "-", s)[:48]
 
 
-def pick(topics, module_title=""):
-    """The topic phrases that read like concept names."""
-    out = []
-    title_key = (module_title or "").strip().lower()
-    for t in topics or []:
-        t = re.sub(r"\s{2,}", " ", t).strip(" ,.;:-–")
-        key = t.lower()
-        words = t.split()
-        if not (2 <= len(words) <= 7):
-            continue
-        if not words[0][:1].isalpha():
-            continue
-        # The first topic of a unit repeats the unit heading; it is already the
-        # module, so it would add a node that duplicates the module itself.
-        if key in FILLER or key == title_key:
-            continue
-        if NOISE.search(t) or LEAD.match(t):
-            continue
-        if any(key == o.lower() for o in out):
-            continue
-        out.append(t)
-        if len(out) >= PER_MODULE:
-            break
-    return out
+def usable(name, limit_words=8, min_words=2):
+    """The phrase, if it reads like a concept name; otherwise "".
+
+    Headings may be a single word - SQL, Normalization - but a one-word item
+    inside a list is nearly always a fragment, so items need two.
+    """
+    name = re.sub(r"\s{2,}", " ", name or "").strip(" ,.;:-–")
+    words = name.split()
+    if not (min_words <= len(words) <= limit_words):
+        return ""
+    if len(words) == 1 and len(name) < 3:
+        return ""
+    if not words[0][:1].isalpha():
+        return ""
+    if name.lower() in FILLER or NOISE.search(name) or LEAD.match(name):
+        return ""
+    return name
 
 
 def main():
     curriculum = json.loads(CURRICULUM.read_text(encoding="utf-8"))
+    # Where a lecture deck carries its own section structure, it beats the
+    # syllabus: the syllabus lists topics, the deck shows how they are taught.
+    try:
+        outlines = json.loads(NOTE_OUTLINES.read_text(encoding="utf-8"))
+    except Exception:
+        outlines = {}
     concepts, relations, seen = [], [], set()
+
+    def add(name, code, module_id):
+        cid = slug(f"{code}-{name}")
+        if cid in seen:
+            return None
+        seen.add(cid)
+        concepts.append({"concept_id": cid, "name": name, "subject_code": code,
+                         "module_id": module_id, "aliases": ""})
+        return cid
 
     for _, _, subject in iter_subjects(curriculum):
         code = subject["code"]
         previous_lead = None
         for module in subject.get("modules", []):
-            names = pick(module.get("topics"), module.get("title", ""))
-            if not names:
-                names = [module.get("title", module["id"])]
-            ids = []
-            for name in names:
-                cid = slug(f"{code}-{name}")
-                if cid in seen:
-                    continue
-                seen.add(cid)
-                ids.append(cid)
-                concepts.append({
-                    "concept_id": cid, "name": name, "subject_code": code,
-                    "module_id": module["id"], "aliases": "",
-                })
-            if not ids:
+            mid = module["id"]
+            title = (module.get("title") or "").strip().lower()
+            tops = []
+
+            sections = outlines.get(mid) or module.get("sections", []) or []
+            for section in sections[:MAX_TOPICS]:
+                head = usable(section.get("heading", ""), min_words=1)
+                # A heading that repeats the module's own title would add a
+                # node duplicating its parent, so its subtopics attach directly.
+                parent = None
+                if head and head.lower() != title:
+                    parent = add(head, code, mid)
+                    if parent:
+                        tops.append(parent)
+                kept = 0
+                for item in section.get("items", []) or []:
+                    name = usable(item, limit_words=9)
+                    if not name or name.lower() == title:
+                        continue
+                    cid = add(name, code, mid)
+                    if not cid:
+                        continue
+                    if parent:
+                        relations.append({
+                            "source": parent, "target": cid, "relation": "prerequisite",
+                            "weight": 2, "note": f"subtopic of {head}"})
+                    else:
+                        tops.append(cid)
+                    kept += 1
+                    if kept >= MAX_SUBTOPICS:
+                        break
+
+            if not tops:
+                fallback = usable(module.get("title", "")) or module.get("title", mid)
+                cid = add(fallback, code, mid)
+                if cid:
+                    tops.append(cid)
+            if not tops:
                 continue
-            lead = ids[0]
-            for other in ids[1:]:
+
+            # The unit's topics are taught together. This is a related-to star,
+            # not a prerequisite chain: it keeps them connected in the graph
+            # without claiming an order the syllabus does not state, and the
+            # mind map ignores it so they stay siblings rather than a queue.
+            for other in tops[1:]:
                 relations.append({
-                    "source": lead, "target": other, "relation": "prerequisite",
-                    "weight": 2, "note": f"taught together in {module['id']}",
-                })
+                    "source": tops[0], "target": other, "relation": "related-to",
+                    "weight": 1, "note": f"taught together in {mid}"})
+
+            # Units run in syllabus order: the previous unit leads into this one.
             if previous_lead:
                 relations.append({
-                    "source": previous_lead, "target": lead, "relation": "prerequisite",
-                    "weight": 3, "note": f"unit order in {code}",
-                })
-            previous_lead = lead
+                    "source": previous_lead, "target": tops[0], "relation": "prerequisite",
+                    "weight": 3, "note": f"unit order in {code}"})
+            previous_lead = tops[0]
 
     print(f"{len(concepts)} concepts, {len(relations)} relations, "
           f"{len({c['subject_code'] for c in concepts})} subjects, "
