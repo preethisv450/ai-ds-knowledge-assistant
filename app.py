@@ -57,10 +57,12 @@ if page == "Home":
          "Ask questions about academic regulations, policies and curriculum."),
         ("network", "Knowledge Network", "Knowledge Network",
          "Explore the relationships between concepts visually."),
+        ("notes", "Notes", "Notes",
+         "Read your lecture notes and syllabus, unit by unit."),
         ("timetable", "Timetable", "Timetable",
          "View and manage your class schedule."),
     ]
-    for row in (features[:2], features[2:]):
+    for row in (features[:2], features[2:4], features[4:]):
         cols = st.columns(2)
         for col, (slug, icon, title, description) in zip(cols, row):
             with col:
@@ -112,6 +114,16 @@ elif page == "Knowledge Network":
                 show_knowledge_network()
         with right:
             network_side_panels()
+
+elif page == "Notes":
+    page_marker("notes")
+    page_header(
+        "Notes",
+        "Notes",
+        "Read your lecture notes and syllabus, unit by unit.",
+    )
+    from src.ui.pages.notes import show_notes
+    show_notes()
 
 elif page == "Timetable":
     page_marker("timetable")

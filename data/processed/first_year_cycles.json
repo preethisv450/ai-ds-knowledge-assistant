@@ -1,0 +1,24 @@
+{
+  "Physics cycle": [
+    "25MA1BSMCS",
+    "25PH1BSPCS",
+    "25CS1PSSPC",
+    "25CS1ESIPP",
+    "25EE1ESIEE",
+    "25ME1ESIME",
+    "25CV1ESBSM",
+    "25MA1AECEN",
+    "25MA1HSBAK",
+    "25MA1HSSAK"
+  ],
+  "Chemistry cycle": [
+    "25MA2BSMCS",
+    "25CY1BSCCS",
+    "25ME1ESCED",
+    "25EE1ESIEE",
+    "25ME1ESIME",
+    "25CV1ESBSM",
+    "25MA1AECEN",
+    "25MA1HSICE"
+  ]
+}

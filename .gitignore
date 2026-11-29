@@ -16,3 +16,5 @@ docs/wireframes/wireframes_all.png
 results/
 Claude outputs/
 data/concepts/concepts.candidates.csv
+# Links to data/pdfs that Streamlit serves so Notes can open a PDF in a new tab
+static/notes/

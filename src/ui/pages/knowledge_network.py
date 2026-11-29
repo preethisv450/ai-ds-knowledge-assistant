@@ -12,6 +12,8 @@ from pathlib import Path
 
 import networkx as nx
 import streamlit as st
+
+from src.data.offered import hidden_codes
 import streamlit.components.v1 as components
 
 from src.data.concepts import load_concepts, load_relations
@@ -343,6 +345,15 @@ def show_knowledge_network():
 
     st.session_state["network_bundle"] = bundle
     graph = bundle["graph"]
+
+    # Drop concepts from first-year courses belonging to other branches, so the
+    # Year/Subject boxes here match the Notes page (see src/data/offered.py).
+    hidden = hidden_codes()
+    if hidden:
+        keep = [n for n, d in graph.nodes(data=True) if d["subject_code"] not in hidden]
+        if len(keep) != graph.number_of_nodes():
+            graph = graph.subgraph(keep).copy()
+
     subject_names, module_names = curriculum_names()
 
     years = subject_years()
