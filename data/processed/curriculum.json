@@ -12,18 +12,36 @@
               "code": "MA101",
               "name": "Engineering Mathematics I",
               "modules": [
-                { "id": "MA101-M1", "title": "Calculus" },
-                { "id": "MA101-M2", "title": "Linear Algebra" },
-                { "id": "MA101-M3", "title": "Differential Equations" }
+                {
+                  "id": "MA101-M1",
+                  "title": "Calculus"
+                },
+                {
+                  "id": "MA101-M2",
+                  "title": "Linear Algebra"
+                },
+                {
+                  "id": "MA101-M3",
+                  "title": "Differential Equations"
+                }
               ]
             },
             {
               "code": "CS101",
               "name": "Programming in C",
               "modules": [
-                { "id": "CS101-M1", "title": "Basics and Control Flow" },
-                { "id": "CS101-M2", "title": "Arrays and Strings" },
-                { "id": "CS101-M3", "title": "Pointers" }
+                {
+                  "id": "CS101-M1",
+                  "title": "Basics and Control Flow"
+                },
+                {
+                  "id": "CS101-M2",
+                  "title": "Arrays and Strings"
+                },
+                {
+                  "id": "CS101-M3",
+                  "title": "Pointers"
+                }
               ]
             }
           ]
@@ -35,9 +53,18 @@
               "code": "CS102",
               "name": "Data Structures",
               "modules": [
-                { "id": "CS102-M1", "title": "Arrays and Linked Lists" },
-                { "id": "CS102-M2", "title": "Stacks and Queues" },
-                { "id": "CS102-M3", "title": "Trees and Graphs" }
+                {
+                  "id": "CS102-M1",
+                  "title": "Arrays and Linked Lists"
+                },
+                {
+                  "id": "CS102-M2",
+                  "title": "Stacks and Queues"
+                },
+                {
+                  "id": "CS102-M3",
+                  "title": "Trees and Graphs"
+                }
               ]
             }
           ]
@@ -54,18 +81,89 @@
               "code": "AI201",
               "name": "Artificial Intelligence",
               "modules": [
-                { "id": "AI201-M1", "title": "Introduction to AI" },
-                { "id": "AI201-M2", "title": "Problem Solving and Search" },
-                { "id": "AI201-M3", "title": "Knowledge Representation" }
+                {
+                  "id": "AI201-M1",
+                  "title": "Introduction to AI"
+                },
+                {
+                  "id": "AI201-M2",
+                  "title": "Problem Solving and Search"
+                },
+                {
+                  "id": "AI201-M3",
+                  "title": "Knowledge Representation"
+                }
               ]
             },
             {
               "code": "CS201",
               "name": "Database Systems",
               "modules": [
-                { "id": "CS201-M1", "title": "ER Modelling" },
-                { "id": "CS201-M2", "title": "SQL" },
-                { "id": "CS201-M3", "title": "Normalization" }
+                {
+                  "id": "CS201-M1",
+                  "title": "ER Modelling"
+                },
+                {
+                  "id": "CS201-M2",
+                  "title": "SQL"
+                },
+                {
+                  "id": "CS201-M3",
+                  "title": "Normalization"
+                }
+              ]
+            },
+            {
+              "code": "ADS301",
+              "name": "Applied Data Science (26AD3PCADS)",
+              "modules": [
+                {
+                  "id": "ADS301-M1",
+                  "title": "Introduction to Data Science and the Data Science Process",
+                  "topics": []
+                },
+                {
+                  "id": "ADS301-M2",
+                  "title": "Statistics and Probability",
+                  "topics": []
+                }
+              ]
+            },
+            {
+              "code": "DLC302",
+              "name": "Digital Logic and Computer Architecture (26DC3PCDLC)",
+              "modules": [
+                {
+                  "id": "DLC302-M1",
+                  "title": "Module 1",
+                  "topics": []
+                },
+                {
+                  "id": "DLC302-M2",
+                  "title": "Module 2",
+                  "topics": []
+                },
+                {
+                  "id": "DLC302-M3",
+                  "title": "Basic Structure of Computers, Instruction Set Architecture and Basic Input/Output",
+                  "topics": []
+                }
+              ]
+            },
+            {
+              "code": "DBM303",
+              "name": "Database Management Systems (23DC3PCDBM)",
+              "modules": [
+                {
+                  "id": "DBM303-M1",
+                  "title": "Introduction to Database Systems, Architecture and SQL",
+                  "topics": []
+                },
+                {
+                  "id": "DBM303-M2",
+                  "title": "Entity Relationship Model",
+                  "topics": []
+                }
               ]
             }
           ]
@@ -77,9 +175,18 @@
               "code": "DS202",
               "name": "Machine Learning",
               "modules": [
-                { "id": "DS202-M1", "title": "Supervised Learning" },
-                { "id": "DS202-M2", "title": "Unsupervised Learning" },
-                { "id": "DS202-M3", "title": "Model Evaluation" }
+                {
+                  "id": "DS202-M1",
+                  "title": "Supervised Learning"
+                },
+                {
+                  "id": "DS202-M2",
+                  "title": "Unsupervised Learning"
+                },
+                {
+                  "id": "DS202-M3",
+                  "title": "Model Evaluation"
+                }
               ]
             }
           ]
@@ -96,9 +203,18 @@
               "code": "DS301",
               "name": "Deep Learning",
               "modules": [
-                { "id": "DS301-M1", "title": "Neural Network Basics" },
-                { "id": "DS301-M2", "title": "Convolutional Networks" },
-                { "id": "DS301-M3", "title": "Sequence Models" }
+                {
+                  "id": "DS301-M1",
+                  "title": "Neural Network Basics"
+                },
+                {
+                  "id": "DS301-M2",
+                  "title": "Convolutional Networks"
+                },
+                {
+                  "id": "DS301-M3",
+                  "title": "Sequence Models"
+                }
               ]
             }
           ]
@@ -110,9 +226,18 @@
               "code": "DS302",
               "name": "Natural Language Processing",
               "modules": [
-                { "id": "DS302-M1", "title": "Text Preprocessing" },
-                { "id": "DS302-M2", "title": "Language Models" },
-                { "id": "DS302-M3", "title": "Applications" }
+                {
+                  "id": "DS302-M1",
+                  "title": "Text Preprocessing"
+                },
+                {
+                  "id": "DS302-M2",
+                  "title": "Language Models"
+                },
+                {
+                  "id": "DS302-M3",
+                  "title": "Applications"
+                }
               ]
             }
           ]
@@ -129,9 +254,18 @@
               "code": "DS401",
               "name": "Big Data Analytics",
               "modules": [
-                { "id": "DS401-M1", "title": "Distributed Storage" },
-                { "id": "DS401-M2", "title": "MapReduce and Spark" },
-                { "id": "DS401-M3", "title": "Streaming Analytics" }
+                {
+                  "id": "DS401-M1",
+                  "title": "Distributed Storage"
+                },
+                {
+                  "id": "DS401-M2",
+                  "title": "MapReduce and Spark"
+                },
+                {
+                  "id": "DS401-M3",
+                  "title": "Streaming Analytics"
+                }
               ]
             }
           ]
@@ -143,9 +277,18 @@
               "code": "DS402",
               "name": "AI Ethics and Governance",
               "modules": [
-                { "id": "DS402-M1", "title": "Bias and Fairness" },
-                { "id": "DS402-M2", "title": "Privacy and Data Protection" },
-                { "id": "DS402-M3", "title": "Regulation and Accountability" }
+                {
+                  "id": "DS402-M1",
+                  "title": "Bias and Fairness"
+                },
+                {
+                  "id": "DS402-M2",
+                  "title": "Privacy and Data Protection"
+                },
+                {
+                  "id": "DS402-M3",
+                  "title": "Regulation and Accountability"
+                }
               ]
             }
           ]
