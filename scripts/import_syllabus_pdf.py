@@ -1,16 +1,17 @@
 """Build curriculum.json and the document manifest from a real syllabus PDF.
 
-Reads a BMS-style syllabus where each course has a page beginning
-
-    Semester / III / Course Title: / <title> / Course Code: / <code>
-
-followed by a Unit / No. / Topics table numbered 1..5. Writes:
+Reads a BMS-style syllabus where each course page carries a Course Title and a
+Course Code, and splits each course into modules however that syllabus marks
+them - a numbered Unit / No. / Topics table, or Module-1 headings. Writes:
 
   data/processed/curriculum.json   year -> semester -> subject -> module
   data/processed/documents.json    manifest entry with page ranges per module
 
-Courses with no unit table (project and lab courses) get one module covering
-the whole course rather than invented units.
+Several PDFs make one curriculum: each run merges its courses into what is
+already there, replacing only the courses that came from the same file.
+
+Courses with no module markers (labs, drawing, project work) get one module
+covering the whole course rather than invented units.
 
     python scripts/import_syllabus_pdf.py data/pdfs/AIDS_UG_Syllabus.pdf
     python scripts/import_syllabus_pdf.py data/pdfs/AIDS_UG_Syllabus.pdf --write
@@ -62,7 +63,9 @@ def find_courses(doc):
         title = value_after(lines, "Course Title")
         if not code or not title:
             continue
-        code = code.split()[0].strip().upper()
+        # A course taught in both semesters is printed as "25CS1ESEIT/25CS2ESEIT".
+        # Take the first code; the semester digit inside it is the one that counts.
+        code = code.split()[0].split("/")[0].strip().upper()
         if not SUBJECT_CODE.match(code):
             continue
         found.append({
@@ -76,11 +79,52 @@ def find_courses(doc):
     return found
 
 
-def unit_blocks(doc, course):
-    lines = []
-    for n in range(course["first_page"] - 1, course["last_page"]):
-        lines += [l.strip() for l in doc[n].get_text().splitlines()]
+# Where a module's content stops and the course's apparatus begins. Without
+# this the last module swallows the textbook table and the assessment plan.
+TAIL = re.compile(
+    r"^(suggested learning|teaching[- ]learning|assessment|course outcomes?|"
+    r"prescribed text|text ?books?|reference books?|web links|self[- ]learning|"
+    r"proposed assessment|co[- ]po mapping|list of experiments)", re.I)
 
+# Newer BMSCE syllabi head each module "Module-1:" instead of numbering a table.
+HEADING = re.compile(
+    r"^(?:module|unit)\s*[-\u2013 ]?\s*(\d{1,2})\s*[:.\u2013-]?\s*(.*)$", re.I)
+
+
+def _by_heading(lines):
+    """Split on Module-1 / Unit 2 headings.
+
+    Returns nothing unless the headings run 1, 2, 3... in order. A loose match
+    would otherwise fire on a sentence beginning "Unit" inside a numbered table
+    and shred a syllabus that the other strategy reads correctly.
+    """
+    blocks, current, nums = [], None, []
+    for line in lines:
+        m = HEADING.match(line)
+        if m and int(m.group(1)) == len(nums) + 1 and int(m.group(1)) <= MAX_UNITS:
+            nums.append(int(m.group(1)))
+            if current is not None:
+                blocks.append(current)
+            # Some syllabi put the module's title on the heading line itself
+            # ("Module-5: Structures, Unions..."); that title is its first line.
+            rest = m.group(2).strip()
+            current = [rest] if rest else []
+            continue
+        if current is None:
+            continue
+        if TAIL.match(line):
+            blocks.append(current)
+            current = None
+            continue
+        if line and not re.fullmatch(r"\d{1,2}", line) and not re.fullmatch(r"\d{1,2}\s*hours", line, re.I):
+            current.append(line)
+    if current is not None:
+        blocks.append(current)
+    return blocks if len(blocks) >= 2 else []
+
+
+def _by_number(lines):
+    """Split on a bare unit number in a Unit / No. / Topics table."""
     blocks, expect, current = [], 1, None
     for line in lines:
         if expect <= MAX_UNITS and line == str(expect):
@@ -92,7 +136,24 @@ def unit_blocks(doc, course):
             current.append(line)
     if current is not None:
         blocks.append(current)
-    return blocks[:MAX_UNITS]
+    return blocks
+
+
+def unit_blocks(doc, course):
+    """A course's modules, however this syllabus chooses to mark them."""
+    lines = []
+    for n in range(course["first_page"] - 1, course["last_page"]):
+        lines += [l.strip() for l in doc[n].get_text().splitlines()]
+
+    by_heading = _by_heading(lines)
+    by_number = _by_number(lines)
+    # More modules wins. On a tie, take the one carrying more text: both styles
+    # can match the SEE question-paper boilerplate, but only the real one holds
+    # the syllabus content.
+    def weight(blocks):
+        return (len(blocks), sum(len(" ".join(b)) for b in blocks))
+    best = by_heading if weight(by_heading) > weight(by_number) else by_number
+    return best[:MAX_UNITS]
 
 
 def unit_title(block, n):
@@ -116,6 +177,29 @@ def topics_of(block, limit=16):
         if len(out) >= limit:
             break
     return out
+
+
+def existing_subjects(exclude_file):
+    """Subjects already in curriculum.json that came from other PDFs.
+
+    One file rarely covers a whole programme - first year and the later
+    semesters are published separately - so importing a second PDF adds to the
+    curriculum rather than replacing it. Subjects from the same file are
+    dropped first, so re-importing one file refreshes just its own courses.
+    """
+    kept = {}
+    try:
+        current = json.loads(CURRICULUM.read_text(encoding="utf-8"))
+    except Exception:
+        return kept
+    for year in current.get("years", []):
+        for sem in year.get("semesters", []):
+            number = int(re.sub(r"\D", "", sem.get("semester", "0")) or 0)
+            for subject in sem.get("subjects", []):
+                if subject.get("source_file") == exclude_file:
+                    continue
+                kept.setdefault(number, []).append(subject)
+    return kept
 
 
 def build(pdf_path):
@@ -147,6 +231,14 @@ def build(pdf_path):
              "source_file": Path(pdf_path).name})
         for m in modules:
             manifest_modules[m["id"]] = [c["first_page"], c["last_page"]]
+
+    for number, subjects in existing_subjects(Path(pdf_path).name).items():
+        mine = {s["code"] for s in by_semester.get(number, [])}
+        by_semester.setdefault(number, []).extend(
+            s for s in subjects if s["code"] not in mine)
+
+    for subjects in by_semester.values():
+        subjects.sort(key=lambda s: s["code"])
 
     years = {}
     for sem in sorted(by_semester):
