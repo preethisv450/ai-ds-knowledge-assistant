@@ -438,8 +438,11 @@ def network_side_panels():
                 f'<span class="lg-dot lg-lg" style="background:{colour}"></span></span>{name}</div>'
             )
         rows.append('<div class="lg-sep"></div>')
-        rows.append('<div class="lg-row"><span class="lg-key"><span class="lg-line"></span></span>Learn this first</div>')
-        rows.append('<div class="lg-row"><span class="lg-key"><span class="lg-dash"></span></span>Taught alongside</div>')
+        # The mind map draws one line per branch, so the old solid/dashed edge
+        # key would describe something no longer on screen.
+        rows.append('<div class="lg-row"><span class="lg-key">'
+                    '<span class="lg-line"></span></span>Branches run outwards '
+                    'from what to learn first</div>')
         st.markdown("".join(rows), unsafe_allow_html=True)
     with st.container(key="details_panel"):
         table = st.session_state.get("network_table", [])
