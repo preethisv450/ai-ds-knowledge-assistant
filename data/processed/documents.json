@@ -1271,5 +1271,225 @@
         32
       ]
     }
+  },
+  {
+    "file": "25CY1BSCCS_M1_Electrochemistry_and_Corrosion.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25CY1BSCCS",
+    "modules": {
+      "25CY1BSCCS-M1": [
+        1,
+        26
+      ]
+    }
+  },
+  {
+    "file": "25CY1BSCCS_M2_Chemical_Fuels_and_Energy_Systems.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25CY1BSCCS",
+    "modules": {
+      "25CY1BSCCS-M2": [
+        1,
+        24
+      ]
+    }
+  },
+  {
+    "file": "25CY1BSCCS_M3_Polymers_for_Engineering_Applications.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25CY1BSCCS",
+    "modules": {
+      "25CY1BSCCS-M3": [
+        1,
+        22
+      ]
+    }
+  },
+  {
+    "file": "25CY1BSCCS_M4_Memory_and_Display_Systems.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25CY1BSCCS",
+    "modules": {
+      "25CY1BSCCS-M4": [
+        1,
+        26
+      ]
+    }
+  },
+  {
+    "file": "25CY1BSCCS_M5_Sensors_Water_Treatment_and_E_Waste.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25CY1BSCCS",
+    "modules": {
+      "25CY1BSCCS-M5": [
+        1,
+        38
+      ]
+    }
+  },
+  {
+    "file": "WMG101_M1_Introduction_to_Solid_Waste_Management.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "WMG101",
+    "modules": {
+      "WMG101-M1": [
+        1,
+        19
+      ]
+    }
+  },
+  {
+    "file": "WMG101_M2_Waste_Generation_and_Composition.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "WMG101",
+    "modules": {
+      "WMG101-M2": [
+        1,
+        23
+      ]
+    }
+  },
+  {
+    "file": "WMG101_M3_Collection_Storage_Transport_Disposal.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "WMG101",
+    "modules": {
+      "WMG101-M3": [
+        1,
+        39
+      ]
+    }
+  },
+  {
+    "file": "WMG101_M4_Waste_Processing_Techniques.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "WMG101",
+    "modules": {
+      "WMG101-M4": [
+        1,
+        18
+      ]
+    }
+  },
+  {
+    "file": "WMG101_M5_Hazardous_Waste_Management.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "WMG101",
+    "modules": {
+      "WMG101-M5": [
+        1,
+        28
+      ]
+    }
+  },
+  {
+    "file": "RES101_M1_Energy_Sources_and_Power_Plants.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "RES101",
+    "modules": {
+      "RES101-M1": [
+        1,
+        29
+      ]
+    }
+  },
+  {
+    "file": "RES101_M2_Solar_Radiation.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "RES101",
+    "modules": {
+      "RES101-M2": [
+        1,
+        30
+      ]
+    }
+  },
+  {
+    "file": "RES101_M3_Wind_Energy.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "RES101",
+    "modules": {
+      "RES101-M3": [
+        1,
+        18
+      ]
+    }
+  },
+  {
+    "file": "RES101_M4_Tidal_and_Ocean_Thermal_Energy.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "RES101",
+    "modules": {
+      "RES101-M4": [
+        1,
+        16
+      ]
+    }
+  },
+  {
+    "file": "RES101_M5_Biomass_Energy.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "RES101",
+    "modules": {
+      "RES101-M5": [
+        1,
+        18
+      ]
+    }
+  },
+  {
+    "file": "SFH101_M1_Good_Health_and_Positive_Mindset.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "SFH101",
+    "modules": {
+      "SFH101-M1": [
+        1,
+        25
+      ]
+    }
+  },
+  {
+    "file": "SFH101_M2_Building_Healthy_Lifestyles.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "SFH101",
+    "modules": {
+      "SFH101-M2": [
+        1,
+        16
+      ]
+    }
+  },
+  {
+    "file": "SFH101_M3_Healthy_and_Caring_Relationships.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "SFH101",
+    "modules": {
+      "SFH101-M3": [
+        1,
+        6
+      ]
+    }
+  },
+  {
+    "file": "SFH101_M4_Avoiding_Risk_and_Harmful_Habits.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "SFH101",
+    "modules": {
+      "SFH101-M4": [
+        1,
+        7
+      ]
+    }
+  },
+  {
+    "file": "SFH101_M5_Preventing_and_Fighting_Diseases.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "SFH101",
+    "modules": {
+      "SFH101-M5": [
+        1,
+        15
+      ]
+    }
   }
 ]
