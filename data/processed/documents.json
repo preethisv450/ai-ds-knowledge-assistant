@@ -1102,5 +1102,174 @@
         166
       ]
     }
+  },
+  {
+    "file": "25MA1BSMCS_M1_Matrices_and_System_of_Equations.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25MA1BSMCS",
+    "modules": {
+      "25MA1BSMCS-M1": [
+        1,
+        9
+      ]
+    }
+  },
+  {
+    "file": "25MA1BSMCS_M2_Calculus_of_One_Variable.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25MA1BSMCS",
+    "modules": {
+      "25MA1BSMCS-M2": [
+        1,
+        7
+      ]
+    }
+  },
+  {
+    "file": "25MA1BSMCS_M3_Multivariable_Calculus.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25MA1BSMCS",
+    "modules": {
+      "25MA1BSMCS-M3": [
+        1,
+        9
+      ]
+    }
+  },
+  {
+    "file": "25MA1BSMCS_M4_ODE_First_Order.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25MA1BSMCS",
+    "modules": {
+      "25MA1BSMCS-M4": [
+        1,
+        5
+      ]
+    }
+  },
+  {
+    "file": "25PH1BSPCS_M1_Quantum_Mechanics.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25PH1BSPCS",
+    "modules": {
+      "25PH1BSPCS-M1": [
+        1,
+        21
+      ]
+    }
+  },
+  {
+    "file": "25PH1BSPCS_M2_Electrical_Properties_of_Solids.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25PH1BSPCS",
+    "modules": {
+      "25PH1BSPCS-M2": [
+        1,
+        8
+      ]
+    }
+  },
+  {
+    "file": "25PH1BSPCS_M2_Semiconductors.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25PH1BSPCS",
+    "modules": {
+      "25PH1BSPCS-M2": [
+        1,
+        20
+      ]
+    }
+  },
+  {
+    "file": "25PH1BSPCS_M4_Photonics_Laser_and_Optical_Fibre.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25PH1BSPCS",
+    "modules": {
+      "25PH1BSPCS-M4": [
+        1,
+        40
+      ]
+    }
+  },
+  {
+    "file": "25PH1BSPCS_M5_Quantum_Computation.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25PH1BSPCS",
+    "modules": {
+      "25PH1BSPCS-M5": [
+        1,
+        16
+      ]
+    }
+  },
+  {
+    "file": "25CS1PSSPC_M1_Overview_of_C.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25CS1PSSPC",
+    "modules": {
+      "25CS1PSSPC-M1": [
+        1,
+        104
+      ]
+    }
+  },
+  {
+    "file": "25CS1PSSPC_M2_Decision_Control_and_Looping.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25CS1PSSPC",
+    "modules": {
+      "25CS1PSSPC-M2": [
+        1,
+        135
+      ]
+    }
+  },
+  {
+    "file": "25CS1PSSPC_M3_Arrays.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25CS1PSSPC",
+    "modules": {
+      "25CS1PSSPC-M3": [
+        1,
+        87
+      ]
+    }
+  },
+  {
+    "file": "25CS1PSSPC_M4_Functions.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25CS1PSSPC",
+    "modules": {
+      "25CS1PSSPC-M4": [
+        1,
+        81
+      ]
+    }
+  },
+  {
+    "file": "25CS1PSSPC_M3_M5_Strings_and_Structures.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25CS1PSSPC",
+    "modules": {
+      "25CS1PSSPC-M3": [
+        1,
+        24
+      ],
+      "25CS1PSSPC-M5": [
+        25,
+        82
+      ]
+    }
+  },
+  {
+    "file": "25CS1PSSPC_M3_Pointers_and_Files.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25CS1PSSPC",
+    "modules": {
+      "25CS1PSSPC-M3": [
+        1,
+        32
+      ]
+    }
   }
 ]

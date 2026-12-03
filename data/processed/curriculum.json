@@ -617,40 +617,28 @@
               "modules": [
                 {
                   "id": "25CS1PSSPC-M1",
-                  "title": "Course content",
-                  "sections": [
-                    {
-                      "heading": "",
-                      "items": [
-                        "An Overview of C",
-                        "Expressions",
-                        "Console I/O Algorithm and Flowchart",
-                        "A Brief History of C",
-                        "C Is a Middle-Level Language",
-                        "C Is a Structured Language",
-                        "C Is a Programmer's Language",
-                        "Compilers Vs",
-                        "Interpreters",
-                        "The Form of a C Program",
-                        "The Library and Linking",
-                        "Separate Compilation"
-                      ]
-                    }
-                  ],
-                  "topics": [
-                    "An Overview of C",
-                    "Expressions",
-                    "Console I/O Algorithm and Flowchart",
-                    "A Brief History of C",
-                    "C Is a Middle-Level Language",
-                    "C Is a Structured Language",
-                    "C Is a Programmer's Language",
-                    "Compilers Vs",
-                    "Interpreters",
-                    "The Form of a C Program",
-                    "The Library and Linking",
-                    "Separate Compilation"
-                  ]
+                  "title": "An Overview of C, Expressions, Console I/O",
+                  "topics": []
+                },
+                {
+                  "id": "25CS1PSSPC-M2",
+                  "title": "Statements",
+                  "topics": []
+                },
+                {
+                  "id": "25CS1PSSPC-M3",
+                  "title": "Arrays, Strings and Pointers",
+                  "topics": []
+                },
+                {
+                  "id": "25CS1PSSPC-M4",
+                  "title": "Functions",
+                  "topics": []
+                },
+                {
+                  "id": "25CS1PSSPC-M5",
+                  "title": "Structures, Unions, Enumerations, and typedef",
+                  "topics": []
                 }
               ],
               "source_file": "AIDS_FirstYear_Syllabus.pdf"
@@ -2423,63 +2411,28 @@
               "modules": [
                 {
                   "id": "25MA1BSMCS-M1",
-                  "title": "Course content",
-                  "sections": [
-                    {
-                      "heading": "Course Title",
-                      "items": []
-                    },
-                    {
-                      "heading": "CO 2",
-                      "items": []
-                    },
-                    {
-                      "heading": "Module-1",
-                      "items": [
-                        "Elementary row transformation of a matrix Echelon form",
-                        "rank of a matrix",
-                        "approximate solution by Gauss-Seidel method",
-                        "Eigenvalues and eigenvectors"
-                      ]
-                    },
-                    {
-                      "heading": "Applications",
-                      "items": [
-                        "Balancing chemical equations",
-                        "Traffic flow"
-                      ]
-                    },
-                    {
-                      "heading": "Self-Study",
-                      "items": [
-                        "total derivatives - differentiation of composite functions",
-                        "Jacobian"
-                      ]
-                    },
-                    {
-                      "heading": "Applications",
-                      "items": [
-                        "Maxima and minima for a function of two variables"
-                      ]
-                    }
-                  ],
-                  "topics": [
-                    "Course Title",
-                    "CO 2",
-                    "Module-1",
-                    "Elementary row transformation of a matrix Echelon form",
-                    "rank of a matrix",
-                    "approximate solution by Gauss-Seidel method",
-                    "Eigenvalues and eigenvectors",
-                    "Applications",
-                    "Balancing chemical equations",
-                    "Traffic flow",
-                    "Self-Study",
-                    "total derivatives - differentiation of composite functions",
-                    "Jacobian",
-                    "Applications",
-                    "Maxima and minima for a function of two variables"
-                  ]
+                  "title": "Matrices and System of Equations",
+                  "topics": []
+                },
+                {
+                  "id": "25MA1BSMCS-M2",
+                  "title": "Calculus of One Variable",
+                  "topics": []
+                },
+                {
+                  "id": "25MA1BSMCS-M3",
+                  "title": "Multivariable Calculus",
+                  "topics": []
+                },
+                {
+                  "id": "25MA1BSMCS-M4",
+                  "title": "Ordinary Differential Equations of First Order",
+                  "topics": []
+                },
+                {
+                  "id": "25MA1BSMCS-M5",
+                  "title": "Ordinary Differential Equations of Higher Order",
+                  "topics": []
                 }
               ],
               "source_file": "AIDS_FirstYear_Syllabus.pdf"
@@ -3104,21 +3057,28 @@
               "modules": [
                 {
                   "id": "25PH1BSPCS-M1",
-                  "title": "Course content",
-                  "sections": [
-                    {
-                      "heading": "Problems. Self-study",
-                      "items": [
-                        "Ehrenfest theorem",
-                        "Quantum dots"
-                      ]
-                    }
-                  ],
-                  "topics": [
-                    "Problems. Self-study",
-                    "Ehrenfest theorem",
-                    "Quantum dots"
-                  ]
+                  "title": "Quantum Mechanics",
+                  "topics": []
+                },
+                {
+                  "id": "25PH1BSPCS-M2",
+                  "title": "Electrical Properties of Metals and Semiconductors",
+                  "topics": []
+                },
+                {
+                  "id": "25PH1BSPCS-M3",
+                  "title": "Superconductivity",
+                  "topics": []
+                },
+                {
+                  "id": "25PH1BSPCS-M4",
+                  "title": "Photonics",
+                  "topics": []
+                },
+                {
+                  "id": "25PH1BSPCS-M5",
+                  "title": "Quantum Computation",
+                  "topics": []
                 }
               ],
               "source_file": "AIDS_FirstYear_Syllabus.pdf"
