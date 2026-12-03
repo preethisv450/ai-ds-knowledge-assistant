@@ -5161,6 +5161,38 @@
                 }
               ],
               "source_file": "AIDS_Syllabus_3to8.pdf"
+            },
+            {
+              "code": "23MA3BSSDM",
+              "name": "Statistics and Discrete Mathematics",
+              "credits": 3,
+              "modules": [
+                {
+                  "id": "23MA3BSSDM-M1",
+                  "title": "Graph Theory",
+                  "topics": []
+                },
+                {
+                  "id": "23MA3BSSDM-M2",
+                  "title": "Combinatorics",
+                  "topics": []
+                },
+                {
+                  "id": "23MA3BSSDM-M3",
+                  "title": "Random Variables and Probability Distributions",
+                  "topics": []
+                },
+                {
+                  "id": "23MA3BSSDM-M4",
+                  "title": "Testing of Hypothesis",
+                  "topics": []
+                },
+                {
+                  "id": "23MA3BSSDM-M5",
+                  "title": "Markov Chains and Stochastic Matrices",
+                  "topics": []
+                }
+              ]
             }
           ]
         },

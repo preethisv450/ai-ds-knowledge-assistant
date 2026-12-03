@@ -2276,5 +2276,126 @@
         76
       ]
     }
+  },
+  {
+    "file": "23DC4ESTOC_M1_Introduction_to_Finite_Automata.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DC4ESTOC",
+    "modules": {
+      "23DC4ESTOC-M1": [
+        1,
+        190
+      ]
+    }
+  },
+  {
+    "file": "23DC4ESTOC_M2_Regular_Expressions_and_Languages.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DC4ESTOC",
+    "modules": {
+      "23DC4ESTOC-M2": [
+        1,
+        249
+      ]
+    }
+  },
+  {
+    "file": "23DC4ESTOC_M3_Context_Free_Grammars.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DC4ESTOC",
+    "modules": {
+      "23DC4ESTOC-M3": [
+        1,
+        219
+      ]
+    }
+  },
+  {
+    "file": "23DC4ESTOC_M4_Pushdown_Automata.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DC4ESTOC",
+    "modules": {
+      "23DC4ESTOC-M4": [
+        1,
+        150
+      ]
+    }
+  },
+  {
+    "file": "23DC4ESTOC_M5_Turing_Machines.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DC4ESTOC",
+    "modules": {
+      "23DC4ESTOC-M5": [
+        1,
+        88
+      ]
+    }
+  },
+  {
+    "file": "23MA3BSSDM_M1_Graph_Theory.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23MA3BSSDM",
+    "modules": {
+      "23MA3BSSDM-M1": [
+        1,
+        86
+      ]
+    }
+  },
+  {
+    "file": "23MA3BSSDM_M1_Graph_Theory_Problems.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23MA3BSSDM",
+    "modules": {
+      "23MA3BSSDM-M1": [
+        1,
+        8
+      ]
+    }
+  },
+  {
+    "file": "23MA3BSSDM_M2_Combinatorics.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23MA3BSSDM",
+    "modules": {
+      "23MA3BSSDM-M2": [
+        1,
+        48
+      ]
+    }
+  },
+  {
+    "file": "23MA3BSSDM_M3_Random_Variables_and_Distributions.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23MA3BSSDM",
+    "modules": {
+      "23MA3BSSDM-M3": [
+        1,
+        58
+      ]
+    }
+  },
+  {
+    "file": "23MA3BSSDM_M4_Testing_of_Hypothesis.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23MA3BSSDM",
+    "modules": {
+      "23MA3BSSDM-M4": [
+        1,
+        75
+      ]
+    }
+  },
+  {
+    "file": "23MA3BSSDM_M5_Markov_Chains.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23MA3BSSDM",
+    "modules": {
+      "23MA3BSSDM-M5": [
+        1,
+        28
+      ]
+    }
   }
 ]
