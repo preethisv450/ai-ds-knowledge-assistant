@@ -152,6 +152,19 @@ NOTES = {
     "23DC4PCDAA_M3_Divide_and_Conquer.pdf":               {"23DC4PCDAA-M3": None},
     "23DC4PCDAA_M4_Dynamic_Programming_and_Greedy.pdf":   {"23DC4PCDAA-M4": None},
     "23DC4PCDAA_M5_Backtracking_and_Branch_and_Bound.pdf":{"23DC4PCDAA-M5": None},
+    # Theory of Computation
+    "23DC4ESTOC_M1_Introduction_to_Finite_Automata.pdf":  {"23DC4ESTOC-M1": None},
+    "23DC4ESTOC_M2_Regular_Expressions_and_Languages.pdf":{"23DC4ESTOC-M2": None},
+    "23DC4ESTOC_M3_Context_Free_Grammars.pdf":            {"23DC4ESTOC-M3": None},
+    "23DC4ESTOC_M4_Pushdown_Automata.pdf":                {"23DC4ESTOC-M4": None},
+    "23DC4ESTOC_M5_Turing_Machines.pdf":                  {"23DC4ESTOC-M5": None},
+    # Statistics and Discrete Mathematics (Sem III)
+    "23MA3BSSDM_M1_Graph_Theory.pdf":                     {"23MA3BSSDM-M1": None},
+    "23MA3BSSDM_M1_Graph_Theory_Problems.pdf":            {"23MA3BSSDM-M1": None},
+    "23MA3BSSDM_M2_Combinatorics.pdf":                    {"23MA3BSSDM-M2": None},
+    "23MA3BSSDM_M3_Random_Variables_and_Distributions.pdf":{"23MA3BSSDM-M3": None},
+    "23MA3BSSDM_M4_Testing_of_Hypothesis.pdf":            {"23MA3BSSDM-M4": None},
+    "23MA3BSSDM_M5_Markov_Chains.pdf":                    {"23MA3BSSDM-M5": None},
 }
 
 path = Path("data/processed/documents.json")
