@@ -37,6 +37,30 @@ NOTES = {
                                                            "25CS1PSSPC-M5": [25, None]},
     # pointers only; the files half of the deck is in no module of this scheme
     "25CS1PSSPC_M3_Pointers_and_Files.pdf":               {"25CS1PSSPC-M3": [1, 32]},
+    # Applied Chemistry for Smart Systems
+    "25CY1BSCCS_M1_Electrochemistry_and_Corrosion.pdf":     {"25CY1BSCCS-M1": None},
+    "25CY1BSCCS_M2_Chemical_Fuels_and_Energy_Systems.pdf":  {"25CY1BSCCS-M2": None},
+    "25CY1BSCCS_M3_Polymers_for_Engineering_Applications.pdf": {"25CY1BSCCS-M3": None},
+    "25CY1BSCCS_M4_Memory_and_Display_Systems.pdf":         {"25CY1BSCCS-M4": None},
+    "25CY1BSCCS_M5_Sensors_Water_Treatment_and_E_Waste.pdf":{"25CY1BSCCS-M5": None},
+    # Waste Management (not in the 2025 scheme; local code)
+    "WMG101_M1_Introduction_to_Solid_Waste_Management.pdf": {"WMG101-M1": None},
+    "WMG101_M2_Waste_Generation_and_Composition.pdf":       {"WMG101-M2": None},
+    "WMG101_M3_Collection_Storage_Transport_Disposal.pdf":  {"WMG101-M3": None},
+    "WMG101_M4_Waste_Processing_Techniques.pdf":            {"WMG101-M4": None},
+    "WMG101_M5_Hazardous_Waste_Management.pdf":             {"WMG101-M5": None},
+    # Renewable Energy Sources (not in the 2025 scheme; local code)
+    "RES101_M1_Energy_Sources_and_Power_Plants.pdf":        {"RES101-M1": None},
+    "RES101_M2_Solar_Radiation.pdf":                        {"RES101-M2": None},
+    "RES101_M3_Wind_Energy.pdf":                            {"RES101-M3": None},
+    "RES101_M4_Tidal_and_Ocean_Thermal_Energy.pdf":         {"RES101-M4": None},
+    "RES101_M5_Biomass_Energy.pdf":                         {"RES101-M5": None},
+    # Scientific Foundations of Health (not in the 2025 scheme; local code)
+    "SFH101_M1_Good_Health_and_Positive_Mindset.pdf":       {"SFH101-M1": None},
+    "SFH101_M2_Building_Healthy_Lifestyles.pdf":            {"SFH101-M2": None},
+    "SFH101_M3_Healthy_and_Caring_Relationships.pdf":       {"SFH101-M3": None},
+    "SFH101_M4_Avoiding_Risk_and_Harmful_Habits.pdf":       {"SFH101-M4": None},
+    "SFH101_M5_Preventing_and_Fighting_Diseases.pdf":       {"SFH101-M5": None},
 }
 
 path = Path("data/processed/documents.json")

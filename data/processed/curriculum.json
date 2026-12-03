@@ -3207,6 +3207,99 @@
                 }
               ],
               "source_file": "AIDS_FirstYear_Syllabus.pdf"
+            },
+            {
+              "code": "RES101",
+              "name": "Renewable Energy Sources",
+              "modules": [
+                {
+                  "id": "RES101-M1",
+                  "title": "Energy Sources and Power Plants",
+                  "topics": []
+                },
+                {
+                  "id": "RES101-M2",
+                  "title": "Solar Radiation",
+                  "topics": []
+                },
+                {
+                  "id": "RES101-M3",
+                  "title": "Wind Energy",
+                  "topics": []
+                },
+                {
+                  "id": "RES101-M4",
+                  "title": "Tidal Power and Ocean Thermal Energy Conversion",
+                  "topics": []
+                },
+                {
+                  "id": "RES101-M5",
+                  "title": "Biomass Energy",
+                  "topics": []
+                }
+              ]
+            },
+            {
+              "code": "SFH101",
+              "name": "Scientific Foundations of Health",
+              "modules": [
+                {
+                  "id": "SFH101-M1",
+                  "title": "Good health and its balance for positive mindset",
+                  "topics": []
+                },
+                {
+                  "id": "SFH101-M2",
+                  "title": "Building healthy lifestyles for better future",
+                  "topics": []
+                },
+                {
+                  "id": "SFH101-M3",
+                  "title": "Creation of healthy and caring relationships",
+                  "topics": []
+                },
+                {
+                  "id": "SFH101-M4",
+                  "title": "Avoiding risk and harmful habits",
+                  "topics": []
+                },
+                {
+                  "id": "SFH101-M5",
+                  "title": "Preventing and fighting against diseases for good health",
+                  "topics": []
+                }
+              ]
+            },
+            {
+              "code": "WMG101",
+              "name": "Waste Management",
+              "modules": [
+                {
+                  "id": "WMG101-M1",
+                  "title": "Introduction to Solid Waste Management",
+                  "topics": []
+                },
+                {
+                  "id": "WMG101-M2",
+                  "title": "Waste Generation and Composition",
+                  "topics": []
+                },
+                {
+                  "id": "WMG101-M3",
+                  "title": "Collection, Storage, Transport and Disposal",
+                  "topics": []
+                },
+                {
+                  "id": "WMG101-M4",
+                  "title": "Waste Processing Techniques",
+                  "topics": []
+                },
+                {
+                  "id": "WMG101-M5",
+                  "title": "Hazardous Waste Management",
+                  "topics": []
+                }
+              ]
             }
           ]
         },
