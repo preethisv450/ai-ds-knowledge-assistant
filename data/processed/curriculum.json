@@ -3179,6 +3179,32 @@
               "source_file": "AIDS_FirstYear_Syllabus.pdf"
             },
             {
+              "code": "GRB101",
+              "name": "Green Building",
+              "modules": [
+                {
+                  "id": "GRB101-M1",
+                  "title": "Global Warming, Carbon Footprint and Green Buildings",
+                  "topics": []
+                },
+                {
+                  "id": "GRB101-M2",
+                  "title": "Green Building Materials",
+                  "topics": []
+                },
+                {
+                  "id": "GRB101-M3",
+                  "title": "Cost-Effective Construction Techniques",
+                  "topics": []
+                },
+                {
+                  "id": "GRB101-M4",
+                  "title": "Efficiency in Buildings and the Built Environment",
+                  "topics": []
+                }
+              ]
+            },
+            {
               "code": "RES101",
               "name": "Renewable Energy Sources",
               "modules": [

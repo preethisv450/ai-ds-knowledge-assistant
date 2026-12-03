@@ -1715,5 +1715,148 @@
         51
       ]
     }
+  },
+  {
+    "file": "25CS1ESIPP_M1_Python_Basics.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25CS1ESIPP",
+    "modules": {
+      "25CS1ESIPP-M1": [
+        1,
+        73
+      ]
+    }
+  },
+  {
+    "file": "25CS1ESIPP_M2_Strings_and_Lists.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25CS1ESIPP",
+    "modules": {
+      "25CS1ESIPP-M2": [
+        1,
+        102
+      ]
+    }
+  },
+  {
+    "file": "25CS1ESIPP_M4_Object_Oriented_Programming.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25CS1ESIPP",
+    "modules": {
+      "25CS1ESIPP-M4": [
+        1,
+        45
+      ]
+    }
+  },
+  {
+    "file": "25CS1ESIPP_M4_Python_Objects.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25CS1ESIPP",
+    "modules": {
+      "25CS1ESIPP-M4": [
+        1,
+        52
+      ]
+    }
+  },
+  {
+    "file": "25CS1ESIPP_M4_Exceptions.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25CS1ESIPP",
+    "modules": {
+      "25CS1ESIPP-M4": [
+        1,
+        23
+      ]
+    }
+  },
+  {
+    "file": "25CS1ESIPP_M5_Regular_Expressions.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25CS1ESIPP",
+    "modules": {
+      "25CS1ESIPP-M5": [
+        1,
+        33
+      ]
+    }
+  },
+  {
+    "file": "25CS1ESIPP_M5_Regular_Expressions_Part2.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25CS1ESIPP",
+    "modules": {
+      "25CS1ESIPP-M5": [
+        1,
+        32
+      ]
+    }
+  },
+  {
+    "file": "25CS1ESIPP_M5_Files.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25CS1ESIPP",
+    "modules": {
+      "25CS1ESIPP-M5": [
+        1,
+        41
+      ]
+    }
+  },
+  {
+    "file": "25CS1ESIPP_M5_Reading_Files.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25CS1ESIPP",
+    "modules": {
+      "25CS1ESIPP-M5": [
+        1,
+        30
+      ]
+    }
+  },
+  {
+    "file": "GRB101_M1_Global_Warming_and_Green_Buildings.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "GRB101",
+    "modules": {
+      "GRB101-M1": [
+        1,
+        9
+      ]
+    }
+  },
+  {
+    "file": "GRB101_M2_Green_Building_Materials.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "GRB101",
+    "modules": {
+      "GRB101-M2": [
+        1,
+        26
+      ]
+    }
+  },
+  {
+    "file": "GRB101_M3_Cost_Effective_Construction.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "GRB101",
+    "modules": {
+      "GRB101-M3": [
+        1,
+        16
+      ]
+    }
+  },
+  {
+    "file": "GRB101_M4_Efficiency_in_Buildings.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "GRB101",
+    "modules": {
+      "GRB101-M4": [
+        1,
+        20
+      ]
+    }
   }
 ]

@@ -87,6 +87,21 @@ NOTES = {
     "25ME1ESIME_M3_IC_Engines.pdf":                        {"25ME1ESIME-M3": None},
     "25ME1ESIME_M4_Materials_and_Applications.pdf":        {"25ME1ESIME-M4": None},
     "25ME1ESIME_M5_Robotics_and_Mechatronics.pdf":         {"25ME1ESIME-M5": None},
+    # Introduction to PYTHON Programming
+    "25CS1ESIPP_M1_Python_Basics.pdf":                     {"25CS1ESIPP-M1": None},
+    "25CS1ESIPP_M2_Strings_and_Lists.pdf":                 {"25CS1ESIPP-M2": None},
+    "25CS1ESIPP_M4_Object_Oriented_Programming.pdf":       {"25CS1ESIPP-M4": None},
+    "25CS1ESIPP_M4_Python_Objects.pdf":                    {"25CS1ESIPP-M4": None},
+    "25CS1ESIPP_M4_Exceptions.pdf":                        {"25CS1ESIPP-M4": None},
+    "25CS1ESIPP_M5_Regular_Expressions.pdf":               {"25CS1ESIPP-M5": None},
+    "25CS1ESIPP_M5_Regular_Expressions_Part2.pdf":         {"25CS1ESIPP-M5": None},
+    "25CS1ESIPP_M5_Files.pdf":                             {"25CS1ESIPP-M5": None},
+    "25CS1ESIPP_M5_Reading_Files.pdf":                     {"25CS1ESIPP-M5": None},
+    # Green Building (not in the 2025 scheme; local code)
+    "GRB101_M1_Global_Warming_and_Green_Buildings.pdf":    {"GRB101-M1": None},
+    "GRB101_M2_Green_Building_Materials.pdf":              {"GRB101-M2": None},
+    "GRB101_M3_Cost_Effective_Construction.pdf":           {"GRB101-M3": None},
+    "GRB101_M4_Efficiency_in_Buildings.pdf":               {"GRB101-M4": None},
 }
 
 path = Path("data/processed/documents.json")
