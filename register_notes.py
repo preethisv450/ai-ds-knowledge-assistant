@@ -126,6 +126,32 @@ NOTES = {
     "23DS3PCFDS_M2_Statistics_and_Probability.pdf":       {"23DS3PCFDS-M2": None},
     "23DS3PCFDS_M2_Continuous_Random_Variables.pdf":      {"23DS3PCFDS-M2": None},
     "23DS3PCFDS_M2_Sampling_and_Random_Variables.pdf":    {"23DS3PCFDS-M2": None},
+
+    # ---- Year 2, Semester 4 ----
+    # Computer Networks
+    "23DS4PCCON_M1_Introduction.pdf":                     {"23DS4PCCON-M1": None},
+    "23DS4PCCON_M2_Data_Link_Layer.pdf":                  {"23DS4PCCON-M2": None},
+    "23DS4PCCON_M3_Network_Layer.pdf":                    {"23DS4PCCON-M3": None},
+    "23DS4PCCON_M4_Transport_Layer.pdf":                  {"23DS4PCCON-M4": None},
+    "23DS4PCCON_M5_Application_Layer.pdf":                {"23DS4PCCON-M5": None},
+    # Machine Learning
+    "23DS4PCMLG_M1_Machine_Learning_Landscape.pdf":       {"23DS4PCMLG-M1": None},
+    "23DS4PCMLG_M2_Support_Vector_Machines.pdf":          {"23DS4PCMLG-M2": None},
+    "23DS4PCMLG_M3_Bayesian_Learning.pdf":                {"23DS4PCMLG-M3": None},
+    "23DS4PCMLG_M4_Ensemble_Learning_and_Random_Forests.pdf": {"23DS4PCMLG-M4": None},
+    "23DS4PCMLG_M5_Unsupervised_Learning.pdf":            {"23DS4PCMLG-M5": None},
+    # Operating Systems
+    "23DC4PCOPS_M1_Introduction_to_Operating_Systems.pdf":{"23DC4PCOPS-M1": None},
+    "23DC4PCOPS_M2_Processes_and_Threads.pdf":            {"23DC4PCOPS-M2": None},
+    "23DC4PCOPS_M3_CPU_Scheduling_and_Deadlocks.pdf":     {"23DC4PCOPS-M3": None},
+    "23DC4PCOPS_M4_Memory_Management.pdf":                {"23DC4PCOPS-M4": None},
+    "23DC4PCOPS_M5_File_Systems_and_Virtual_Machines.pdf":{"23DC4PCOPS-M5": None},
+    # Design and Analysis of Algorithms
+    "23DC4PCDAA_M1_Introduction_and_Efficiency_Analysis.pdf": {"23DC4PCDAA-M1": None},
+    "23DC4PCDAA_M2_Brute_Force.pdf":                      {"23DC4PCDAA-M2": None},
+    "23DC4PCDAA_M3_Divide_and_Conquer.pdf":               {"23DC4PCDAA-M3": None},
+    "23DC4PCDAA_M4_Dynamic_Programming_and_Greedy.pdf":   {"23DC4PCDAA-M4": None},
+    "23DC4PCDAA_M5_Backtracking_and_Branch_and_Bound.pdf":{"23DC4PCDAA-M5": None},
 }
 
 path = Path("data/processed/documents.json")

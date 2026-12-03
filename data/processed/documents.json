@@ -2056,5 +2056,225 @@
         39
       ]
     }
+  },
+  {
+    "file": "23DS4PCCON_M1_Introduction.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DS4PCCON",
+    "modules": {
+      "23DS4PCCON-M1": [
+        1,
+        224
+      ]
+    }
+  },
+  {
+    "file": "23DS4PCCON_M2_Data_Link_Layer.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DS4PCCON",
+    "modules": {
+      "23DS4PCCON-M2": [
+        1,
+        212
+      ]
+    }
+  },
+  {
+    "file": "23DS4PCCON_M3_Network_Layer.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DS4PCCON",
+    "modules": {
+      "23DS4PCCON-M3": [
+        1,
+        128
+      ]
+    }
+  },
+  {
+    "file": "23DS4PCCON_M4_Transport_Layer.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DS4PCCON",
+    "modules": {
+      "23DS4PCCON-M4": [
+        1,
+        96
+      ]
+    }
+  },
+  {
+    "file": "23DS4PCCON_M5_Application_Layer.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DS4PCCON",
+    "modules": {
+      "23DS4PCCON-M5": [
+        1,
+        132
+      ]
+    }
+  },
+  {
+    "file": "23DS4PCMLG_M1_Machine_Learning_Landscape.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DS4PCMLG",
+    "modules": {
+      "23DS4PCMLG-M1": [
+        1,
+        111
+      ]
+    }
+  },
+  {
+    "file": "23DS4PCMLG_M2_Support_Vector_Machines.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DS4PCMLG",
+    "modules": {
+      "23DS4PCMLG-M2": [
+        1,
+        39
+      ]
+    }
+  },
+  {
+    "file": "23DS4PCMLG_M3_Bayesian_Learning.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DS4PCMLG",
+    "modules": {
+      "23DS4PCMLG-M3": [
+        1,
+        33
+      ]
+    }
+  },
+  {
+    "file": "23DS4PCMLG_M4_Ensemble_Learning_and_Random_Forests.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DS4PCMLG",
+    "modules": {
+      "23DS4PCMLG-M4": [
+        1,
+        53
+      ]
+    }
+  },
+  {
+    "file": "23DS4PCMLG_M5_Unsupervised_Learning.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DS4PCMLG",
+    "modules": {
+      "23DS4PCMLG-M5": [
+        1,
+        88
+      ]
+    }
+  },
+  {
+    "file": "23DC4PCOPS_M1_Introduction_to_Operating_Systems.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DC4PCOPS",
+    "modules": {
+      "23DC4PCOPS-M1": [
+        1,
+        176
+      ]
+    }
+  },
+  {
+    "file": "23DC4PCOPS_M2_Processes_and_Threads.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DC4PCOPS",
+    "modules": {
+      "23DC4PCOPS-M2": [
+        1,
+        114
+      ]
+    }
+  },
+  {
+    "file": "23DC4PCOPS_M3_CPU_Scheduling_and_Deadlocks.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DC4PCOPS",
+    "modules": {
+      "23DC4PCOPS-M3": [
+        1,
+        111
+      ]
+    }
+  },
+  {
+    "file": "23DC4PCOPS_M4_Memory_Management.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DC4PCOPS",
+    "modules": {
+      "23DC4PCOPS-M4": [
+        1,
+        149
+      ]
+    }
+  },
+  {
+    "file": "23DC4PCOPS_M5_File_Systems_and_Virtual_Machines.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DC4PCOPS",
+    "modules": {
+      "23DC4PCOPS-M5": [
+        1,
+        183
+      ]
+    }
+  },
+  {
+    "file": "23DC4PCDAA_M1_Introduction_and_Efficiency_Analysis.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DC4PCDAA",
+    "modules": {
+      "23DC4PCDAA-M1": [
+        1,
+        75
+      ]
+    }
+  },
+  {
+    "file": "23DC4PCDAA_M2_Brute_Force.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DC4PCDAA",
+    "modules": {
+      "23DC4PCDAA-M2": [
+        1,
+        61
+      ]
+    }
+  },
+  {
+    "file": "23DC4PCDAA_M3_Divide_and_Conquer.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DC4PCDAA",
+    "modules": {
+      "23DC4PCDAA-M3": [
+        1,
+        78
+      ]
+    }
+  },
+  {
+    "file": "23DC4PCDAA_M4_Dynamic_Programming_and_Greedy.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DC4PCDAA",
+    "modules": {
+      "23DC4PCDAA-M4": [
+        1,
+        67
+      ]
+    }
+  },
+  {
+    "file": "23DC4PCDAA_M5_Backtracking_and_Branch_and_Bound.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DC4PCDAA",
+    "modules": {
+      "23DC4PCDAA-M5": [
+        1,
+        76
+      ]
+    }
   }
 ]

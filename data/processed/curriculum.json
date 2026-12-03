@@ -5328,7 +5328,7 @@
               "modules": [
                 {
                   "id": "23DC4PCDAA-M1",
-                  "title": "Unit 1",
+                  "title": "Introduction to Algorithms and Analysis of Algorithm Efficiency",
                   "sections": [
                     {
                       "heading": "Analysis of Algorithm Efficiency",
@@ -5592,7 +5592,7 @@
                 },
                 {
                   "id": "23DC4PCOPS-M3",
-                  "title": "Unit 3",
+                  "title": "CPU Scheduling and Deadlocks",
                   "sections": [
                     {
                       "heading": "Deadlocks",
