@@ -1491,5 +1491,229 @@
         15
       ]
     }
+  },
+  {
+    "file": "25ME1ESCED_M1_Projections_of_Points_and_Lines.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25ME1ESCED",
+    "modules": {
+      "25ME1ESCED-M1": [
+        1,
+        50
+      ]
+    }
+  },
+  {
+    "file": "25ME1ESCED_M1_Projections_of_Planes.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25ME1ESCED",
+    "modules": {
+      "25ME1ESCED-M1": [
+        1,
+        23
+      ]
+    }
+  },
+  {
+    "file": "25ME1ESCED_M2_Projections_of_Solids.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25ME1ESCED",
+    "modules": {
+      "25ME1ESCED-M2": [
+        1,
+        50
+      ]
+    }
+  },
+  {
+    "file": "25ME1ESCED_M3_Isometric_Projection.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25ME1ESCED",
+    "modules": {
+      "25ME1ESCED-M3": [
+        1,
+        79
+      ]
+    }
+  },
+  {
+    "file": "25ME1ESCED_M4_Development_of_Lateral_Surfaces.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25ME1ESCED",
+    "modules": {
+      "25ME1ESCED-M4": [
+        1,
+        47
+      ]
+    }
+  },
+  {
+    "file": "25CV1ESBSM_M1_Introduction_to_Building_Science.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25CV1ESBSM",
+    "modules": {
+      "25CV1ESBSM-M1": [
+        1,
+        11
+      ]
+    }
+  },
+  {
+    "file": "25CV1ESBSM_M2_Sustainable_Construction_Practices.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25CV1ESBSM",
+    "modules": {
+      "25CV1ESBSM-M2": [
+        1,
+        31
+      ]
+    }
+  },
+  {
+    "file": "25CV1ESBSM_M3_M4_Force_Systems.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25CV1ESBSM",
+    "modules": {
+      "25CV1ESBSM-M3": [
+        1,
+        35
+      ],
+      "25CV1ESBSM-M4": [
+        36,
+        43
+      ]
+    }
+  },
+  {
+    "file": "25CV1ESBSM_M5_Centroid.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25CV1ESBSM",
+    "modules": {
+      "25CV1ESBSM-M5": [
+        1,
+        16
+      ]
+    }
+  },
+  {
+    "file": "25CV1ESBSM_M5_Moment_of_Inertia.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25CV1ESBSM",
+    "modules": {
+      "25CV1ESBSM-M5": [
+        1,
+        22
+      ]
+    }
+  },
+  {
+    "file": "25EE1ESIEE_M1_Power_Generation_and_DC_Circuits.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25EE1ESIEE",
+    "modules": {
+      "25EE1ESIEE-M1": [
+        1,
+        49
+      ]
+    }
+  },
+  {
+    "file": "25EE1ESIEE_M2_AC_Circuits.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25EE1ESIEE",
+    "modules": {
+      "25EE1ESIEE-M2": [
+        1,
+        9
+      ]
+    }
+  },
+  {
+    "file": "25EE1ESIEE_M3_Circuit_Theorems_and_Electromagnetism.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25EE1ESIEE",
+    "modules": {
+      "25EE1ESIEE-M3": [
+        1,
+        8
+      ]
+    }
+  },
+  {
+    "file": "25EE1ESIEE_M4_Transformers.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25EE1ESIEE",
+    "modules": {
+      "25EE1ESIEE-M4": [
+        1,
+        20
+      ]
+    }
+  },
+  {
+    "file": "25EE1ESIEE_M5_Transmission_and_Electricity_Bill.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25EE1ESIEE",
+    "modules": {
+      "25EE1ESIEE-M5": [
+        1,
+        22
+      ]
+    }
+  },
+  {
+    "file": "25ME1ESIME_M1_Introduction_to_Mechanical_Engineering.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25ME1ESIME",
+    "modules": {
+      "25ME1ESIME-M1": [
+        1,
+        18
+      ]
+    }
+  },
+  {
+    "file": "25ME1ESIME_M2_Machine_Tools_and_Operations.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25ME1ESIME",
+    "modules": {
+      "25ME1ESIME-M2": [
+        1,
+        26
+      ]
+    }
+  },
+  {
+    "file": "25ME1ESIME_M3_IC_Engines.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25ME1ESIME",
+    "modules": {
+      "25ME1ESIME-M3": [
+        1,
+        41
+      ]
+    }
+  },
+  {
+    "file": "25ME1ESIME_M4_Materials_and_Applications.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25ME1ESIME",
+    "modules": {
+      "25ME1ESIME-M4": [
+        1,
+        22
+      ]
+    }
+  },
+  {
+    "file": "25ME1ESIME_M5_Robotics_and_Mechatronics.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "25ME1ESIME",
+    "modules": {
+      "25ME1ESIME-M5": [
+        1,
+        51
+      ]
+    }
   }
 ]

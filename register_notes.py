@@ -61,6 +61,32 @@ NOTES = {
     "SFH101_M3_Healthy_and_Caring_Relationships.pdf":       {"SFH101-M3": None},
     "SFH101_M4_Avoiding_Risk_and_Harmful_Habits.pdf":       {"SFH101-M4": None},
     "SFH101_M5_Preventing_and_Fighting_Diseases.pdf":       {"SFH101-M5": None},
+    # Computer-Aided Engineering Drawing
+    "25ME1ESCED_M1_Projections_of_Points_and_Lines.pdf":   {"25ME1ESCED-M1": None},
+    "25ME1ESCED_M1_Projections_of_Planes.pdf":             {"25ME1ESCED-M1": None},
+    "25ME1ESCED_M2_Projections_of_Solids.pdf":             {"25ME1ESCED-M2": None},
+    "25ME1ESCED_M3_Isometric_Projection.pdf":              {"25ME1ESCED-M3": None},
+    "25ME1ESCED_M4_Development_of_Lateral_Surfaces.pdf":   {"25ME1ESCED-M4": None},
+    # Building Science and Mechanics
+    "25CV1ESBSM_M1_Introduction_to_Building_Science.pdf":  {"25CV1ESBSM-M1": None},
+    "25CV1ESBSM_M2_Sustainable_Construction_Practices.pdf":{"25CV1ESBSM-M2": None},
+    # one deck: resultant of forces, then equilibrium
+    "25CV1ESBSM_M3_M4_Force_Systems.pdf":                  {"25CV1ESBSM-M3": [1, 35],
+                                                            "25CV1ESBSM-M4": [36, None]},
+    "25CV1ESBSM_M5_Centroid.pdf":                          {"25CV1ESBSM-M5": None},
+    "25CV1ESBSM_M5_Moment_of_Inertia.pdf":                 {"25CV1ESBSM-M5": None},
+    # Introduction to Electrical Engineering
+    "25EE1ESIEE_M1_Power_Generation_and_DC_Circuits.pdf":  {"25EE1ESIEE-M1": None},
+    "25EE1ESIEE_M2_AC_Circuits.pdf":                       {"25EE1ESIEE-M2": None},
+    "25EE1ESIEE_M3_Circuit_Theorems_and_Electromagnetism.pdf": {"25EE1ESIEE-M3": None},
+    "25EE1ESIEE_M4_Transformers.pdf":                      {"25EE1ESIEE-M4": None},
+    "25EE1ESIEE_M5_Transmission_and_Electricity_Bill.pdf": {"25EE1ESIEE-M5": None},
+    # Introduction to Mechanical Engineering
+    "25ME1ESIME_M1_Introduction_to_Mechanical_Engineering.pdf": {"25ME1ESIME-M1": None},
+    "25ME1ESIME_M2_Machine_Tools_and_Operations.pdf":      {"25ME1ESIME-M2": None},
+    "25ME1ESIME_M3_IC_Engines.pdf":                        {"25ME1ESIME-M3": None},
+    "25ME1ESIME_M4_Materials_and_Applications.pdf":        {"25ME1ESIME-M4": None},
+    "25ME1ESIME_M5_Robotics_and_Mechatronics.pdf":         {"25ME1ESIME-M5": None},
 }
 
 path = Path("data/processed/documents.json")
