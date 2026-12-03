@@ -102,6 +102,30 @@ NOTES = {
     "GRB101_M2_Green_Building_Materials.pdf":              {"GRB101-M2": None},
     "GRB101_M3_Cost_Effective_Construction.pdf":           {"GRB101-M3": None},
     "GRB101_M4_Efficiency_in_Buildings.pdf":               {"GRB101-M4": None},
+
+    # ---- Year 2, Semester 3 ----
+    # Computer Organization and Architecture
+    "23DC3ESCOA_M1_Basic_Structure_and_ISA.pdf":          {"23DC3ESCOA-M1": None},
+    "23DC3ESCOA_M2_Assembly_Language_and_IO.pdf":         {"23DC3ESCOA-M2": None},
+    "23DC3ESCOA_M3_Memory_System.pdf":                    {"23DC3ESCOA-M3": None},
+    "23DC3ESCOA_M4_Arithmetic.pdf":                       {"23DC3ESCOA-M4": None},
+    "23DC3ESCOA_M5_Basic_Processing_Unit.pdf":            {"23DC3ESCOA-M5": None},
+    # Data Structures (note unit numbers differ from module numbers)
+    "23DC3PCDSC_M1_Introduction_to_Data_Structures.pdf":  {"23DC3PCDSC-M1": None},
+    "23DC3PCDSC_M2_Linked_Lists.pdf":                     {"23DC3PCDSC-M2": None},
+    "23DC3PCDSC_M3_Stacks_and_Queues.pdf":                {"23DC3PCDSC-M3": None},
+    "23DC3PCDSC_M4_Trees_and_Hashing.pdf":                {"23DC3PCDSC-M4": None},
+    # Database Management Systems
+    "23DC3PCDBM_M1_Introduction_and_SQL.pdf":             {"23DC3PCDBM-M1": None},
+    "23DC3PCDBM_M2_Entity_Relationship_Model.pdf":        {"23DC3PCDBM-M2": None},
+    "23DC3PCDBM_M3_Normalization.pdf":                    {"23DC3PCDBM-M3": None},
+    "23DC3PCDBM_M4_Transaction_Processing.pdf":           {"23DC3PCDBM-M4": None},
+    "23DC3PCDBM_M5_NoSQL.pdf":                            {"23DC3PCDBM-M5": None},
+    # Foundations of Data Science
+    "23DS3PCFDS_M1_Introduction_to_Data_Science.pdf":     {"23DS3PCFDS-M1": None},
+    "23DS3PCFDS_M2_Statistics_and_Probability.pdf":       {"23DS3PCFDS-M2": None},
+    "23DS3PCFDS_M2_Continuous_Random_Variables.pdf":      {"23DS3PCFDS-M2": None},
+    "23DS3PCFDS_M2_Sampling_and_Random_Variables.pdf":    {"23DS3PCFDS-M2": None},
 }
 
 path = Path("data/processed/documents.json")

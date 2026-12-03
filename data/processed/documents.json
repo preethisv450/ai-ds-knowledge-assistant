@@ -1858,5 +1858,203 @@
         20
       ]
     }
+  },
+  {
+    "file": "23DC3ESCOA_M1_Basic_Structure_and_ISA.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DC3ESCOA",
+    "modules": {
+      "23DC3ESCOA-M1": [
+        1,
+        172
+      ]
+    }
+  },
+  {
+    "file": "23DC3ESCOA_M2_Assembly_Language_and_IO.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DC3ESCOA",
+    "modules": {
+      "23DC3ESCOA-M2": [
+        1,
+        156
+      ]
+    }
+  },
+  {
+    "file": "23DC3ESCOA_M3_Memory_System.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DC3ESCOA",
+    "modules": {
+      "23DC3ESCOA-M3": [
+        1,
+        209
+      ]
+    }
+  },
+  {
+    "file": "23DC3ESCOA_M4_Arithmetic.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DC3ESCOA",
+    "modules": {
+      "23DC3ESCOA-M4": [
+        1,
+        188
+      ]
+    }
+  },
+  {
+    "file": "23DC3ESCOA_M5_Basic_Processing_Unit.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DC3ESCOA",
+    "modules": {
+      "23DC3ESCOA-M5": [
+        1,
+        51
+      ]
+    }
+  },
+  {
+    "file": "23DC3PCDSC_M1_Introduction_to_Data_Structures.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DC3PCDSC",
+    "modules": {
+      "23DC3PCDSC-M1": [
+        1,
+        51
+      ]
+    }
+  },
+  {
+    "file": "23DC3PCDSC_M2_Linked_Lists.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DC3PCDSC",
+    "modules": {
+      "23DC3PCDSC-M2": [
+        1,
+        66
+      ]
+    }
+  },
+  {
+    "file": "23DC3PCDSC_M3_Stacks_and_Queues.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DC3PCDSC",
+    "modules": {
+      "23DC3PCDSC-M3": [
+        1,
+        37
+      ]
+    }
+  },
+  {
+    "file": "23DC3PCDSC_M4_Trees_and_Hashing.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DC3PCDSC",
+    "modules": {
+      "23DC3PCDSC-M4": [
+        1,
+        109
+      ]
+    }
+  },
+  {
+    "file": "23DC3PCDBM_M1_Introduction_and_SQL.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DC3PCDBM",
+    "modules": {
+      "23DC3PCDBM-M1": [
+        1,
+        274
+      ]
+    }
+  },
+  {
+    "file": "23DC3PCDBM_M2_Entity_Relationship_Model.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DC3PCDBM",
+    "modules": {
+      "23DC3PCDBM-M2": [
+        1,
+        199
+      ]
+    }
+  },
+  {
+    "file": "23DC3PCDBM_M3_Normalization.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DC3PCDBM",
+    "modules": {
+      "23DC3PCDBM-M3": [
+        1,
+        163
+      ]
+    }
+  },
+  {
+    "file": "23DC3PCDBM_M4_Transaction_Processing.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DC3PCDBM",
+    "modules": {
+      "23DC3PCDBM-M4": [
+        1,
+        299
+      ]
+    }
+  },
+  {
+    "file": "23DC3PCDBM_M5_NoSQL.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DC3PCDBM",
+    "modules": {
+      "23DC3PCDBM-M5": [
+        1,
+        100
+      ]
+    }
+  },
+  {
+    "file": "23DS3PCFDS_M1_Introduction_to_Data_Science.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DS3PCFDS",
+    "modules": {
+      "23DS3PCFDS-M1": [
+        1,
+        41
+      ]
+    }
+  },
+  {
+    "file": "23DS3PCFDS_M2_Statistics_and_Probability.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DS3PCFDS",
+    "modules": {
+      "23DS3PCFDS-M2": [
+        1,
+        174
+      ]
+    }
+  },
+  {
+    "file": "23DS3PCFDS_M2_Continuous_Random_Variables.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DS3PCFDS",
+    "modules": {
+      "23DS3PCFDS-M2": [
+        1,
+        49
+      ]
+    }
+  },
+  {
+    "file": "23DS3PCFDS_M2_Sampling_and_Random_Variables.pdf",
+    "doc_type": "syllabus",
+    "subject_code": "23DS3PCFDS",
+    "modules": {
+      "23DS3PCFDS-M2": [
+        1,
+        39
+      ]
+    }
   }
 ]
