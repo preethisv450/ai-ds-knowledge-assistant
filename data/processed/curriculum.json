@@ -649,7 +649,7 @@
               "modules": [
                 {
                   "id": "25CV1ESBSM-M1",
-                  "title": "Unit 1",
+                  "title": "Introduction to Building Science",
                   "sections": [
                     {
                       "heading": "Basic Materials of Construction",
@@ -1757,45 +1757,28 @@
               "modules": [
                 {
                   "id": "25EE1ESIEE-M1",
-                  "title": "Course content",
-                  "sections": [
-                    {
-                      "heading": "Power Generation",
-                      "items": [
-                        "Conventional and non-conventional energy sources",
-                        "(Wind",
-                        "Hydro",
-                        "Solar",
-                        "transmission system and distribution system"
-                      ]
-                    },
-                    {
-                      "heading": "Definition of power grid. DC circuits",
-                      "items": [
-                        "Ohm\u2019s law and its limitations",
-                        "Kirchhoff\u2019s laws",
-                        "analysis of series",
-                        "parallel and series- parallel circuits",
-                        "Power and energy",
-                        "Numerical"
-                      ]
-                    }
-                  ],
-                  "topics": [
-                    "Power Generation",
-                    "Conventional and non-conventional energy sources",
-                    "(Wind",
-                    "Hydro",
-                    "Solar",
-                    "transmission system and distribution system",
-                    "Definition of power grid. DC circuits",
-                    "Ohm\u2019s law and its limitations",
-                    "Kirchhoff\u2019s laws",
-                    "analysis of series",
-                    "parallel and series- parallel circuits",
-                    "Power and energy",
-                    "Numerical"
-                  ]
+                  "title": "Power Generation",
+                  "topics": []
+                },
+                {
+                  "id": "25EE1ESIEE-M2",
+                  "title": "AC Circuits",
+                  "topics": []
+                },
+                {
+                  "id": "25EE1ESIEE-M3",
+                  "title": "DC Generator",
+                  "topics": []
+                },
+                {
+                  "id": "25EE1ESIEE-M4",
+                  "title": "Transformers",
+                  "topics": []
+                },
+                {
+                  "id": "25EE1ESIEE-M5",
+                  "title": "Domestic Wiring and Electricity Bill",
+                  "topics": []
                 }
               ],
               "source_file": "AIDS_FirstYear_Syllabus.pdf"
@@ -2980,40 +2963,28 @@
               "modules": [
                 {
                   "id": "25ME1ESCED-M1",
-                  "title": "Course content",
-                  "sections": [
-                    {
-                      "heading": "",
-                      "items": [
-                        "A: Introduction: Engineering Visualization",
-                        "Principles of Engineering Graphics and their significance",
-                        "BIS Conventions",
-                        "dimensioning",
-                        "scales",
-                        "line conventions",
-                        "material conventions",
-                        "sketching",
-                        "Introduction to CAD software",
-                        "standard tool bar menu and description of most commonly used tool bars",
-                        "and navigational tools",
-                        "[1L + 0T+2P Hrs.] B: Orthographic Projections Introduction"
-                      ]
-                    }
-                  ],
-                  "topics": [
-                    "A: Introduction: Engineering Visualization",
-                    "Principles of Engineering Graphics and their significance",
-                    "BIS Conventions",
-                    "dimensioning",
-                    "scales",
-                    "line conventions",
-                    "material conventions",
-                    "sketching",
-                    "Introduction to CAD software",
-                    "standard tool bar menu and description of most commonly used tool bars",
-                    "and navigational tools",
-                    "[1L + 0T+2P Hrs.] B: Orthographic Projections Introduction"
-                  ]
+                  "title": "Introduction and Projections of Points, Lines and Planes",
+                  "topics": []
+                },
+                {
+                  "id": "25ME1ESCED-M2",
+                  "title": "Projections of Solids",
+                  "topics": []
+                },
+                {
+                  "id": "25ME1ESCED-M3",
+                  "title": "Isometric Projection",
+                  "topics": []
+                },
+                {
+                  "id": "25ME1ESCED-M4",
+                  "title": "Development of Lateral Surfaces",
+                  "topics": []
+                },
+                {
+                  "id": "25ME1ESCED-M5",
+                  "title": "Multidisciplinary Applications",
+                  "topics": []
                 }
               ],
               "source_file": "AIDS_FirstYear_Syllabus.pdf"
@@ -3024,29 +2995,28 @@
               "modules": [
                 {
                   "id": "25ME1ESIME-M1",
-                  "title": "Course content",
-                  "sections": [
-                    {
-                      "heading": "Energy Sources and Power Plants",
-                      "items": [
-                        "Introduction and application of energy sources",
-                        "Construction and working of Hydel power plant",
-                        "Solar power plant (Helio-thermal process",
-                        "flat and parabolic collectors)",
-                        "Wind power plant",
-                        "and Biogas Plant"
-                      ]
-                    }
-                  ],
-                  "topics": [
-                    "Energy Sources and Power Plants",
-                    "Introduction and application of energy sources",
-                    "Construction and working of Hydel power plant",
-                    "Solar power plant (Helio-thermal process",
-                    "flat and parabolic collectors)",
-                    "Wind power plant",
-                    "and Biogas Plant"
-                  ]
+                  "title": "Introduction to Mechanical Engineering",
+                  "topics": []
+                },
+                {
+                  "id": "25ME1ESIME-M2",
+                  "title": "Fundamentals of Machine Tools and Operations",
+                  "topics": []
+                },
+                {
+                  "id": "25ME1ESIME-M3",
+                  "title": "Introduction to IC Engines",
+                  "topics": []
+                },
+                {
+                  "id": "25ME1ESIME-M4",
+                  "title": "Materials and its Industrial Applications",
+                  "topics": []
+                },
+                {
+                  "id": "25ME1ESIME-M5",
+                  "title": "Introduction to Robotics and Mechatronics",
+                  "topics": []
                 }
               ],
               "source_file": "AIDS_FirstYear_Syllabus.pdf"
