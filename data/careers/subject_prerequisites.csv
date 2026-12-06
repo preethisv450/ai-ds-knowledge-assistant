@@ -1,0 +1,13 @@
+from_code,to_code,reason
+25CS1ESIPP,23DC3PCDSC,You have to be able to program before you can build data structures
+23DC3PCDSC,23AI3PCIAI,"Search algorithms are built on trees, graphs, stacks and queues"
+25MA2BSMCS,23DS4PCMLG,Linear algebra and calculus are what regression and optimisation are made of
+23DC3PCDSC,23DS4PCMLG,Training on real data needs arrays and efficient lookups
+23AI3PCIAI,23DS4PCMLG,"AI introduces agents, state spaces and search, which learning builds on"
+25MA2BSMCS,23DS5PCDLG,Backpropagation is calculus and linear algebra applied
+23DS4PCMLG,23DS5PCDLG,"Deep learning assumes loss functions, training and model evaluation"
+23DS4PCMLG,23DS6PCNLP,Language models are machine learning models applied to text
+23DS5PCDLG,23DS6PCNLP,Sequence models and language models are deep networks
+23DC3PCDBM,23DS5PCBDA,Distributed storage and query engines extend relational databases
+23DC3PCDSC,23DS5PCBDA,Partitioning and shuffling assume data structure fundamentals
+23DS4PCMLG,23DS5PERAI,"Bias and fairness are properties of a trained model, so you must know how one is trained"

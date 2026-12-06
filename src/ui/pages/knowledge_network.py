@@ -17,6 +17,7 @@ from src.data.offered import hidden_codes
 import streamlit.components.v1 as components
 
 from src.data.concepts import load_concepts, load_relations
+from src.ui.pages.career_paths import show_career_paths
 
 ROOT = Path(__file__).resolve().parents[3]
 CONCEPTS_PATH = ROOT / "data" / "concepts" / "concepts.csv"
@@ -446,3 +447,6 @@ def show_knowledge_network():
         f"{graph.number_of_nodes()} concepts \u00b7 branches run outwards from what to "
         "learn first \u00b7 click a concept to read it"
     )
+
+    st.divider()
+    show_career_paths()

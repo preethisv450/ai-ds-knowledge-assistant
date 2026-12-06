@@ -1,0 +1,109 @@
+{
+  "note": "Which subjects matter for which job is a judgement call, not something printed in the syllabus. The subject and module codes below all come from data/processed/curriculum.json; the grouping into careers is a starting point for the department to review and edit.",
+  "careers": [
+    {
+      "id": "data-scientist", "name": "Data Scientist",
+      "summary": "Turns raw data into decisions: frames the question, builds the model, and explains what it means to people who are not engineers.",
+      "titles": ["Data Scientist", "Applied Scientist", "Decision Scientist"],
+      "core": ["25MA2BSMCS", "23DC3PCDSC", "23DC3PCDBM", "23DS4PCMLG", "23DS5PCBDA"],
+      "supporting": ["23AI3PCIAI", "23DS5PCDLG", "23DS5PERAI"],
+      "focus_modules": {
+        "23DS4PCMLG-M3": "Model evaluation is the day job: knowing when a result is real",
+        "25MA2BSMCS-M2": "Linear algebra, behind almost every model you will fit",
+        "23DC3PCDBM-M2": "SQL, still how most data gets pulled"
+      },
+      "beyond_syllabus": ["Python with pandas and scikit-learn", "Statistics and experiment design", "Data visualisation and storytelling", "Git and notebooks"]
+    },
+    {
+      "id": "ml-engineer", "name": "Machine Learning Engineer",
+      "summary": "Takes a model that works in a notebook and makes it work in production: fast, monitored and repeatable.",
+      "titles": ["Machine Learning Engineer", "ML Platform Engineer", "Applied ML Engineer"],
+      "core": ["25CS1ESIPP", "23DC3PCDSC", "25MA2BSMCS", "23DS4PCMLG", "23DS5PCDLG"],
+      "supporting": ["23DC3PCDBM", "23DS5PCBDA", "23DS5PERAI"],
+      "focus_modules": {
+        "23DS4PCMLG-M1": "Supervised learning, the bulk of what gets shipped",
+        "23DS5PCDLG-M1": "Neural network basics, before any framework",
+        "23DC3PCDSC-M3": "Trees and graphs, which show up in indexing and serving"
+      },
+      "beyond_syllabus": ["PyTorch or TensorFlow", "Docker and cloud deployment", "APIs and serving (FastAPI)", "Testing and CI"]
+    },
+    {
+      "id": "data-engineer", "name": "Data Engineer",
+      "summary": "Builds the pipelines everyone else depends on: moving, cleaning and storing data so it is correct and available.",
+      "titles": ["Data Engineer", "Analytics Engineer", "Big Data Engineer"],
+      "core": ["25CS1ESIPP", "23DC3PCDSC", "23DC3PCDBM", "23DS5PCBDA"],
+      "supporting": ["23DS4PCMLG", "23DS5PERAI"],
+      "focus_modules": {
+        "23DC3PCDBM-M3": "Normalization, which decides whether a schema survives contact with reality",
+        "23DS5PCBDA-M2": "MapReduce and Spark, the workhorses of batch processing",
+        "23DS5PCBDA-M3": "Streaming analytics, for data that will not wait"
+      },
+      "beyond_syllabus": ["Advanced SQL", "Apache Spark and Airflow", "Cloud warehouses (BigQuery, Snowflake)", "Linux and shell scripting"]
+    },
+    {
+      "id": "data-analyst", "name": "Data Analyst",
+      "summary": "Answers business questions with data: pulls it, checks it, and presents the finding clearly. The most common first job in this field.",
+      "titles": ["Data Analyst", "Business Analyst", "BI Analyst"],
+      "core": ["25MA2BSMCS", "23DC3PCDBM", "23DS4PCMLG"],
+      "supporting": ["23DC3PCDSC", "23DS5PCBDA"],
+      "focus_modules": {
+        "23DC3PCDBM-M2": "SQL, the single most used skill in this role",
+        "23DS4PCMLG-M3": "Model evaluation, so a number is not reported as fact when it is noise",
+        "25MA2BSMCS-M1": "Calculus and the statistics built on it"
+      },
+      "beyond_syllabus": ["Excel and spreadsheet modelling", "Power BI or Tableau", "Descriptive statistics and A/B testing", "Clear written communication"]
+    },
+    {
+      "id": "nlp-engineer", "name": "NLP Engineer",
+      "summary": "Works on systems that read and write language: search, chatbots, summarisation, translation. The area your own project sits in.",
+      "titles": ["NLP Engineer", "Conversational AI Engineer", "Search Engineer"],
+      "core": ["23DC3PCDSC", "25MA2BSMCS", "23DS4PCMLG", "23DS5PCDLG", "23DS6PCNLP"],
+      "supporting": ["23AI3PCIAI", "23DS5PCBDA", "23DS5PERAI"],
+      "focus_modules": {
+        "23DS6PCNLP-M1": "Text preprocessing, where most NLP accuracy is won or lost",
+        "23DS6PCNLP-M2": "Language models, the core of modern NLP",
+        "23DS5PCDLG-M3": "Sequence models, which language models grew out of"
+      },
+      "beyond_syllabus": ["Hugging Face transformers", "Embeddings and vector search", "Prompt design and retrieval-augmented generation", "Evaluation of generated text"]
+    },
+    {
+      "id": "cv-engineer", "name": "Computer Vision Engineer",
+      "summary": "Builds systems that interpret images and video: detection, recognition, inspection, medical imaging.",
+      "titles": ["Computer Vision Engineer", "Perception Engineer", "Imaging Scientist"],
+      "core": ["25MA2BSMCS", "23DC3PCDSC", "23DS4PCMLG", "23DS5PCDLG"],
+      "supporting": ["23DS5PCBDA", "23DS5PERAI"],
+      "focus_modules": {
+        "23DS5PCDLG-M2": "Convolutional networks, the foundation of the whole area",
+        "25MA2BSMCS-M2": "Linear algebra, since an image is a matrix",
+        "23DS4PCMLG-M3": "Model evaluation, which is subtle once classes are imbalanced"
+      },
+      "beyond_syllabus": ["OpenCV", "Image augmentation and annotation", "Transfer learning", "Edge deployment and model compression"]
+    },
+    {
+      "id": "ai-researcher", "name": "AI Research Engineer",
+      "summary": "Works on the methods themselves rather than applying them. Usually needs a masters or PhD, and the strongest mathematics of any path here.",
+      "titles": ["Research Engineer", "Research Scientist", "PhD candidate"],
+      "core": ["25MA2BSMCS", "23AI3PCIAI", "23DS4PCMLG", "23DS5PCDLG"],
+      "supporting": ["23DS6PCNLP", "23DS5PERAI", "23DC3PCDSC"],
+      "focus_modules": {
+        "23AI3PCIAI-M2": "Problem solving and search, the classical half of AI",
+        "23AI3PCIAI-M3": "Knowledge representation, which is returning through neurosymbolic work",
+        "23DS5PCDLG-M1": "Neural network basics, derived rather than imported"
+      },
+      "beyond_syllabus": ["Probability and statistics in depth", "Reading and reproducing papers", "Optimisation theory", "Writing and publishing"]
+    },
+    {
+      "id": "responsible-ai", "name": "Responsible AI / Governance Analyst",
+      "summary": "Checks that AI systems are fair, private and lawful. A growing path as regulation arrives, and it suits people who like both policy and technology.",
+      "titles": ["AI Governance Analyst", "Responsible AI Specialist", "AI Policy Analyst"],
+      "core": ["23AI3PCIAI", "23DS4PCMLG", "23DS5PERAI"],
+      "supporting": ["23DC3PCDBM", "23DS5PCDLG", "23DS6PCNLP"],
+      "focus_modules": {
+        "23DS5PERAI-M1": "Bias and fairness, and how they are actually measured",
+        "23DS5PERAI-M2": "Privacy and data protection",
+        "23DS5PERAI-M3": "Regulation and accountability"
+      },
+      "beyond_syllabus": ["Model interpretability (SHAP, LIME)", "Data protection law (DPDP, GDPR)", "Auditing and documentation", "Risk assessment frameworks"]
+    }
+  ]
+}
