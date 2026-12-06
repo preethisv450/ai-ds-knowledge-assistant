@@ -85,12 +85,9 @@ def _career_paths_tab(careers, prereqs, curriculum):
     reasons = {(p["from"], p["to"]): p["reason"] for p in prereqs}
     total = sum(len(s) for s in stages)
 
-    a, b, c = st.columns(3)
+    a, b = st.columns(2)
     a.metric("Subjects on this path", total)
     b.metric("Stages", len(stages))
-    if semester:
-        done = sum(1 for stage in stages for s in stage if s.get("state") == "done")
-        c.metric("Already behind you", f"{done} of {total}")
 
     st.divider()
     st.markdown("**The order to learn them in**")
