@@ -3,8 +3,9 @@
 Nodes are concepts from data/concepts/concepts.csv, edges the relations in
 relations.csv. The page turns the selected slice into one centre with branches
 either side - programme to subjects to modules to concepts - and hands it to
-the renderer in src/ui/assets/. Betweenness is computed once and kept in
-session state for the bridge-concepts panel (D15).
+the renderer in src/ui/assets/. The graph has no edge between two subjects, so
+the side panel lists the concepts they share from the lecture notes instead
+(src/data/cross_links.py).
 """
 import json
 import re
@@ -17,6 +18,7 @@ from src.data.offered import hidden_codes
 import streamlit.components.v1 as components
 
 from src.data.concepts import load_concepts, load_relations
+from src.data.cross_links import load_links, shared_concepts
 from src.ui.pages.career_paths import show_career_paths
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -60,8 +62,17 @@ def load_graph():
         if r["source"] in ids and r["target"] in ids:
             graph.add_edge(r["source"], r["target"], relation=r["relation"], weight=r["weight"])
 
-    betweenness = nx.betweenness_centrality(graph) if graph.number_of_edges() else {n: 0.0 for n in graph}
-    return {"graph": graph, "betweenness": betweenness}, c_problems + r_problems
+    return {"graph": graph}, c_problems + r_problems
+
+
+def note_title(file):
+    """"23DC4PCOPS_M1_Introduction_to_OS.pdf" as "M1 Introduction to OS"."""
+    return Path(file).stem.split("_", 1)[-1].replace("_", " ")
+
+
+@st.cache_data(show_spinner=False)
+def load_shared():
+    return load_links()
 
 
 @st.cache_data(show_spinner=False)
@@ -411,7 +422,7 @@ def show_knowledge_network():
         st.info("No concepts recorded for this subject yet.")
         st.session_state["network_legend"] = []
         st.session_state["network_table"] = []
-        st.session_state["network_bridges"] = []
+        st.session_state["network_shared"] = {}
         return
 
     tree = build_tree(graph, subject_names, module_names, chosen, module_choice,
@@ -419,24 +430,33 @@ def show_knowledge_network():
     st.session_state["network_legend"] = branch_labels(tree)
 
     # D15: what the side panels show. The table ranks what is on screen by how
-    # many links each concept has; bridges use betweenness over the whole
-    # curriculum, so a concept scores for what it unlocks in other modules too.
+    # many links each concept has.
     ranked = sorted(graph.degree, key=lambda kv: (-kv[1], graph.nodes[kv[0]]["label"]))
     st.session_state["network_table"] = [
         (graph.nodes[n]["label"], d) for n, d in ranked[:8]
     ]
 
-    whole, scores = bundle["graph"], bundle["betweenness"]
-    on_screen = [(n, scores.get(n, 0.0)) for n in graph.nodes if scores.get(n, 0.0) > 0]
-    on_screen.sort(key=lambda kv: -kv[1])
-    top = on_screen[:5]
-    highest = top[0][1] if top else 0
-    st.session_state["network_bridges"] = [
-        (whole.nodes[n]["label"],
-         module_names.get(whole.nodes[n]["module_id"], whole.nodes[n]["module_id"]),
-         round(100 * score / highest) if highest else 0)
-        for n, score in top
-    ]
+    one_subject = chosen != EVERYTHING
+    borrowed, lent = shared_concepts(
+        load_shared(),
+        subject=chosen if one_subject else None,
+        module=None if module_choice == ALL_MODULES else module_choice,
+        hidden=hidden,
+    )
+
+    def rows(links, other):
+        return [{
+            "concept": x["concept"],
+            "subject": subject_names.get(x[other], x[other]),
+            "source": f"{note_title(x['first_file'])}, page {x['first_page']}",
+            "pages": x["pages"],
+        } for x in links[:5]]
+
+    st.session_state["network_shared"] = {
+        "one_subject": one_subject,
+        "borrowed": rows(borrowed, "home_subject"),
+        "lent": rows(lent, "used_subject"),
+    }
 
     components.html(
         build_html(graph, tree, subject_names, module_names,

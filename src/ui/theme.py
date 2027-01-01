@@ -7,6 +7,7 @@ Pages are styled from the outside with CSS, using a hidden marker element
 Needs Streamlit >= 1.39 (keyed containers, st-key-* classes).
 """
 
+from html import escape
 from urllib.parse import quote
 
 import streamlit as st
@@ -295,10 +296,8 @@ hr{border-color:var(--line) !important;}
 .side-title.sm{font-size:.92rem; margin-bottom:2px;}
 .br-note{font-size:.78rem; color:var(--muted); margin:0 0 10px;}
 .br-row{margin:0 0 10px;}
-.br-top{font-size:.86rem; color:var(--text); margin-bottom:4px;}
-.br-bar{height:7px; border-radius:4px; background:var(--blue-50); overflow:hidden;}
-.br-bar i{display:block; height:100%; border-radius:4px; background:var(--navy);}
-.br-where{font-size:.74rem; color:var(--muted); margin-top:3px;}
+.br-top{display:flex; justify-content:space-between; gap:10px; font-size:.86rem; color:var(--text); margin-bottom:4px;}
+.br-where{font-size:.74rem; color:var(--muted); margin-top:3px; overflow-wrap:anywhere;}
 
 /* Tablet and below */
 @media (max-width: 900px){
@@ -429,6 +428,33 @@ def feature_card(slug, icon, title, description, target):
         st.button("Open  →", key=f"open_{slug}", on_click=go_to, args=(target,))
 
 
+def _shared_rows(shared):
+    """HTML for the concepts a subject shares with others, from the lecture notes."""
+    if not shared:
+        return []
+    groups = [("From other subjects, used here", "Taught in", shared["borrowed"]),
+              ("From here, used elsewhere", "Used in", shared["lent"])]
+    if not shared["one_subject"]:
+        groups = [("Most shared", "Used in", shared["lent"])]
+    rows = ['<div class="lg-sep"></div>',
+            '<div class="side-title sm">Shared with other subjects</div>',
+            '<div class="br-note">Found in the lecture notes. Shared concepts, '
+            'not an order to study in.</div>']
+    shown = [g for g in groups if g[2]]
+    if not shown:
+        rows.append('<div class="dt-empty">No shared concepts found in the notes so far.</div>')
+    for title, verb, links in shown:
+        rows.append(f'<div class="dt-head"><span>{title}</span><span>Pages</span></div>')
+        for x in links:
+            rows.append(
+                f'<div class="br-row"><div class="br-top"><span>{escape(x["concept"])}</span>'
+                f'<span class="dt-n">{x["pages"]}</span></div>'
+                f'<div class="br-where">{verb} {escape(x["subject"])}</div>'
+                f'<div class="br-where">See {escape(x["source"])}</div></div>'
+            )
+    return rows
+
+
 def network_side_panels():
     """Right-hand legend and concept-details panels for the Knowledge Network page.
 
@@ -451,7 +477,7 @@ def network_side_panels():
         st.markdown("".join(rows), unsafe_allow_html=True)
     with st.container(key="details_panel"):
         table = st.session_state.get("network_table", [])
-        bridges = st.session_state.get("network_bridges", [])
+        shared = st.session_state.get("network_shared", {})
         rows = ['<div class="side-title">Concept Details</div>',
                 '<div class="dt-head"><span>Concept</span><span>Connections</span></div>']
         if table:
@@ -459,16 +485,7 @@ def network_side_panels():
                 rows.append(f'<div class="dt-row"><span>{name}</span><span class="dt-n">{links}</span></div>')
         else:
             rows.append('<div class="dt-empty">Concept details will appear here once the graph is available.</div>')
-        if bridges:
-            rows.append('<div class="lg-sep"></div>')
-            rows.append('<div class="side-title sm">Top bridge concepts</div>')
-            rows.append('<div class="br-note">Concepts the most other topics depend on</div>')
-            for name, where, pct in bridges:
-                rows.append(
-                    f'<div class="br-row"><div class="br-top"><span>{name}</span></div>'
-                    f'<div class="br-bar"><i style="width:{max(pct, 6)}%"></i></div>'
-                    f'<div class="br-where">{where}</div></div>'
-                )
+        rows += _shared_rows(shared)
         st.markdown("".join(rows), unsafe_allow_html=True)
 
 def help_section():

@@ -1,0 +1,14 @@
+phrase,used_in,reason
+cache memory,23DS4PCCON,"proxy storage, not CPU cache"
+data link,25PH1BSPCS,"an optical fibre connection, not the OSI layer"
+error detection,23DC4PCOPS,"operating system faults, not transmission errors"
+error detection,25CS1PSSPC,"debugging, not transmission errors"
+four level,23DC4PCOPS,ordinary words
+hardware component,25ME1ESIME,ordinary words
+memory management,25CS1ESIPP,"Python garbage collection, not OS memory management"
+memory management,25CS1PSSPC,"C pointers, not OS memory management"
+one variable,23DC4ESTOC,"a grammar rule, not calculus"
+one variable,23DS3PCFDS,"a statistics variable, not calculus"
+one variable,23DS4PCCON,"a protocol variable, not calculus"
+one variable,25CS1PSSPC,"a program variable, not calculus"
+system model,23DC3PCDBM,words split across 'database management system model'
