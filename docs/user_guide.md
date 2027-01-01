@@ -32,7 +32,8 @@ and a module. Arrows point from what to learn first to what it leads to, so read
 it top to bottom. Colours are modules. Use + and − to zoom, Fit to see
 everything, and drag a box to move it. Hover a concept to see what it needs
 first. The panel on the right ranks concepts by how many links they have, and
-lists the bridge concepts that the most other topics depend on.
+lists the concepts this subject shares with others, with the page where each one
+is used. Shared means both subjects use the idea, not that one must come first.
 
 **Timetable** — your weekly class schedule.
 

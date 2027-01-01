@@ -6,7 +6,7 @@ A Streamlit app for exploring AI & Data Science course materials. It combines sy
 
 - **Module Assistant:** Generate module summaries, practice questions, and multiple-choice quizzes from the indexed course materials.
 - **Chat:** Ask questions in syllabus or regulation mode and inspect cited source passages. Syllabus answers can be scoped to the selected module.
-- **Knowledge Network:** An interactive prerequisite map of every module. Concepts are laid out top to bottom so the learning order is visible, coloured by module, with a centrality table and the bridge concepts that the most other topics depend on.
+- **Knowledge Network:** An interactive prerequisite map of every module. Concepts are laid out top to bottom so the learning order is visible, coloured by module, with a table of the most connected concepts and a list of concepts shared with other subjects, found in the lecture notes.
 - **Timetable:** The app section is present; the schedule is not yet connected to real data.
 
 ## Requirements
@@ -62,6 +62,14 @@ The Knowledge Network reads `data/concepts/concepts.csv` and `data/concepts/rela
 python scripts/extract_concepts.py     # writes data/concepts/concepts.candidates.csv
 python scripts/check_concepts.py       # validates concepts.csv and relations.csv
 ```
+
+The graph comes from syllabus headings, so it has no links between subjects. The concepts that subjects share are found in the lecture notes instead:
+
+```bash
+python scripts/build_cross_links.py    # writes data/processed/cross_subject_links.csv
+```
+
+To remove a match that is only a coincidence of wording, add it to `data/concepts/cross_link_rejects.csv` and run the script again.
 
 ## Run the app
 
